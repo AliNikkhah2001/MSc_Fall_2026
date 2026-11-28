@@ -1,0 +1,63 @@
+{
+  "id": "fall-2026",
+  "title": "Fall 2026",
+  "term": "1405–1406 · semester 1",
+  "repo": "https://github.com/AliNikkhah2001/MSc_Fall_2026",
+  "pages": "https://alinikkhah2001.github.io/MSc_Fall_2026/",
+  "courses": [
+    {
+      "id": "DGM_25855",
+      "code": "25855",
+      "title": "Deep Generative Models",
+      "pages": "https://alinikkhah2001.github.io/DGM_25855/",
+      "repo": "https://github.com/AliNikkhah2001/DGM_25855",
+      "summary": "Calendar, lectures, homeworks, study map, theory guide, and interactive slides.",
+      "sections": [
+        {"label": "Calendar", "href": "https://alinikkhah2001.github.io/DGM_25855/calendar/"},
+        {"label": "Lectures", "href": "https://alinikkhah2001.github.io/DGM_25855/lectures/"},
+        {"label": "Homeworks", "href": "https://alinikkhah2001.github.io/DGM_25855/homeworks/"},
+        {"label": "Study map", "href": "https://alinikkhah2001.github.io/DGM_25855/study/"},
+        {"label": "Theory guide", "href": "https://alinikkhah2001.github.io/DGM_25855/study/guide/"},
+        {"label": "Interactive slides", "href": "https://alinikkhah2001.github.io/DGM_25855/study/slides/"}
+      ]
+    },
+    {
+      "id": "SPML_40816",
+      "code": "40816",
+      "title": "Security and Privacy in Machine Learning",
+      "pages": "https://alinikkhah2001.github.io/SPML_40816/",
+      "repo": "https://github.com/AliNikkhah2001/SPML_40816",
+      "summary": "Teaching deck, Homework 1 theory and practicals, resource catalog.",
+      "sections": [
+        {"label": "Teach", "href": "https://alinikkhah2001.github.io/SPML_40816/teach/"},
+        {"label": "Homeworks", "href": "https://alinikkhah2001.github.io/SPML_40816/homeworks/"},
+        {"label": "Homework 1", "href": "https://alinikkhah2001.github.io/SPML_40816/hw1/"}
+      ]
+    },
+    {
+      "id": "MLT_40718",
+      "code": "40718",
+      "title": "Machine Learning Theory",
+      "pages": "https://alinikkhah2001.github.io/MLT_40718/",
+      "repo": "https://github.com/AliNikkhah2001/MLT_40718",
+      "summary": "Interactive theory deck and Homework 1 guide from Part 1 prerequisites through HW applications.",
+      "sections": [
+        {"label": "Theory deck", "href": "https://alinikkhah2001.github.io/MLT_40718/platform/"},
+        {"label": "Homeworks", "href": "https://alinikkhah2001.github.io/MLT_40718/homeworks/"},
+        {"label": "HW1 guide", "href": "https://alinikkhah2001.github.io/MLT_40718/Homeworks/HW1/study/hw1-theory-guide.html"}
+      ]
+    },
+    {
+      "id": "MLSE_40925",
+      "code": "40925",
+      "title": "Machine Learning Systems Engineering",
+      "pages": "https://alinikkhah2001.github.io/MLSE_40925/",
+      "repo": "https://github.com/AliNikkhah2001/MLSE_40925",
+      "summary": "Lecture slides and homework scaffold for ML systems engineering.",
+      "sections": [
+        {"label": "Slides", "href": "https://alinikkhah2001.github.io/MLSE_40925/slides/"},
+        {"label": "Homeworks", "href": "https://alinikkhah2001.github.io/MLSE_40925/homeworks/"}
+      ]
+    }
+  ]
+}

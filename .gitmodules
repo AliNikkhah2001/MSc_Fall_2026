@@ -4,3 +4,9 @@
 [submodule "courses/SPML_40816"]
 	path = courses/SPML_40816
 	url = https://github.com/AliNikkhah2001/SPML_40816.git
+[submodule "courses/MLT_40718"]
+	path = courses/MLT_40718
+	url = https://github.com/AliNikkhah2001/MLT_40718.git
+[submodule "courses/MLSE_40925"]
+	path = courses/MLSE_40925
+	url = https://github.com/AliNikkhah2001/MLSE_40925.git

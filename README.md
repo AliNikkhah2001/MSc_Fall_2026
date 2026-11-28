@@ -1,14 +1,17 @@
 # MSc Fall 2026
 
-Semester repository for the AI MSc. Each course lives in `courses/` as a submodule, so the semester folder records which commit of each course belongs to this term.
+Semester repository for the AI MSc. Each course lives in `courses/` as a submodule. The semester GitHub Pages hub loads `data/catalog.json` and links every course site.
+
+Live hub: [https://alinikkhah2001.github.io/MSc_Fall_2026/](https://alinikkhah2001.github.io/MSc_Fall_2026/)
 
 ## Courses
 
-| Course | Path | Repository |
+| Course | Path | Pages |
 |---|---|---|
-| Deep Generative Models | [courses/DGM_25855](courses/DGM_25855) | [AliNikkhah2001/DGM_25855](https://github.com/AliNikkhah2001/DGM_25855) |
-
-The course site publishes the calendar, the lecture decks, Homework 1, Homework 2 (theoretical sheet, VAE notebook, and normalizing-flow notebook), the Homework 2 study map, and the theory guide.
+| Deep Generative Models | [courses/DGM_25855](courses/DGM_25855) | [DGM_25855](https://alinikkhah2001.github.io/DGM_25855/) |
+| Security and Privacy in ML | [courses/SPML_40816](courses/SPML_40816) | [SPML_40816](https://alinikkhah2001.github.io/SPML_40816/) |
+| Machine Learning Theory | [courses/MLT_40718](courses/MLT_40718) | [MLT_40718](https://alinikkhah2001.github.io/MLT_40718/) |
+| ML Systems Engineering | [courses/MLSE_40925](courses/MLSE_40925) | [MLSE_40925](https://alinikkhah2001.github.io/MLSE_40925/) |
 
 ## Clone
 
