@@ -1,0 +1,54 @@
+{
+  "id": "fall-2026",
+  "title": "Fall 2026",
+  "events": [
+    {
+      "date": "2026-11-18",
+      "title": "Homework 2 due (Aban 27)",
+      "type": "deadline",
+      "course": "DGM_25855",
+      "href": "https://alinikkhah2001.github.io/DGM_25855/hw2/",
+      "note": "23:59"
+    },
+    {
+      "date": "2026-10-04",
+      "title": "Term meetings Sat & Mon 15:00\u201316:30",
+      "type": "lecture",
+      "course": "DGM_25855",
+      "href": "https://alinikkhah2001.github.io/DGM_25855/calendar/",
+      "note": "Ibn Sina 11"
+    },
+    {
+      "date": "2026-11-27",
+      "title": "Homework 1 due (6 Azar)",
+      "type": "deadline",
+      "course": "SPML_40816",
+      "href": "https://alinikkhah2001.github.io/SPML_40816/hw1/",
+      "note": "Theory + practicals"
+    },
+    {
+      "date": "2026-11-01",
+      "title": "Homework 1 in progress",
+      "type": "deadline",
+      "course": "MLT_40718",
+      "href": "https://alinikkhah2001.github.io/MLT_40718/homeworks/",
+      "note": "See HW1 guide"
+    },
+    {
+      "date": "2026-10-01",
+      "title": "Lecture 01 \u00b7 Introduction",
+      "type": "lecture",
+      "course": "MLSE_40925",
+      "href": "https://alinikkhah2001.github.io/MLSE_40925/slides/",
+      "note": ""
+    },
+    {
+      "date": "2026-10-08",
+      "title": "Lecture 02 \u00b7 ML system life cycle",
+      "type": "lecture",
+      "course": "MLSE_40925",
+      "href": "https://alinikkhah2001.github.io/MLSE_40925/slides/",
+      "note": ""
+    }
+  ]
+}

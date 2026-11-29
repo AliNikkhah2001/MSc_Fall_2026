@@ -7,19 +7,46 @@
 <link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
-<div class="wrap">
+<div class="wrap wide">
+  <div class="masthead">
+    <a class="brand" href="https://alinikkhah2001.github.io/AI_MSc/">AI MSc</a>
+  </div>
   <nav class="site" aria-label="Site">
     <a href="https://alinikkhah2001.github.io/AI_MSc/">AI MSc</a>
     <a href="./" aria-current="page">Fall 2026</a>
+    <a href="worklog/">Work log</a>
   </nav>
   <p class="crumb">AI MSc · Semester hub</p>
   <h1>Fall 2026</h1>
-  <p class="lede">Courses for the first semester 1405–1406. Each course has its own GitHub Pages site; this page loads the semester catalog dynamically.</p>
+  <p class="ornament">academic · classic · minimal</p>
+  <p class="lede dropcap">Courses for the first semester 1405–1406. Each course site shares one academic theme, calendar, work log, and homework-preparation template.</p>
   <div id="courses" class="grid" aria-live="polite">
     <p class="note">Loading courses…</p>
   </div>
-  <p class="footer">Degree hub: <a href="https://alinikkhah2001.github.io/AI_MSc/">AI MSc</a>. Repository: <a href="https://github.com/AliNikkhah2001/MSc_Fall_2026">MSc_Fall_2026</a>.</p>
+  <h2>Semester calendar</h2>
+  <div id="academic-calendar" class="cal-shell" data-src="data/calendar.json" data-work-key="ai-msc-worklog-fall-2026">
+    <div class="cal-toolbar">
+      <h2 data-cal-month>Loading…</h2>
+      <div class="cal-nav">
+        <button type="button" data-cal-prev>Prev</button>
+        <button type="button" data-cal-today>Today</button>
+        <button type="button" data-cal-next>Next</button>
+      </div>
+    </div>
+    <div class="cal-grid" data-cal-grid></div>
+    <div class="cal-legend">
+      <span style="color:var(--thm)">Deadline</span>
+      <span style="color:var(--ok)">Lecture</span>
+      <span style="color:var(--warn)">Exam</span>
+      <span style="color:#3a4a6b">Work log</span>
+    </div>
+    <h2>Upcoming across courses</h2>
+    <ul class="event-list" data-cal-list></ul>
+  </div>
+  <p class="footer">Degree hub: <a href="https://alinikkhah2001.github.io/AI_MSc/">AI MSc</a>. Repository: <a href="https://github.com/AliNikkhah2001/MSc_Fall_2026">MSc_Fall_2026</a>. <a href="worklog/">Semester work log</a>.</p>
+
 </div>
 <script src="assets/catalog.js" defer></script>
+<script src="assets/calendar.js" defer></script>
 </body>
 </html>

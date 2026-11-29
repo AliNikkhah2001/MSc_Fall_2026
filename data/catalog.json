@@ -1,7 +1,7 @@
 {
   "id": "fall-2026",
   "title": "Fall 2026",
-  "term": "1405–1406 · semester 1",
+  "term": "1405\u20131406 \u00b7 semester 1",
   "repo": "https://github.com/AliNikkhah2001/MSc_Fall_2026",
   "pages": "https://alinikkhah2001.github.io/MSc_Fall_2026/",
   "courses": [
@@ -11,14 +11,40 @@
       "title": "Deep Generative Models",
       "pages": "https://alinikkhah2001.github.io/DGM_25855/",
       "repo": "https://github.com/AliNikkhah2001/DGM_25855",
-      "summary": "Calendar, lectures, homeworks, study map, theory guide, and interactive slides.",
+      "summary": "Unified academic site: calendar, work log, slides, homeworks, prep, and study map.",
       "sections": [
-        {"label": "Calendar", "href": "https://alinikkhah2001.github.io/DGM_25855/calendar/"},
-        {"label": "Lectures", "href": "https://alinikkhah2001.github.io/DGM_25855/lectures/"},
-        {"label": "Homeworks", "href": "https://alinikkhah2001.github.io/DGM_25855/homeworks/"},
-        {"label": "Study map", "href": "https://alinikkhah2001.github.io/DGM_25855/study/"},
-        {"label": "Theory guide", "href": "https://alinikkhah2001.github.io/DGM_25855/study/guide/"},
-        {"label": "Interactive slides", "href": "https://alinikkhah2001.github.io/DGM_25855/study/slides/"}
+        {
+          "label": "Calendar",
+          "href": "https://alinikkhah2001.github.io/DGM_25855/calendar/"
+        },
+        {
+          "label": "Work log",
+          "href": "https://alinikkhah2001.github.io/DGM_25855/worklog/"
+        },
+        {
+          "label": "Lectures",
+          "href": "https://alinikkhah2001.github.io/DGM_25855/lectures/"
+        },
+        {
+          "label": "Homeworks",
+          "href": "https://alinikkhah2001.github.io/DGM_25855/homeworks/"
+        },
+        {
+          "label": "Prep",
+          "href": "https://alinikkhah2001.github.io/DGM_25855/homeworks/prep/"
+        },
+        {
+          "label": "Study map",
+          "href": "https://alinikkhah2001.github.io/DGM_25855/study/"
+        },
+        {
+          "label": "Theory guide",
+          "href": "https://alinikkhah2001.github.io/DGM_25855/study/guide/"
+        },
+        {
+          "label": "Interactive slides",
+          "href": "https://alinikkhah2001.github.io/DGM_25855/study/slides/"
+        }
       ]
     },
     {
@@ -27,11 +53,36 @@
       "title": "Security and Privacy in Machine Learning",
       "pages": "https://alinikkhah2001.github.io/SPML_40816/",
       "repo": "https://github.com/AliNikkhah2001/SPML_40816",
-      "summary": "Teaching deck, Homework 1 theory and practicals, resource catalog.",
+      "summary": "Unified academic site: calendar, work log, slides, homeworks, prep, and study map.",
       "sections": [
-        {"label": "Teach", "href": "https://alinikkhah2001.github.io/SPML_40816/teach/"},
-        {"label": "Homeworks", "href": "https://alinikkhah2001.github.io/SPML_40816/homeworks/"},
-        {"label": "Homework 1", "href": "https://alinikkhah2001.github.io/SPML_40816/hw1/"}
+        {
+          "label": "Calendar",
+          "href": "https://alinikkhah2001.github.io/SPML_40816/calendar/"
+        },
+        {
+          "label": "Work log",
+          "href": "https://alinikkhah2001.github.io/SPML_40816/worklog/"
+        },
+        {
+          "label": "Teach",
+          "href": "https://alinikkhah2001.github.io/SPML_40816/teach/"
+        },
+        {
+          "label": "Homeworks",
+          "href": "https://alinikkhah2001.github.io/SPML_40816/homeworks/"
+        },
+        {
+          "label": "Prep",
+          "href": "https://alinikkhah2001.github.io/SPML_40816/homeworks/prep/"
+        },
+        {
+          "label": "Study map",
+          "href": "https://alinikkhah2001.github.io/SPML_40816/study/"
+        },
+        {
+          "label": "Homework 1",
+          "href": "https://alinikkhah2001.github.io/SPML_40816/hw1/"
+        }
       ]
     },
     {
@@ -40,11 +91,36 @@
       "title": "Machine Learning Theory",
       "pages": "https://alinikkhah2001.github.io/MLT_40718/",
       "repo": "https://github.com/AliNikkhah2001/MLT_40718",
-      "summary": "Interactive theory deck and Homework 1 guide from Part 1 prerequisites through HW applications.",
+      "summary": "Unified academic site: calendar, work log, slides, homeworks, prep, and study map.",
       "sections": [
-        {"label": "Theory deck", "href": "https://alinikkhah2001.github.io/MLT_40718/platform/"},
-        {"label": "Homeworks", "href": "https://alinikkhah2001.github.io/MLT_40718/homeworks/"},
-        {"label": "HW1 guide", "href": "https://alinikkhah2001.github.io/MLT_40718/Homeworks/HW1/study/hw1-theory-guide.html"}
+        {
+          "label": "Calendar",
+          "href": "https://alinikkhah2001.github.io/MLT_40718/calendar/"
+        },
+        {
+          "label": "Work log",
+          "href": "https://alinikkhah2001.github.io/MLT_40718/worklog/"
+        },
+        {
+          "label": "Theory deck",
+          "href": "https://alinikkhah2001.github.io/MLT_40718/platform/"
+        },
+        {
+          "label": "Homeworks",
+          "href": "https://alinikkhah2001.github.io/MLT_40718/homeworks/"
+        },
+        {
+          "label": "Prep",
+          "href": "https://alinikkhah2001.github.io/MLT_40718/homeworks/prep/"
+        },
+        {
+          "label": "Study map",
+          "href": "https://alinikkhah2001.github.io/MLT_40718/study/"
+        },
+        {
+          "label": "HW1 guide",
+          "href": "https://alinikkhah2001.github.io/MLT_40718/Homeworks/HW1/study/hw1-theory-guide.html"
+        }
       ]
     },
     {
@@ -53,10 +129,36 @@
       "title": "Machine Learning Systems Engineering",
       "pages": "https://alinikkhah2001.github.io/MLSE_40925/",
       "repo": "https://github.com/AliNikkhah2001/MLSE_40925",
-      "summary": "Lecture slides and homework scaffold for ML systems engineering.",
+      "summary": "Unified academic site: calendar, work log, slides, homeworks, prep, and study map.",
       "sections": [
-        {"label": "Slides", "href": "https://alinikkhah2001.github.io/MLSE_40925/slides/"},
-        {"label": "Homeworks", "href": "https://alinikkhah2001.github.io/MLSE_40925/homeworks/"}
+        {
+          "label": "Calendar",
+          "href": "https://alinikkhah2001.github.io/MLSE_40925/calendar/"
+        },
+        {
+          "label": "Work log",
+          "href": "https://alinikkhah2001.github.io/MLSE_40925/worklog/"
+        },
+        {
+          "label": "Slides",
+          "href": "https://alinikkhah2001.github.io/MLSE_40925/slides/"
+        },
+        {
+          "label": "Interactive",
+          "href": "https://alinikkhah2001.github.io/MLSE_40925/slides/interactive/"
+        },
+        {
+          "label": "Homeworks",
+          "href": "https://alinikkhah2001.github.io/MLSE_40925/homeworks/"
+        },
+        {
+          "label": "Prep",
+          "href": "https://alinikkhah2001.github.io/MLSE_40925/homeworks/prep/"
+        },
+        {
+          "label": "Study map",
+          "href": "https://alinikkhah2001.github.io/MLSE_40925/study/"
+        }
       ]
     }
   ]

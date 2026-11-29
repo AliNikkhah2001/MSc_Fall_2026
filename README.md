@@ -26,3 +26,8 @@ git submodule update --init --recursive
 ```
 
 This semester is itself a submodule of [AI_MSc](https://github.com/AliNikkhah2001/AI_MSc).
+
+## Unified academic theme
+
+All AI MSc course pages share an elite academic classic theme (local OFL Google Fonts, calligraphy drop caps, calendar, work log, homework prep, and study map). See `assets/FONTS.md`.
+
