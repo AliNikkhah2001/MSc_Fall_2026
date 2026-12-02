@@ -10,3 +10,4 @@ _hub/
 _AI_MSc_parent/
 .cursor/
 .jupyter-logs/
+__pycache__/
