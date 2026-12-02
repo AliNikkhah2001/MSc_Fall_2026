@@ -1,0 +1,43 @@
+{
+  "core_idea": "Hessian as curvature; Taylor with remainder; GD step in quadratic model",
+  "hop1": [
+    "second derivatives / Hessian matrix",
+    "second-order Taylor expansion",
+    "positive definite bowls"
+  ],
+  "hop2": [
+    "first-order gradient review",
+    "quadratic forms xᵀHx",
+    "remainder / Lagrange form intuition"
+  ],
+  "sources": [
+    {
+      "title": "Boyd & Vandenberghe — Convex Optimization",
+      "url_or_path": "https://web.stanford.edu/~boyd/cvxbook/bv_cvxbook.pdf",
+      "kind": "textbook",
+      "why_useful": "Twice differentiable convexity via Hessian ⪰ 0.",
+      "quotes_or_outline": "Ch. 3.1.4"
+    },
+    {
+      "title": "Matrix Cookbook (local)",
+      "url_or_path": "courses/SPML_40816/teach/resources/books/matrix-cookbook.pdf",
+      "kind": "textbook",
+      "why_useful": "Hessian / Taylor identities.",
+      "quotes_or_outline": ""
+    },
+    {
+      "title": "SPML HW1 theory",
+      "url_or_path": "courses/SPML_40816/hw1/theory/hw1-theory-qa.pdf",
+      "kind": "course-pdf",
+      "why_useful": "Where local quadratic models show up in attack analysis.",
+      "quotes_or_outline": ""
+    }
+  ],
+  "gaps": [
+    "1-D bowl animation; when Hessian fails for ReLU nets"
+  ],
+  "module": "05-hessian-taylor",
+  "course": "SPML_40816",
+  "hard_problems_found": [],
+  "media_found": []
+}

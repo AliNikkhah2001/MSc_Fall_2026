@@ -1,0 +1,43 @@
+{
+  "core_idea": "High-d volume: thin shells, expected radius, adversarial implications",
+  "hop1": [
+    "volume scales as r^d",
+    "most volume in a thin shell",
+    "typical distance to boundary"
+  ],
+  "hop2": [
+    "ℓp ball nesting from module 02",
+    "Gaussian concentration from module 06",
+    "why ε-balls look “large” in high-d"
+  ],
+  "sources": [
+    {
+      "title": "Vershynin HDP — thin shell phenomenon",
+      "url_or_path": "https://webapps.math.uci.edu/~rvershyn/papers/HDP-book/HDP-2.pdf",
+      "kind": "textbook",
+      "why_useful": "99% volume within 5/n of surface; E‖X‖₂ = n/(n+1).",
+      "quotes_or_outline": "Exercises 0.7–0.8"
+    },
+    {
+      "title": "SPML HW1 Problem 2 geometry",
+      "url_or_path": "courses/SPML_40816/homeworks/HW1/SPML-HW1-Theoretical.pdf",
+      "kind": "course-pdf",
+      "why_useful": "Course problems on high-d volume / shells.",
+      "quotes_or_outline": "Problem 2(3)–(5)"
+    },
+    {
+      "title": "Szegedy et al. 2014 Intriguing properties",
+      "url_or_path": "https://arxiv.org/abs/1312.6199",
+      "kind": "article",
+      "why_useful": "Historical bridge: high-d geometry + tiny perturbations.",
+      "quotes_or_outline": "adversarial examples introduction"
+    }
+  ],
+  "hard_problems_found": [],
+  "gaps": [
+    "Interactive shell-thickness calculator; cite HW sample with solution sketch"
+  ],
+  "module": "07-high-dim-geometry",
+  "course": "SPML_40816",
+  "media_found": []
+}

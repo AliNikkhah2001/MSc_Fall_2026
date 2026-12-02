@@ -1,0 +1,71 @@
+{
+  "core_idea": "Projected gradient descent attack; best-iterate tracking; evaluation honesty",
+  "hop1": [
+    "iterated ascent + projection",
+    "ε-ball constraint set",
+    "attack success ≠ certified robustness"
+  ],
+  "hop2": [
+    "FGSM one-step baseline",
+    "dual-norm step directions",
+    "restarts / step size / iterations as eval knobs"
+  ],
+  "sources": [
+    {
+      "title": "Madry et al. 2018 — Towards Deep Learning Models Resistant to Adversarial Attacks",
+      "url_or_path": "https://arxiv.org/abs/1706.06083",
+      "kind": "article",
+      "why_useful": "PGD as universal first-order adversary; eval tables.",
+      "quotes_or_outline": "PGD 40-step MNIST; CW loss variant"
+    },
+    {
+      "title": "Local Madry PDF",
+      "url_or_path": "courses/SPML_40816/teach/resources/papers/madry2018-towards-deep-learning-resistant.pdf",
+      "kind": "article",
+      "why_useful": "Mirrored copy.",
+      "quotes_or_outline": ""
+    },
+    {
+      "title": "Carlini & Wagner 2017 — Towards Evaluating the Robustness of Neural Networks",
+      "url_or_path": "https://arxiv.org/abs/1608.04644",
+      "kind": "article",
+      "why_useful": "Evaluation pitfalls; strong attacks.",
+      "quotes_or_outline": "defensive distillation fails"
+    },
+    {
+      "title": "Local Carlini PDF",
+      "url_or_path": "courses/SPML_40816/teach/resources/papers/carlini2017-towards-evaluating-robustness.pdf",
+      "kind": "article",
+      "why_useful": "Mirrored copy.",
+      "quotes_or_outline": ""
+    },
+    {
+      "title": "Madry lab Lecture 11",
+      "url_or_path": "https://people.csail.mit.edu/madry/6.883-Spring18/files/lecture_11.pdf",
+      "kind": "course-pdf",
+      "why_useful": "Teaching notes FGSM vs PGD.",
+      "quotes_or_outline": ""
+    },
+    {
+      "title": "SPML Lec3",
+      "url_or_path": "courses/SPML_40816/slides/Lec3.pdf",
+      "kind": "course-pdf",
+      "why_useful": "Course PGD section.",
+      "quotes_or_outline": ""
+    },
+    {
+      "title": "P02 notebook",
+      "url_or_path": "courses/SPML_40816/hw1/practicals/P02_PGD_Decision_Boundary.ipynb",
+      "kind": "code",
+      "why_useful": "Practical PGD / decision boundary.",
+      "quotes_or_outline": ""
+    }
+  ],
+  "gaps": [
+    "GIF of PGD iterates in 2D loss landscape; playground"
+  ],
+  "module": "15-pgd-evaluation",
+  "course": "SPML_40816",
+  "hard_problems_found": [],
+  "media_found": []
+}

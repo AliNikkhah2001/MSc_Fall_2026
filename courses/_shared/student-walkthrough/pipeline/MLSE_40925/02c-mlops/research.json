@@ -1,0 +1,57 @@
+{
+  "core_idea": "MLOps myths vs reality; 10% ML / 90% engineering; tooling after pain",
+  "hop1": [
+    "MLOps = Dev+Ops for ML",
+    "automation levels",
+    "tool map only after failure modes named"
+  ],
+  "hop2": [
+    "CI/CD vs CT",
+    "feature stores / model registries (concepts)",
+    "toil reduction"
+  ],
+  "sources": [
+    {
+      "title": "Google Cloud MLOps architecture",
+      "url_or_path": "https://cloud.google.com/architecture/mlops-continuous-delivery-and-automation-pipelines-in-machine-learning",
+      "kind": "article",
+      "why_useful": "Canonical MLOps maturity / CT pipelines.",
+      "quotes_or_outline": ""
+    },
+    {
+      "title": "Applying SRE principles to MLOps pipelines",
+      "url_or_path": "https://cloud.google.com/blog/products/devops-sre/applying-sre-principles-to-your-mlops-pipelines",
+      "kind": "article",
+      "why_useful": "SRE lens on MLOps.",
+      "quotes_or_outline": "freshness SLOs"
+    },
+    {
+      "title": "Google Rules of ML",
+      "url_or_path": "https://developers.google.com/machine-learning/guides/rules-of-ml",
+      "kind": "article",
+      "why_useful": "Anti-hype engineering rules.",
+      "quotes_or_outline": ""
+    },
+    {
+      "title": "MLSE Lecture 2",
+      "url_or_path": "courses/MLSE_40925/slides/02_ML_System_Development_Life_Cycle.pdf",
+      "kind": "course-pdf",
+      "why_useful": "MLOps myths lecture.",
+      "quotes_or_outline": ""
+    },
+    {
+      "title": "Sculley technical debt",
+      "url_or_path": "https://proceedings.neurips.cc/paper_files/paper/2015/file/86df7dcfd896fcaf2674f757a2463eba-Paper.pdf",
+      "kind": "article",
+      "why_useful": "Why glue-code platforms appear.",
+      "quotes_or_outline": ""
+    }
+  ],
+  "gaps": [
+    "Myth→counterexample quiz items"
+  ],
+  "module": "02c-mlops",
+  "course": "MLSE_40925",
+  "hard_problems_found": [],
+  "media_found": []
+}

@@ -1,0 +1,107 @@
+{
+  "module": "08-hierarchical",
+  "course": "DGM_25855",
+  "status": "pass",
+  "agent": "verdict",
+  "audited_at": "2026-12-02",
+  "deck_path": "courses/DGM_25855/study/slides/decks/08-hierarchical.json",
+  "research_path": "courses/_shared/student-walkthrough/pipeline/DGM_25855/08-hierarchical/research.json",
+  "notes": "Strict audit: 14 slides (\u226512), \u22482290 stripped prose words, zero hard-fail short slides (playground short-with-rich OK; micro-quiz \u2248189w). Hop-2 clusters teach chain rule, tower/law of total expectation (StatProofBook + local discrete proof), and single-layer ELBO\u2013KL identity before hop-1 generative/inference factorizations and hop-0 three-term ELBO + L_H\u2264L_M. Ladder VAE history, discrete numeric toy, playground, SVG plate, Edinburgh IW-ELBO found hard practice, 4-item quiz, walkthrough voice. Soft flags only (OOD name; IW-ELBO gloss depth). Pass.",
+  "metrics": {
+    "n_slides": 14,
+    "prose_word_count": 2290,
+    "prose_word_count_method": "strip HTML tags, display/inline math, <svg>/<pre>/<code>; count Latin letter tokens \u22652 chars",
+    "length_bar": "pass_via_slide_count",
+    "slides_under_120_prose": [
+      {
+        "index": 9,
+        "words": 68,
+        "title": "Playground: discrete L_H and the gap",
+        "rich": true,
+        "rich_carries_explanation": true
+      }
+    ],
+    "hard_fail_short_slides": [],
+    "quiz_items": 4,
+    "has_playground": true,
+    "has_diagram_or_media": true,
+    "diagram_media_detail": [
+      "inline SVG generative + variational plate (slide 05)",
+      "pre.playground discrete L_H / gap (slide 09)"
+    ],
+    "gif_or_video_embed": false,
+    "gif_or_video_note": "No GIF/video in research.media_found; SVG + playground satisfy diagram requirement"
+  },
+  "checklist": {
+    "min_slides_or_words": {
+      "pass": true,
+      "detail": "14 \u2265 12 slides (prose \u22482290 < 3500 alone; OR satisfied by slide count)."
+    },
+    "per_slide_density": {
+      "pass": true,
+      "detail": "No non-rich slide under 120. Chain-rule hop2 \u2248121; playground short-with-rich OK; quiz \u2248189."
+    },
+    "two_hop_taught": {
+      "pass": true,
+      "detail": "Hop2: 3-var chain rule, tower property, single-layer ELBO reminder (full clusters). Hop1: generative factorization + bottom-up vs ladder inference. Hop0: three-term L_H derivation + L_H\u2264L_M. Explicit you-need-this-because bridges."
+    },
+    "micro_quiz_ge_3": {
+      "pass": true,
+      "detail": "4 items: outer E on fine KL; L_H vs L_M; generative factorization; equality case."
+    },
+    "orient_warmup_numerical": {
+      "pass": true,
+      "detail": "Orient+glossary; binary chain-rule atom 0.04; tower tiny numbers; end-to-end discrete ELBO toy + playground."
+    },
+    "derivation_with_why": {
+      "pass": true,
+      "detail": "Pair identity \u2192 substitute factorizations \u2192 three-term split with italic why on recon / coarse KL / outer E; L_H=L_M\u2212E[KL] with equality case \u2014 no bare theorem."
+    },
+    "history_applications": {
+      "pass": true,
+      "detail": "Ladder VAE (S\u00f8nderby et al. 2016) + Ermon blog + Tomczak/Murphy; course HW2 P2 + OOD/hierarchical image apps."
+    },
+    "code_or_playground": {
+      "pass": true,
+      "detail": "pre.playground enumerates discrete L_H, coarse/fine KL, nonnegative gap."
+    },
+    "diagram_or_media": {
+      "pass": true,
+      "detail": "SVG solid generative / dashed variational factorization."
+    },
+    "proof_sourced": {
+      "pass": true,
+      "detail": "StatProofBook law of total expectation + KL def; local discrete tower proof; Tomczak \u00a75.5.2 / HW2 walkthrough for L_H\u2264L_M."
+    },
+    "glossary_unexplained_terms": {
+      "pass": true,
+      "detail": "hierarchical VAE / coarse / fine / conditional independence / amortized inference via dfn; ELBO\u2013KL identity and tower property defined in hop2. Soft peripheral names under soft_flags only."
+    },
+    "hard_contest_problem": {
+      "pass": true,
+      "detail": "Edinburgh ATML Week 3 IW-ELBO \u2014 matches research; walkthrough pointer present; not invented."
+    },
+    "walkthrough_voice": {
+      "pass": true,
+      "detail": "Slow Master\u2019s tone; orient \u2192 warm-up \u2192 steps+why \u2192 corner \u2192 practice throughout."
+    }
+  },
+  "unexplained_terms": [],
+  "soft_flags_non_blocking": [
+    "OOD detection named in applications without a one-sentence gloss \u2014 optional.",
+    "IW-ELBO introduced as importance-weighted bound with PDF pointer rather than a full local derivation \u2014 acceptable for hard-practice pointer depth.",
+    "Total prose \u226a 3500; optional expand if preferring word bar.",
+    "No GIF/video embed (research gap)."
+  ],
+  "missing_hops": [],
+  "writer_self_check_delta": [
+    "Writer left no self-pass; independent audit upgrades to pass.",
+    "Hop2/hop1 clusters and discrete playground verified against research.json sources."
+  ],
+  "actions": [
+    "Optional: one-sentence gloss for OOD detection.",
+    "Optional: short local sketch of IW-ELBO log-average \u2265 average-log if you want the hard-practice box self-contained.",
+    "Optional: embed Ladder VAE figure/GIF if a reputable source appears.",
+    "No rewrite required for deep-teach pass."
+  ]
+}

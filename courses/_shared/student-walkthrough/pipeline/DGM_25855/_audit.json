@@ -1,0 +1,101 @@
+[
+  {
+    "id": "00-session",
+    "n": 7,
+    "words": 512,
+    "short_slides": 7,
+    "quiz": false,
+    "playground": false,
+    "pass_len": false
+  },
+  {
+    "id": "01-calculus",
+    "n": 9,
+    "words": 431,
+    "short_slides": 9,
+    "quiz": false,
+    "playground": false,
+    "pass_len": false
+  },
+  {
+    "id": "02-linear-algebra",
+    "n": 8,
+    "words": 374,
+    "short_slides": 8,
+    "quiz": false,
+    "playground": false,
+    "pass_len": false
+  },
+  {
+    "id": "03-convexity",
+    "n": 7,
+    "words": 321,
+    "short_slides": 7,
+    "quiz": false,
+    "playground": false,
+    "pass_len": false
+  },
+  {
+    "id": "04-probability",
+    "n": 8,
+    "words": 311,
+    "short_slides": 8,
+    "quiz": false,
+    "playground": false,
+    "pass_len": false
+  },
+  {
+    "id": "05-kl",
+    "n": 8,
+    "words": 268,
+    "short_slides": 8,
+    "quiz": false,
+    "playground": false,
+    "pass_len": false
+  },
+  {
+    "id": "06-gaussian-mc",
+    "n": 8,
+    "words": 305,
+    "short_slides": 8,
+    "quiz": false,
+    "playground": false,
+    "pass_len": false
+  },
+  {
+    "id": "07-vae",
+    "n": 10,
+    "words": 344,
+    "short_slides": 10,
+    "quiz": false,
+    "playground": false,
+    "pass_len": false
+  },
+  {
+    "id": "08-hierarchical",
+    "n": 8,
+    "words": 316,
+    "short_slides": 8,
+    "quiz": false,
+    "playground": false,
+    "pass_len": false
+  },
+  {
+    "id": "09-flows",
+    "n": 9,
+    "words": 312,
+    "short_slides": 9,
+    "quiz": false,
+    "playground": false,
+    "pass_len": false
+  },
+  {
+    "id": "10-hw-bridge",
+    "n": 8,
+    "words": 386,
+    "short_slides": 8,
+    "quiz": false,
+    "playground": false,
+    "pass_len": false
+  }
+]

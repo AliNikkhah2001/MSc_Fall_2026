@@ -1,0 +1,50 @@
+{
+  "core_idea": "Convex sets/functions preview; subgradients; regularized ERM hook",
+  "hop1": [
+    "convex combination / epigraph",
+    "subgradient inequality",
+    "regularized ERM"
+  ],
+  "hop2": [
+    "first-order methods intuition",
+    "where convexity meets concentration",
+    "why convex losses simplify analysis"
+  ],
+  "sources": [
+    {
+      "title": "Boyd & Vandenberghe",
+      "url_or_path": "https://web.stanford.edu/~boyd/cvxbook/bv_cvxbook.pdf",
+      "kind": "textbook",
+      "why_useful": "Convex sets/functions/subgradients.",
+      "quotes_or_outline": "Ch. 2–3, 9"
+    },
+    {
+      "title": "UML — convex learning problems",
+      "url_or_path": "https://www.cs.huji.ac.il/~shais/UnderstandingMachineLearning/understanding-machine-learning-theory-algorithms.pdf",
+      "kind": "textbook",
+      "why_useful": "Convex ERM examples.",
+      "quotes_or_outline": ""
+    },
+    {
+      "title": "StatProofBook Jensen",
+      "url_or_path": "https://statproofbook.github.io/P/jens-ineq.html",
+      "kind": "proof",
+      "why_useful": "Jensen as convexity corollary.",
+      "quotes_or_outline": ""
+    },
+    {
+      "title": "MIT 18.657 L3 notes — finite dictionary ERM",
+      "url_or_path": "https://ocw.mit.edu/courses/18-657-mathematics-of-machine-learning-fall-2015/e1c43cdb5ad222e94adbdf639b12b395_MIT18_657F15_L3.pdf",
+      "kind": "course-pdf",
+      "why_useful": "ERM excess risk + concentration bridge.",
+      "quotes_or_outline": "R(ĥ)≤R(h̄)+√(2log(2M/δ)/n)"
+    }
+  ],
+  "gaps": [
+    "Chord/epigraph drawing; link forward to module 07"
+  ],
+  "module": "03-convex",
+  "course": "MLT_40718",
+  "hard_problems_found": [],
+  "media_found": []
+}

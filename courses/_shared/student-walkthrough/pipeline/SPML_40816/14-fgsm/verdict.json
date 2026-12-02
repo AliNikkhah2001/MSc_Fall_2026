@@ -1,0 +1,101 @@
+{
+  "module": "14-fgsm",
+  "course": "SPML_40816",
+  "status": "pass",
+  "agent": "verdict",
+  "audited_at": "2026-12-02",
+  "deck_path": "courses/SPML_40816/teach/content/modules/14-fgsm.json",
+  "research_path": "courses/_shared/student-walkthrough/pipeline/SPML_40816/14-fgsm/research.json",
+  "notes": "Independent re-audit of writer self-pass. Confirmed: 16 slides, ~3660 stripped prose words, zero slides under 120 without rich blocks, 4-item quiz, playground, SVG + fgsm-box diagram, Goodfellow history + applications, and hop-2 taught as full clusters (partials/chain rule; L∞/L¹ dual; box argmax derived coordinate-wise; Taylor) before FGSM. No fabricated contest problem. Optional polish only — status pass stands.",
+  "metrics": {
+    "n_slides": 16,
+    "prose_word_count": 3660,
+    "prose_word_count_method": "strip HTML tags, display/inline math, <svg>/<pre>/<code>; count Latin letter tokens",
+    "writer_words_approx": 3258,
+    "length_bar": "pass_slides_and_words",
+    "slides_under_120_prose": [],
+    "hard_fail_short_slides": [],
+    "quiz_items": 4,
+    "has_playground": true,
+    "has_diagram_or_media": true,
+    "diagram_media_detail": [
+      "inline SVG L∞ box / sign pattern (slide 07)",
+      "plots fgsm-box canvas widget (slides 06–07)",
+      "pre.playground toy logistic FGSM (slide 12)"
+    ],
+    "gif_or_video_embed": false,
+    "gif_or_video_note": "research.media_found empty; DEEP_TEACHING allows diagram without GIF when no reputable short media found"
+  },
+  "checklist": {
+    "min_slides_or_words": {
+      "pass": true,
+      "detail": "16 ≥ 12 and ≈3660 ≥ 3500 prose words."
+    },
+    "per_slide_density": {
+      "pass": true,
+      "detail": "All 16 slide bodies ≥120 stripped prose words (independent recount). Writer claim of empty short_slide_indices confirmed."
+    },
+    "two_hop_taught": {
+      "pass": true,
+      "detail": "Hop2 slides 01–03 teach partials/∇ₓL, L∞ ball + dual L¹, and box linear argmax from definitions (tightness vs Hölder upper bound shown). Hop1 Taylor (04), then FGSM glue (06). Untargeted/targeted as dedicated hop1 goal slide. Not name-drops."
+    },
+    "micro_quiz_ge_3": {
+      "pass": true,
+      "detail": "4 items: numeric δ★ for g=(2,−5,0), why sign under L∞, large-ε/curvature failure, untargeted vs targeted."
+    },
+    "orient_warmup_numerical": {
+      "pass": true,
+      "detail": "Orient+glossary; 2D logistic toy with exact g, δ_F, linear vs true ΔL; playground repeats the toy."
+    },
+    "derivation_with_why": {
+      "pass": true,
+      "detail": "max gᵀδ over ‖δ‖∞≤ε derived coordinate-wise → ε sign(g), value ε‖g‖₁; Taylor lower bound sketch with remainder — no bare lemma."
+    },
+    "history_applications": {
+      "pass": true,
+      "detail": "Goodfellow et al. 2015 linear accumulation + adversarial training; Madry one-step vs PGD contrast; HW1/P01, transfer probes, debugging, evaluation honesty."
+    },
+    "code_or_playground": {
+      "pass": true,
+      "detail": "pre.playground logistic FGSM; draft-notes claim teach.js + shared playground wired."
+    },
+    "diagram_or_media": {
+      "pass": true,
+      "detail": "SVG + fgsm-box satisfy plot/diagram requirement. No GIF/video — acceptable given empty media_found."
+    },
+    "proof_sourced": {
+      "pass": true,
+      "detail": "Local dual-norm / box proof; Goodfellow 2015 + Madry Lec11 + Oberman–Finlay cited; course Lec3 / HW1 P4 bridge."
+    },
+    "glossary_unexplained_terms": {
+      "pass": true,
+      "detail": "Core terms introduced with dfn/def boxes (perturbation, L∞/L¹, dual, partials, ∇ₓL, sign, Taylor, FGSM, projection, PGD, adversarial training, untargeted/targeted). Peripheral forward references listed under soft_flags only — not bold/math blockers."
+    },
+    "hard_contest_problem": {
+      "pass": true,
+      "detail": "N/A — research.hard_problems_found empty; correctly not invented."
+    },
+    "walkthrough_voice": {
+      "pass": true,
+      "detail": "Slow Master’s tone; orient → warm-up → steps+why → corner/what-if → practice throughout."
+    }
+  },
+  "unexplained_terms": [],
+  "soft_flags_non_blocking": [
+    "CW (Carlini–Wagner) and AutoAttack appear as forward evaluation pointers without in-module definitions — acceptable as further-study names; optional one-liners.",
+    "‘Gradient masking’ / ‘label leaking’ mentioned in history watch box with light gloss only.",
+    "ReLU appears in a what-if before any definition; assumed from prior modules — optional dfn."
+  ],
+  "missing_hops": [],
+  "writer_self_check_delta": [
+    "Writer status=pass confirmed.",
+    "Writer words_approx 3258 underestimated; independent stripped count ≈3660.",
+    "Writer short_slide_indices=[] confirmed.",
+    "Writer no_unexplained_terms=true accepted for §4 bold/math/code rule; soft forward-reference flags noted only."
+  ],
+  "actions": [
+    "Optional: add one-sentence glosses for CW / AutoAttack / ReLU if you want zero soft_flags.",
+    "Optional: if a reputable FGSM demo GIF/video appears later, embed in figure.media.",
+    "No rewrite required for deep-teach pass."
+  ]
+}

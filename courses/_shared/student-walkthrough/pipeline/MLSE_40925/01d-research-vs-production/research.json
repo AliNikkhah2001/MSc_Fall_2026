@@ -1,0 +1,57 @@
+{
+  "core_idea": "Research vs production ML: latency vs throughput; fairness/interpretability rows",
+  "hop1": [
+    "different success metrics",
+    "latency vs throughput",
+    "data/fairness/interpretability constraints"
+  ],
+  "hop2": [
+    "offline accuracy ≠ online utility",
+    "A/B tests",
+    "ownership of incidents"
+  ],
+  "sources": [
+    {
+      "title": "Google Rules of ML",
+      "url_or_path": "https://developers.google.com/machine-learning/guides/rules-of-ml",
+      "kind": "article",
+      "why_useful": "Production heuristics vs research ambition.",
+      "quotes_or_outline": ""
+    },
+    {
+      "title": "A Brief Guide to Running ML Systems in Production (Google Research)",
+      "url_or_path": "https://research.google/pubs/a-brief-guide-to-running-ml-systems-in-production/",
+      "kind": "article",
+      "why_useful": "Prod ML ops principles.",
+      "quotes_or_outline": ""
+    },
+    {
+      "title": "Google SRE monitoring chapter",
+      "url_or_path": "https://sre.google/sre-book/monitoring-distributed-systems/",
+      "kind": "article",
+      "why_useful": "Four golden signals for services.",
+      "quotes_or_outline": "latency, traffic, errors, saturation"
+    },
+    {
+      "title": "MLSE Lecture 1",
+      "url_or_path": "courses/MLSE_40925/slides/01-Introduction.pdf",
+      "kind": "course-pdf",
+      "why_useful": "Research vs production lecture rows.",
+      "quotes_or_outline": ""
+    },
+    {
+      "title": "Sculley technical debt",
+      "url_or_path": "https://proceedings.neurips.cc/paper_files/paper/2015/file/86df7dcfd896fcaf2674f757a2463eba-Paper.pdf",
+      "kind": "article",
+      "why_useful": "Hidden feedback loops in prod.",
+      "quotes_or_outline": ""
+    }
+  ],
+  "gaps": [
+    "Four sticky-note comparison table as SVG"
+  ],
+  "module": "01d-research-vs-production",
+  "course": "MLSE_40925",
+  "hard_problems_found": [],
+  "media_found": []
+}

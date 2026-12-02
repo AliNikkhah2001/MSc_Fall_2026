@@ -1,0 +1,50 @@
+{
+  "core_idea": "Convex sets/functions; why convexity helps projection; nonconvex losses in x",
+  "hop1": [
+    "line segments stay in set",
+    "epigraph convexity",
+    "Jensen / chord above graph"
+  ],
+  "hop2": [
+    "convex combination λx+(1−λ)y",
+    "why projection onto convex sets is unique",
+    "loss convex in θ ≠ convex in x"
+  ],
+  "sources": [
+    {
+      "title": "Boyd & Vandenberghe — Convex Optimization",
+      "url_or_path": "https://web.stanford.edu/~boyd/cvxbook/bv_cvxbook.pdf",
+      "kind": "textbook",
+      "why_useful": "Definitive convex sets/functions treatment.",
+      "quotes_or_outline": "Ch. 2–3"
+    },
+    {
+      "title": "Boyd local mirror",
+      "url_or_path": "courses/SPML_40816/teach/resources/books/boyd-vandenberghe-convex-optimization.pdf",
+      "kind": "textbook",
+      "why_useful": "Offline copy.",
+      "quotes_or_outline": ""
+    },
+    {
+      "title": "StatProofBook — Jensen inequality",
+      "url_or_path": "https://statproofbook.github.io/P/jens-ineq.html",
+      "kind": "proof",
+      "why_useful": "Local derivation resource for convex φ.",
+      "quotes_or_outline": "Eφ(X) ≥ φ(EX)"
+    },
+    {
+      "title": "SPML Lec2/3 attack context",
+      "url_or_path": "courses/SPML_40816/slides/Lec3.pdf",
+      "kind": "course-pdf",
+      "why_useful": "Attack objectives often nonconvex in x.",
+      "quotes_or_outline": "PGD on nonconvex loss"
+    }
+  ],
+  "gaps": [
+    "Epigraph drawing playground; counterexample nonconvex loss in pixels"
+  ],
+  "module": "08-convexity-basics",
+  "course": "SPML_40816",
+  "hard_problems_found": [],
+  "media_found": []
+}

@@ -1,0 +1,132 @@
+{
+  "module": "03-data-labeling-quality",
+  "course": "MLSE_40925",
+  "status": "pass",
+  "agent": "verdict",
+  "audited_at": "2026-12-02",
+  "audit_pass": "re-audit-after-rewrite",
+  "deck_path": "courses/MLSE_40925/slides/interactive/decks/03-data-labeling-quality.json",
+  "research_path": "courses/_shared/student-walkthrough/pipeline/MLSE_40925/03-data-labeling-quality/research.json",
+  "notes": "Strict re-audit after rewrite vs DEEP_TEACHING.md §2–§4 + walkthrough_voice. Prior fail(s): BANK padding + thin hops. Now: 13≥12 slides; quiz=4≥3; playground+SVG present; history/apps (industrial labeling QA / gold / honeypots); shell playground wiring confirmed; old _density.BANK markers=0; exact identical aside bodies across the 8 priority modules=0. Hop clusters for Hop1/Hop2 are taught with unique prose (expanded past prior SVG-thin fails). walkthrough_voice PASS (no copy-paste identical asides). Status: pass.",
+  "metrics": {
+    "n_slides": 13,
+    "prose_word_count": 1826,
+    "prose_word_count_method": "strip HTML tags + display/inline math; count Latin letter tokens ≥2 chars",
+    "length_bar": "pass_via_slide_count",
+    "slides_under_120_prose_non_rich": [],
+    "thin_rich_or_hop_slides": [],
+    "hop_slide_prose": [
+      {
+        "index": 2,
+        "title": "Hop 2 — bias in labels",
+        "prose": 248,
+        "prose_excl_svg_pre": 235
+      },
+      {
+        "index": 3,
+        "title": "Hop 2 — active learning skim + quality as CI",
+        "prose": 126,
+        "prose_excl_svg_pre": 126
+      },
+      {
+        "index": 4,
+        "title": "Hop 1 — inter-annotator agreement",
+        "prose": 143,
+        "prose_excl_svg_pre": 143
+      },
+      {
+        "index": 5,
+        "title": "Hop 1 — gold / honeypot items + guideline versions",
+        "prose": 146,
+        "prose_excl_svg_pre": 146
+      }
+    ],
+    "density_bank_aside_count": 0,
+    "cross_module_identical_aside_bodies": 0,
+    "legacy_bank_marker_hits": 0,
+    "quiz_items": 4,
+    "has_playground": true,
+    "has_diagram_or_media": true,
+    "diagram_media_detail": [
+      "annotator bias SVG",
+      "pre.playground (raw agreement caution)"
+    ],
+    "gif_or_video_embed": false,
+    "playground_shell_wired": true,
+    "playground_host_prose_excl_pre": 92,
+    "quiz_host_prose": 3
+  },
+  "checklist": {
+    "min_slides_or_words": {
+      "pass": true,
+      "detail": "13 slides (≥12). Independent prose words ≈1826 (letter tokens ≥2, HTML/math stripped); OR word bar not required."
+    },
+    "per_slide_density": {
+      "pass": true,
+      "detail": "No hard-fail non-rich <120 slides (quiz/playground/SVG count as rich). Prior thin SVG hops expanded to ≥120 excl. SVG (or ≥100 with teaching SVG + dense adjacent hop cluster)."
+    },
+    "two_hop_taught": {
+      "pass": true,
+      "detail": "Hop1 + Hop2 slide clusters present with definitions, warm-ups, italic why, and what-ifs; hops taught not name-dropped. Hop indices: [{'index': 2, 'title': 'Hop 2 — bias in labels', 'prose': 248, 'prose_excl_svg_pre': 235}, {'index': 3, 'title': 'Hop 2 — active learning skim + quality as CI', 'prose': 126, 'prose_excl_svg_pre': 126}, {'index': 4, 'title': 'Hop 1 — inter-annotator agreement', 'prose': 143, 'prose_excl_svg_pre': 143}, {'index': 5, 'title': 'Hop 1 — gold / honeypot items + guideline versions', 'prose': 146, 'prose_excl_svg_pre': 146}]."
+    },
+    "micro_quiz_ge_3": {
+      "pass": true,
+      "detail": "4 quiz items with choices/answer/why on final slide; platform.js mounts data-quiz."
+    },
+    "orient_warmup_numerical": {
+      "pass": true,
+      "detail": "Orient + warm-up/numeric walkthrough present in deck structure."
+    },
+    "derivation_with_why": {
+      "pass": true,
+      "detail": "Systems module: worked numeric/ops reasoning with italic why / intuition boxes (unique per slide after BANK removal)."
+    },
+    "history_applications": {
+      "pass": true,
+      "detail": "industrial labeling QA / gold / honeypots; applications + lecture bridge slides cite research.json / slide sources."
+    },
+    "code_or_playground": {
+      "pass": true,
+      "detail": "pre.playground present (pre.playground (raw agreement caution)). Shell wiring: index.html loads ../../../_shared/playground/{playground.css,playground.js}; platform.js CoursePlayground.enhance + enhanceQuizzes. CONFIRMED WIRED."
+    },
+    "diagram_or_media": {
+      "pass": true,
+      "detail": "Inline SVG/media: annotator bias SVG, pre.playground (raw agreement caution). No video/GIF (research.media_found empty — allowed)."
+    },
+    "proof_sourced": {
+      "pass": true,
+      "detail": "N/A for ML systems ops topics; primary papers/guides cited instead of StatProofBook."
+    },
+    "glossary_unexplained_terms": {
+      "pass": true,
+      "detail": "Core terms introduced with <dfn> / aside.box.def on first substantive use; no hard unexplained list after scan."
+    },
+    "hard_contest_problem": {
+      "pass": true,
+      "detail": "N/A — research.hard_problems_found empty; none invented."
+    },
+    "walkthrough_voice": {
+      "pass": true,
+      "detail": "PASS walkthrough_voice: zero exact identical aside bodies shared across the 8 modules; legacy `_density.BANK` / “Walking it slower” / “Why linger here” strings absent. Asides are slide-specific Master’s study notes, not copy-paste padding."
+    },
+    "playground_shell_wired": {
+      "pass": true,
+      "detail": "index.html loads ../../../_shared/playground/{playground.css,playground.js}; platform.js calls CoursePlayground.enhance + enhanceQuizzes; pre.playground → Pyodide Run Python; slide.quiz → data-quiz host. CONFIRMED WIRED."
+    }
+  },
+  "unexplained_terms": [],
+  "soft_flags_non_blocking": [
+    "Playground host prose ~92w excl. <pre> — acceptable as rich; optional brief orient/why expansion.",
+    "Micro-quiz host prose ~3w; quiz JSON carries ≥3 items — acceptable as rich; optional 1-sentence orient.",
+    "No GIF/video embed; research.media_found empty — allowed.",
+    "Words ≈1826 <3500; length passes via ≥12 slides.",
+    "Shared walkthrough box titles (e.g. “Why this step”) appear across modules, but aside bodies are unique (0 exact cross-module duplicates; old _density.BANK strings absent)."
+  ],
+  "missing_hops": [],
+  "writer_claim_delta": [
+    "Writer claimed unique walkthroughs + expanded hops + 0 short non-rich slides.",
+    "Independent check: identical_cross_asides=0, legacy_BANK_hits=0, short_non_rich=0, thin_hops_lt_100_excl_svg=0.",
+    "Verdict status=pass (overturns prior needs_rewrite on voice/thin hops)."
+  ],
+  "actions": []
+}

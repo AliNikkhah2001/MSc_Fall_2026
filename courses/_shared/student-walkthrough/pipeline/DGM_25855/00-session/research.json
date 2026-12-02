@@ -1,0 +1,57 @@
+{
+  "module": "00-session",
+  "course": "DGM_25855",
+  "core_idea": "How to navigate the DGM interactive session and map modules to homework",
+  "hop1": [
+    "module-map",
+    "walkthrough-structure",
+    "where-lectures-live"
+  ],
+  "hop2": [
+    "prerequisites-list",
+    "HW1-vs-HW2-topics"
+  ],
+  "sources": [
+    {
+      "title": "DGM Presentation 0 — Logistics",
+      "url_or_path": "/home/ali/Documents/university/courses/DGM_25855/lectures/DGM_Presentation-0_Logistics.pdf",
+      "kind": "course-pdf",
+      "why_useful": "Prerequisites list and recommended books; orients what students are assumed to know.",
+      "quotes_or_outline": "Slide 5 prerequisites; slide 12 books (Tomczak, Murphy, Bishop)."
+    },
+    {
+      "title": "DGM theory guide PDF",
+      "url_or_path": "/home/ali/Documents/university/courses/DGM_25855/study/dgm-theory-guide.pdf",
+      "kind": "course-pdf",
+      "why_useful": "Local chapter map matching the interactive decks.",
+      "quotes_or_outline": "Chapters on probability, Jacobians, divergences, Gaussians, MC, VAEs, hierarchical latents, flows."
+    },
+    {
+      "title": "Study map",
+      "url_or_path": "/home/ali/Documents/university/courses/DGM_25855/study/study-map.md",
+      "kind": "course-pdf",
+      "why_useful": "Human-readable bridge from lectures/HW to study sections.",
+      "quotes_or_outline": "Links modules to HW parts."
+    },
+    {
+      "title": "Stanford CS236 Deep Generative Models",
+      "url_or_path": "https://deepgenerativemodels.github.io/",
+      "kind": "article",
+      "why_useful": "External parallel curriculum for students who want a second voice.",
+      "quotes_or_outline": "Notes + slides for AR, VAEs, flows."
+    }
+  ],
+  "hard_problems_found": [],
+  "media_found": [
+    {
+      "title": "Stanford CS236 course site",
+      "url_or_path": "https://deepgenerativemodels.github.io/",
+      "kind": "video",
+      "why_useful": "Lecture videos / notes hub cited already in deck."
+    }
+  ],
+  "gaps": [
+    "Keep this module intentionally light — no deep two-hop math expansion beyond navigation.",
+    "Optional: pull exact prerequisite checklist text from L0 into a glossary slide later."
+  ]
+}

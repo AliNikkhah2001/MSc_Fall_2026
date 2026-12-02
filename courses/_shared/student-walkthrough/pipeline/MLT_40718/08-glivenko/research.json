@@ -1,0 +1,71 @@
+{
+  "core_idea": "Empirical CDF; Glivenko–Cantelli uniform a.s. convergence; monotonicity / bracketing proof architecture",
+  "hop1": [
+    "F_n(t)=n⁻¹∑ 1{X_i≤t}",
+    "pointwise SLLN / McDiarmid+BC",
+    "sup_t |F_n−F|→0 a.s."
+  ],
+  "hop2": [
+    "indicators and Bernoulli variance",
+    "monotonicity of CDFs",
+    "finite ε-net / bracketing of ℝ"
+  ],
+  "sources": [
+    {
+      "title": "Shaikh — The Glivenko–Cantelli Theorem (notes)",
+      "url_or_path": "http://home.uchicago.edu/~amshaikh/webfiles/glivenko-cantelli.pdf",
+      "kind": "course-pdf",
+      "why_useful": "Full pedagogical proof via rational net + BC.",
+      "quotes_or_outline": "sup |F̂_n−F|→0 a.s."
+    },
+    {
+      "title": "Bartlett Stat210b Lecture 9 — Proof of GC",
+      "url_or_path": "https://www.stat.berkeley.edu/~bartlett/courses/2013spring-stat210b/notes/9notes.pdf",
+      "kind": "course-pdf",
+      "why_useful": "Concentration + symmetrization + finite restrictions proof.",
+      "quotes_or_outline": "Rademacher averages ≤√(2R² log|A|)"
+    },
+    {
+      "title": "Boucheron–Lugosi–Massart — empirical process suprema",
+      "url_or_path": "https://academic.oup.com/book/26549/chapter/195079051",
+      "kind": "textbook",
+      "why_useful": "Advanced chaining view after basic GC.",
+      "quotes_or_outline": "Ch. 13 expected suprema"
+    },
+    {
+      "title": "MIT 18.657 PS1 Problem 3 — Glivenko–Cantelli",
+      "url_or_path": "https://ocw.mit.edu/courses/18-657-mathematics-of-machine-learning-fall-2015/83e771a9b96fa08a6bac7bc783411491_MIT18_657F15_PS1.pdf",
+      "kind": "course-pdf",
+      "why_useful": "REAL problem: mean/var of F̂_n + uniform rate √(log(n/δ)/n).",
+      "quotes_or_outline": "Problem 3.1–3.2"
+    },
+    {
+      "title": "MIT PS1 local",
+      "url_or_path": "courses/MLT_40718/platform/sources/open/mit-18657-ps1.pdf",
+      "kind": "course-pdf",
+      "why_useful": "Offline.",
+      "quotes_or_outline": ""
+    },
+    {
+      "title": "Course notes / HW1 Problem 1(d)–(h)",
+      "url_or_path": "courses/MLT_40718/Homeworks/HW1/MLT_HW1.pdf",
+      "kind": "course-pdf",
+      "why_useful": "Course GC homework path.",
+      "quotes_or_outline": ""
+    }
+  ],
+  "hard_problems_found": [
+    {
+      "title": "MIT 18.657 Fall 2015 PS1 Problem 3 — Glivenko–Cantelli Theorem",
+      "url_or_path": "https://ocw.mit.edu/courses/18-657-mathematics-of-machine-learning-fall-2015/83e771a9b96fa08a6bac7bc783411491_MIT18_657F15_PS1.pdf",
+      "source": "MIT OCW 18.657 — Rigollet",
+      "note": "Includes a.s. pointwise via BC and high-probability uniform bound"
+    }
+  ],
+  "media_found": [],
+  "gaps": [
+    "Animated empirical CDF converging; bracketing figure SVG"
+  ],
+  "module": "08-glivenko",
+  "course": "MLT_40718"
+}

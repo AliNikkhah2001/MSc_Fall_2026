@@ -1,0 +1,92 @@
+{
+  "agent": "verdict",
+  "audited_at": "2026-12-02",
+  "course": "MLT_40718",
+  "scope": {
+    "primary_rewrite": [
+      "00-welcome",
+      "01-calculus",
+      "02-linalg",
+      "03-convex",
+      "04-probability",
+      "05-convergence",
+      "10-hw-apps",
+      "11-bridge"
+    ],
+    "sanity_recheck": [
+      "06-concentration",
+      "07-learning",
+      "08-glivenko",
+      "09-mom"
+    ]
+  },
+  "cross_module_identical_density_asides": 0,
+  "stock_slowdown_selfcheck_fingerprint": "absent_all_12_modules",
+  "statuses": {
+    "00-welcome": "pass",
+    "01-calculus": "pass",
+    "02-linalg": "pass",
+    "03-convex": "pass",
+    "04-probability": "pass",
+    "05-convergence": "pass",
+    "06-concentration": "pass",
+    "07-learning": "needs_rewrite",
+    "08-glivenko": "needs_rewrite",
+    "09-mom": "needs_rewrite",
+    "10-hw-apps": "pass",
+    "11-bridge": "pass"
+  },
+  "actions_by_module": {
+    "00-welcome": [
+      "None blocking; optional expand total prose toward 3500 words.",
+      "Optional GIF/video only if research.media_found gains a reputable source."
+    ],
+    "01-calculus": [
+      "None blocking; optional expand total prose toward 3500 words.",
+      "Optional GIF/video only if research.media_found gains a reputable source."
+    ],
+    "02-linalg": [
+      "None blocking; optional expand total prose toward 3500 words.",
+      "Optional GIF/video only if research.media_found gains a reputable source."
+    ],
+    "03-convex": [
+      "None blocking; optional expand total prose toward 3500 words.",
+      "Optional GIF/video only if research.media_found gains a reputable source."
+    ],
+    "04-probability": [
+      "None blocking; optional expand total prose toward 3500 words.",
+      "Optional GIF/video only if research.media_found gains a reputable source."
+    ],
+    "05-convergence": [
+      "None blocking; optional expand total prose toward 3500 words.",
+      "Optional GIF/video only if research.media_found gains a reputable source."
+    ],
+    "06-concentration": [
+      "None blocking; optional expand total prose toward 3500 words.",
+      "Optional GIF/video only if research.media_found gains a reputable source."
+    ],
+    "07-learning": [
+      "Expand hop2-hoeffding-union, numeric-finite-class, and quiz-further-learning each to ≥120 prose words (module-specific study notes — do NOT reintroduce stock Slow-down/Self-check pads).",
+      "Optionally fatten playground-sample-complexity orient text so rich carrier is clearly explanatory (≥40–50w).",
+      "Re-submit 07-learning for verdict after density restore."
+    ],
+    "08-glivenko": [
+      "Expand hop2-indicators, mcdiarmid-ecdf, numeric-worked-gc, quiz-further-gc to ≥120 prose each with GC-specific notes (no stock pads).",
+      "Fatten playground-ecdf orient/practice prose.",
+      "Re-submit 08-glivenko for verdict."
+    ],
+    "09-mom": [
+      "Expand numeric-worked-mom and quiz-further-mom to ≥120 prose with MoM-specific arithmetic/why (no stock pads).",
+      "Optionally expand playground-mom orient text.",
+      "Re-submit 09-mom for verdict."
+    ],
+    "10-hw-apps": [
+      "None blocking; optional expand total prose toward 3500 words.",
+      "Optional GIF/video only if research.media_found gains a reputable source."
+    ],
+    "11-bridge": [
+      "None blocking; optional expand total prose toward 3500 words.",
+      "Optional GIF/video only if research.media_found gains a reputable source."
+    ]
+  }
+}

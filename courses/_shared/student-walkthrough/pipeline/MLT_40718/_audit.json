@@ -1,0 +1,183 @@
+[
+  {
+    "file": "/home/ali/Documents/university/courses/MLT_40718/platform/content/modules/00-welcome.json",
+    "id": "00-welcome",
+    "n_slides": 12,
+    "words": 1713,
+    "short_slide_indices": [
+      5,
+      8,
+      9
+    ],
+    "has_quiz": true,
+    "has_playground": true,
+    "has_media": false,
+    "len_ok": true,
+    "deep_heuristic_pass": false
+  },
+  {
+    "file": "/home/ali/Documents/university/courses/MLT_40718/platform/content/modules/01-calculus.json",
+    "id": "01-calculus",
+    "n_slides": 12,
+    "words": 1919,
+    "short_slide_indices": [
+      7,
+      9
+    ],
+    "has_quiz": true,
+    "has_playground": true,
+    "has_media": false,
+    "len_ok": true,
+    "deep_heuristic_pass": false
+  },
+  {
+    "file": "/home/ali/Documents/university/courses/MLT_40718/platform/content/modules/02-linalg.json",
+    "id": "02-linalg",
+    "n_slides": 12,
+    "words": 1984,
+    "short_slide_indices": [
+      7,
+      9
+    ],
+    "has_quiz": true,
+    "has_playground": true,
+    "has_media": false,
+    "len_ok": true,
+    "deep_heuristic_pass": false
+  },
+  {
+    "file": "/home/ali/Documents/university/courses/MLT_40718/platform/content/modules/03-convex.json",
+    "id": "03-convex",
+    "n_slides": 12,
+    "words": 1801,
+    "short_slide_indices": [
+      8,
+      10
+    ],
+    "has_quiz": true,
+    "has_playground": true,
+    "has_media": false,
+    "len_ok": true,
+    "deep_heuristic_pass": false
+  },
+  {
+    "file": "/home/ali/Documents/university/courses/MLT_40718/platform/content/modules/04-probability.json",
+    "id": "04-probability",
+    "n_slides": 13,
+    "words": 1914,
+    "short_slide_indices": [
+      8,
+      10
+    ],
+    "has_quiz": true,
+    "has_playground": true,
+    "has_media": false,
+    "len_ok": true,
+    "deep_heuristic_pass": false
+  },
+  {
+    "file": "/home/ali/Documents/university/courses/MLT_40718/platform/content/modules/05-convergence.json",
+    "id": "05-convergence",
+    "n_slides": 13,
+    "words": 1963,
+    "short_slide_indices": [
+      8,
+      10
+    ],
+    "has_quiz": true,
+    "has_playground": true,
+    "has_media": false,
+    "len_ok": true,
+    "deep_heuristic_pass": false
+  },
+  {
+    "file": "/home/ali/Documents/university/courses/MLT_40718/platform/content/modules/06-concentration.json",
+    "id": "06-concentration",
+    "n_slides": 14,
+    "words": 2284,
+    "short_slide_indices": [
+      10
+    ],
+    "has_quiz": true,
+    "has_playground": true,
+    "has_media": false,
+    "len_ok": true,
+    "deep_heuristic_pass": false
+  },
+  {
+    "file": "/home/ali/Documents/university/courses/MLT_40718/platform/content/modules/07-learning.json",
+    "id": "07-learning",
+    "n_slides": 13,
+    "words": 2270,
+    "short_slide_indices": [
+      9,
+      10
+    ],
+    "has_quiz": true,
+    "has_playground": true,
+    "has_media": false,
+    "len_ok": true,
+    "deep_heuristic_pass": false
+  },
+  {
+    "file": "/home/ali/Documents/university/courses/MLT_40718/platform/content/modules/08-glivenko.json",
+    "id": "08-glivenko",
+    "n_slides": 13,
+    "words": 1919,
+    "short_slide_indices": [
+      4,
+      9
+    ],
+    "has_quiz": true,
+    "has_playground": true,
+    "has_media": false,
+    "len_ok": true,
+    "deep_heuristic_pass": false
+  },
+  {
+    "file": "/home/ali/Documents/university/courses/MLT_40718/platform/content/modules/09-mom.json",
+    "id": "09-mom",
+    "n_slides": 14,
+    "words": 1916,
+    "short_slide_indices": [
+      5,
+      9,
+      10
+    ],
+    "has_quiz": true,
+    "has_playground": true,
+    "has_media": false,
+    "len_ok": true,
+    "deep_heuristic_pass": false
+  },
+  {
+    "file": "/home/ali/Documents/university/courses/MLT_40718/platform/content/modules/10-hw-apps.json",
+    "id": "10-hw-apps",
+    "n_slides": 14,
+    "words": 2259,
+    "short_slide_indices": [
+      9,
+      11
+    ],
+    "has_quiz": true,
+    "has_playground": true,
+    "has_media": false,
+    "len_ok": true,
+    "deep_heuristic_pass": false
+  },
+  {
+    "file": "/home/ali/Documents/university/courses/MLT_40718/platform/content/modules/11-bridge.json",
+    "id": "11-bridge",
+    "n_slides": 13,
+    "words": 2153,
+    "short_slide_indices": [
+      8,
+      10
+    ],
+    "has_quiz": true,
+    "has_playground": true,
+    "has_media": false,
+    "len_ok": true,
+    "deep_heuristic_pass": false
+  }
+]

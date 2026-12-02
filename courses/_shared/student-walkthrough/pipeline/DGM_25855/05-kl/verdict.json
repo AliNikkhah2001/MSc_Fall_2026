@@ -1,0 +1,102 @@
+{
+  "module": "05-kl",
+  "course": "DGM_25855",
+  "status": "pass",
+  "agent": "verdict",
+  "audited_at": "2026-12-02",
+  "deck_path": "courses/DGM_25855/study/slides/decks/05-kl.json",
+  "research_path": "courses/_shared/student-walkthrough/pipeline/DGM_25855/05-kl/research.json",
+  "notes": "Independent re-audit after writer density rewrite (writer left status needs_rewrite / agent=writer). Confirmed: 18 slides, ≈3648 stripped prose words (≥3500), zero hard-fail short slides (video 13 and quiz 17 are <120 but host iframe/quiz rich blocks), 4-item quiz, playground, SVG + 3B1B iframe, 1951 history + VAE/density/compression apps, StatProofBook local Jensen nonnegativity, hop-1/2 taught as full clusters. Prior unexplained ELBO/Jeffreys/f-div/Wasserstein/MC/reparam are glossed in place. Status pass.",
+  "metrics": {
+    "n_slides": 18,
+    "prose_word_count": 3648,
+    "prose_word_count_method": "strip HTML tags, display/inline math, <svg>/<pre>/<code>/<iframe>; count Latin letter tokens ≥2 chars",
+    "writer_words_approx": 3877,
+    "length_bar": "pass_slides_and_words",
+    "slides_under_120_prose": [
+      {"index": 13, "words": 117, "title": "Video: cross-entropy, wasted bits, and KL (3Blue1Brown)", "rich": true},
+      {"index": 17, "words": 107, "title": "Micro-quiz", "rich": true}
+    ],
+    "hard_fail_short_slides": [],
+    "quiz_items": 4,
+    "has_playground": true,
+    "has_diagram_or_media": true,
+    "diagram_media_detail": [
+      "inline SVG bar comparison (slide 09)",
+      "pre.playground discrete KL (slide 11)",
+      "figure.media 3Blue1Brown iframe (slide 13)"
+    ],
+    "gif_or_video_embed": true,
+    "gif_or_video_note": "3B1B cross-entropy / KL YouTube iframe from research.media_found"
+  },
+  "checklist": {
+    "min_slides_or_words": {
+      "pass": true,
+      "detail": "18 ≥ 12 and ≈3648 ≥ 3500 prose words (independent recount; writer 3877 was slightly high)."
+    },
+    "per_slide_density": {
+      "pass": true,
+      "detail": "No non-rich slide under 120 prose words. Former thin Bernoulli/numeric slides expanded; only video+quiz hosts are short-with-rich."
+    },
+    "two_hop_taught": {
+      "pass": true,
+      "detail": "Hop1: expectation (02), log-mass/density (04), support/abs continuity (05), Shannon/cross-entropy (06). Hop2: sum/integral as expectation (03), bits vs nats (04), 0 log 0 (05), local Jensen for concave log (12). Explicit ‘you need this because’ bridges. Not name-drops."
+    },
+    "micro_quiz_ge_3": {
+      "pass": true,
+      "detail": "4 items: discrete KL identity, Bin vs Uniform asymmetry numeric, VAE support → ∞ failure, nats↔bits."
+    },
+    "orient_warmup_numerical": {
+      "pass": true,
+      "detail": "Orient+two-hop map; Bernoulli term-by-term warm-up; full Bin(2,1/2) vs Uniform{0,1,2} with flip order."
+    },
+    "derivation_with_why": {
+      "pass": true,
+      "detail": "KL as E_p[log p/q]; nonnegativity via concave-log Jensen derived locally; diagonal-Gaussian closed form with normalizer cancel + moment identities — no bare theorem."
+    },
+    "history_applications": {
+      "pass": true,
+      "detail": "Kullback & Leibler 1951 + MacKay relative entropy; VAE ELBO penalty, density estimation / MLE, compression wasted bits; reverse-KL mode-seeking aside."
+    },
+    "code_or_playground": {
+      "pass": true,
+      "detail": "pre.playground discrete KL Python cell."
+    },
+    "diagram_or_media": {
+      "pass": true,
+      "detail": "SVG bars + 3B1B iframe satisfy plot/media requirement."
+    },
+    "proof_sourced": {
+      "pass": true,
+      "detail": "StatProofBook D/kl, P/kl-nonneg, P/kl-nonsymm, P/kl-ent cited across slides; MacKay + course Lecture 2/4."
+    },
+    "glossary_unexplained_terms": {
+      "pass": true,
+      "detail": "ELBO glossary before use; support / absolute continuity / 0 log 0 / entropy / cross-entropy / nats-bits / Jeffreys / f-divergences / Wasserstein / Monte Carlo / reparameterization glossed. Soft forward names only under soft_flags."
+    },
+    "hard_contest_problem": {
+      "pass": true,
+      "detail": "N/A — research.hard_problems_found empty; not invented."
+    },
+    "walkthrough_voice": {
+      "pass": true,
+      "detail": "Slow Master’s tone; orient → warm-up → steps+why → corner/what-if → practice throughout."
+    }
+  },
+  "unexplained_terms": [],
+  "soft_flags_non_blocking": [
+    "‘Mode-seeking’ / ‘mass-covering’ appear in applications without dedicated dfn — optional one-liners.",
+    "No <dfn> tags; glossary uses aside.box.def — acceptable for this platform.",
+    "Writer prose count 3877 vs independent 3648 — still clears ≥3500."
+  ],
+  "missing_hops": [],
+  "writer_self_check_delta": [
+    "Writer left status=needs_rewrite awaiting re-verdict — upgraded to pass after independent metrics.",
+    "Writer short_slide_indices=[] confirmed for hard-fail set; video/quiz short-with-rich noted.",
+    "Prior unexplained-term list confirmed fixed in place."
+  ],
+  "actions": [
+    "Optional: one-sentence glosses for mode-seeking / mass-covering.",
+    "No rewrite required for deep-teach pass."
+  ]
+}

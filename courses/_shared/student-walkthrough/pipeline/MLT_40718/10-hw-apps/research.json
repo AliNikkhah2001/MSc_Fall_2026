@@ -1,0 +1,64 @@
+{
+  "core_idea": "Apply concentration toolkit to HW1: amplification, chromatic number, peaks, balanced cuts",
+  "hop1": [
+    "McDiarmid on combinatorial functionals",
+    "amplifying weak random algorithms",
+    "union bounds over peaks/cuts"
+  ],
+  "hop2": [
+    "bounded differences constants",
+    "Chernoff for amplification",
+    "when dependence blocks naive Hoeffding"
+  ],
+  "sources": [
+    {
+      "title": "MLT HW1 PDF",
+      "url_or_path": "courses/MLT_40718/Homeworks/HW1/MLT_HW1.pdf",
+      "kind": "course-pdf",
+      "why_useful": "Problems 4,6,7 etc.",
+      "quotes_or_outline": ""
+    },
+    {
+      "title": "Course notes",
+      "url_or_path": "courses/MLT_40718/Content/part1-lesson.pdf",
+      "kind": "course-pdf",
+      "why_useful": "Applications chapter.",
+      "quotes_or_outline": ""
+    },
+    {
+      "title": "Boucheron–Lugosi–Massart",
+      "url_or_path": "https://stephane-v-boucheron.fr/publication/mr-3185193/",
+      "kind": "textbook",
+      "why_useful": "Combinatorial concentration examples.",
+      "quotes_or_outline": ""
+    },
+    {
+      "title": "MIT PS1 Problem 4.1 bin packing",
+      "url_or_path": "https://ocw.mit.edu/courses/18-657-mathematics-of-machine-learning-fall-2015/83e771a9b96fa08a6bac7bc783411491_MIT18_657F15_PS1.pdf",
+      "kind": "course-pdf",
+      "why_useful": "Related McDiarmid-style combinatorial concentration.",
+      "quotes_or_outline": ""
+    },
+    {
+      "title": "Concentration notes local",
+      "url_or_path": "courses/MLT_40718/platform/sources/open/concentration-abhishek-2019.pdf",
+      "kind": "course-pdf",
+      "why_useful": "Extra worked inequalities.",
+      "quotes_or_outline": ""
+    }
+  ],
+  "hard_problems_found": [
+    {
+      "title": "MIT 18.657 PS1 Problem 4.1 — Bin packing concentration via bounded differences",
+      "url_or_path": "https://ocw.mit.edu/courses/18-657-mathematics-of-machine-learning-fall-2015/83e771a9b96fa08a6bac7bc783411491_MIT18_657F15_PS1.pdf",
+      "source": "MIT OCW 18.657",
+      "note": "Closely analogous to HW combinatorial concentration"
+    }
+  ],
+  "gaps": [
+    "Per-problem research pointers inside draft-notes for writer"
+  ],
+  "module": "10-hw-apps",
+  "course": "MLT_40718",
+  "media_found": []
+}

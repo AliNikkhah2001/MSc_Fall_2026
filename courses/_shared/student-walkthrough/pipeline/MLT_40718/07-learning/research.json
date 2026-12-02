@@ -1,0 +1,65 @@
+{
+  "core_idea": "Risk, empirical risk, ERM; pointwise vs simultaneous vs uniform convergence; finite-class log|H| price",
+  "hop1": [
+    "true risk R(h)=E[ℓ(h(X),Y)]",
+    "empirical risk R_n",
+    "ERM ĥ ∈ argmin R_n",
+    "uniform deviation sup_h |R−R_n|"
+  ],
+  "hop2": [
+    "i.i.d. samples",
+    "Hoeffding + union bound",
+    "infinite fair coins: pointwise OK, uniform fails"
+  ],
+  "sources": [
+    {
+      "title": "UML — ERM / PAC",
+      "url_or_path": "https://www.cs.huji.ac.il/~shais/UnderstandingMachineLearning/understanding-machine-learning-theory-algorithms.pdf",
+      "kind": "textbook",
+      "why_useful": "Standard ERM + finite class bounds.",
+      "quotes_or_outline": "Ch. on PAC / finite hypothesis classes"
+    },
+    {
+      "title": "UML local",
+      "url_or_path": "courses/MLT_40718/platform/sources/open/shalev-shwartz-uml.pdf",
+      "kind": "textbook",
+      "why_useful": "Offline.",
+      "quotes_or_outline": ""
+    },
+    {
+      "title": "MIT 18.657 L3 — learning with a finite dictionary",
+      "url_or_path": "https://ocw.mit.edu/courses/18-657-mathematics-of-machine-learning-fall-2015/e1c43cdb5ad222e94adbdf639b12b395_MIT18_657F15_L3.pdf",
+      "kind": "course-pdf",
+      "why_useful": "Theorem: R(ĥ)≤R(h̄)+√(2 log(2M/δ)/n).",
+      "quotes_or_outline": "excess risk decomposition"
+    },
+    {
+      "title": "Bartlett notes — why GC/ULNN for ERM",
+      "url_or_path": "https://www.stat.berkeley.edu/~bartlett/courses/2013spring-stat210b/notes/9notes.pdf",
+      "kind": "course-pdf",
+      "why_useful": "Excess risk ≤ 2 sup |P−P_n|; GC classes.",
+      "quotes_or_outline": ""
+    },
+    {
+      "title": "Course notes",
+      "url_or_path": "courses/MLT_40718/Content/part1-lesson.pdf",
+      "kind": "course-pdf",
+      "why_useful": "Course ERM chapter.",
+      "quotes_or_outline": ""
+    },
+    {
+      "title": "MLT HW1 Problem 3 infinite coins",
+      "url_or_path": "courses/MLT_40718/Homeworks/HW1/MLT_HW1.pdf",
+      "kind": "course-pdf",
+      "why_useful": "Pointwise vs uniform failure mode.",
+      "quotes_or_outline": ""
+    }
+  ],
+  "hard_problems_found": [],
+  "gaps": [
+    "Finite |H| sample-complexity calculator playground"
+  ],
+  "module": "07-learning",
+  "course": "MLT_40718",
+  "media_found": []
+}

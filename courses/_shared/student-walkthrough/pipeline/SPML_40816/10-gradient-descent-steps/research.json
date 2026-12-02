@@ -1,0 +1,56 @@
+{
+  "core_idea": "Gradient / sign steps; step size; oscillation on nonsmooth objectives",
+  "hop1": [
+    "x ← x − η∇f vs x ← x + η sign(∇f)",
+    "step-size η vs ε budget",
+    "projected steps"
+  ],
+  "hop2": [
+    "gradient direction from module 04",
+    "sign as dual of L∞",
+    "when linear approx is bad"
+  ],
+  "sources": [
+    {
+      "title": "3Blue1Brown — Gradient descent",
+      "url_or_path": "https://www.youtube.com/watch?v=IHZwWFHWa-w",
+      "kind": "video",
+      "why_useful": "Repeated downhill steps.",
+      "quotes_or_outline": ""
+    },
+    {
+      "title": "Goodfellow FGSM",
+      "url_or_path": "https://arxiv.org/abs/1412.6572",
+      "kind": "article",
+      "why_useful": "Sign step as closed-form L∞ maximizer of linear model.",
+      "quotes_or_outline": "η=ε sign(∇x J)"
+    },
+    {
+      "title": "Madry lab Lecture 11",
+      "url_or_path": "https://people.csail.mit.edu/madry/6.883-Spring18/files/lecture_11.pdf",
+      "kind": "course-pdf",
+      "why_useful": "FGSM vs iterated PGD steps.",
+      "quotes_or_outline": "δ=ε sign; PGD=iterated+project"
+    },
+    {
+      "title": "SPML HW1 Problem 4",
+      "url_or_path": "courses/SPML_40816/homeworks/HW1/SPML-HW1-Theoretical.pdf",
+      "kind": "course-pdf",
+      "why_useful": "Sign-step / oscillation exercises.",
+      "quotes_or_outline": "Problem 4(2)"
+    }
+  ],
+  "media_found": [
+    {
+      "title": "3B1B GD",
+      "url": "https://www.youtube.com/embed/IHZwWFHWa-w",
+      "kind": "youtube-embed"
+    }
+  ],
+  "gaps": [
+    "1-D nonsmooth oscillation numeric demo"
+  ],
+  "module": "10-gradient-descent-steps",
+  "course": "SPML_40816",
+  "hard_problems_found": []
+}

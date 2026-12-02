@@ -1,0 +1,112 @@
+{
+  "module": "09-flows",
+  "course": "DGM_25855",
+  "status": "pass",
+  "agent": "verdict",
+  "audited_at": "2026-12-02",
+  "deck_path": "courses/DGM_25855/study/slides/decks/09-flows.json",
+  "research_path": "courses/_shared/student-walkthrough/pipeline/DGM_25855/09-flows/research.json",
+  "notes": "Independent re-audit after slide-06 CoV expansion only (07-vae not reopened). Confirmed: 16 slides (≥12), ≈2137 stripped prose words (OR length bar via slides), zero hard-fail short slides. Prior thin slide 06 (‘Change of variables as a generative model’) now 169 prose with warm-up CoV numeric (N(0,1), y=2u) + italic why −log|det| + orientation-reversal absolute-value corner. Prior 02/12 density and ActNorm/diffeomorphism glossary still clear. Rich-OK shorts: video 03 (107), coupling SVG 08 (97), playground 09 (82), quiz 15 (79). Status pass.",
+  "metrics": {
+    "n_slides": 16,
+    "prose_word_count": 2137,
+    "prose_word_count_method": "strip HTML tags, display/inline math, <svg>/<pre>/<code>/<iframe>; count Latin letter tokens ≥2 chars",
+    "length_bar": "pass_via_slides_only",
+    "slides_under_120_prose": [
+      {"index": 3, "words": 107, "title": "Video: determinants as volume (3Blue1Brown)", "rich": true},
+      {"index": 8, "words": 97, "title": "Affine coupling (RealNVP)", "rich": true},
+      {"index": 9, "words": 82, "title": "Playground: coupling forward, inverse, log-det", "rich": true},
+      {"index": 15, "words": 79, "title": "Micro-quiz", "rich": true}
+    ],
+    "hard_fail_short_slides": [],
+    "prior_fail_slides_rechecked": [
+      {"index": 2, "words": 181, "title": "Hop 2: determinant as volume scale", "ok": true},
+      {"index": 6, "words": 169, "title": "Change of variables as a generative model", "ok": true},
+      {"index": 12, "words": 206, "title": "Glow: invertible 1×1 convolution + LU", "ok": true}
+    ],
+    "quiz_items": 4,
+    "has_playground": true,
+    "has_diagram_or_media": true,
+    "diagram_media_detail": [
+      "3Blue1Brown determinant iframe (slide 03)",
+      "SVG affine coupling diagram (slide 08)",
+      "pre.playground coupling forward/inverse/log-det (slide 09)",
+      "SVG dequantization unit-bin figure (slide 11)"
+    ],
+    "gif_or_video_embed": true,
+    "gif_or_video_note": "3B1B determinant YouTube iframe present"
+  },
+  "checklist": {
+    "min_slides_or_words": {
+      "pass": true,
+      "detail": "16 ≥ 12 slides (OR rule). Prose ≈2137 < 3500 — ok only because slide count clears."
+    },
+    "per_slide_density": {
+      "pass": true,
+      "detail": "No non-rich slide under 120 prose. Slide 06 cleared (119→169). Only video/SVG/playground/quiz hosts are short-with-rich."
+    },
+    "two_hop_taught": {
+      "pass": true,
+      "detail": "Hop2 clusters: det-as-volume, density vs mass / abs continuity + diffeomorphism, chain rule for compositions, VAE prior role."
+    },
+    "micro_quiz_ge_3": {
+      "pass": true,
+      "detail": "4 items: CoV log-density, coupling log-det independence, why dequantization, Glow HW log-det factor."
+    },
+    "orient_warmup_numerical": {
+      "pass": true,
+      "detail": "Orient+map; 1-D Uniform stretch; CoV numeric warm-up on slide 06; 2-D coupling playground."
+    },
+    "derivation_with_why": {
+      "pass": true,
+      "detail": "Change-of-variables with volume why + orientation |det|; coupling triangular Jacobian; dequantization; Glow HW/LU."
+    },
+    "history_applications": {
+      "pass": true,
+      "detail": "NICE→RealNVP→Glow→Flow++ with ActNorm gloss; Lecture 5 / HW2 bridge; applications on MAF slide."
+    },
+    "code_or_playground": {
+      "pass": true,
+      "detail": "pre.playground 2-D affine coupling forward/inverse/log-det."
+    },
+    "diagram_or_media": {
+      "pass": true,
+      "detail": "SVG coupling + dequantization figures and 3B1B iframe satisfy media bar."
+    },
+    "proof_sourced": {
+      "pass": true,
+      "detail": "StatProofBook pdf-invfct; RealNVP/Glow/Flow++/MAF citations; Lecture 5 / HW2."
+    },
+    "glossary_unexplained_terms": {
+      "pass": true,
+      "detail": "ActNorm and diffeomorphism remain glossed on first substantive use. Soft forward names (NICE acronym, MAF) only under soft_flags."
+    },
+    "hard_contest_problem": {
+      "pass": true,
+      "detail": "N/A — research.hard_problems_found empty; HW2 used for practice; not invented."
+    },
+    "walkthrough_voice": {
+      "pass": true,
+      "detail": "Walkthrough voice present across orient/warmup/why/corners."
+    }
+  },
+  "unexplained_terms": [],
+  "soft_flags_non_blocking": [
+    "NICE appears in history arc without a dedicated one-line expansion beyond paper context.",
+    "MAF full glossary arrives on slide 13 after earlier name-drop — optional earlier one-liner.",
+    "IAF named as cost-swap without numeric example — optional one-liner.",
+    "Prose ≈2137 < 3500 — passes only via ≥12 slides."
+  ],
+  "missing_hops": [],
+  "writer_self_check_delta": [
+    "Prior hard fail slide 06 (119 non-rich) cleared at 169 with CoV warm-up + orientation corner.",
+    "Prior 02/12 + ActNorm/diffeomorphism remain ok — no regression.",
+    "hard_fail_short_slides=[] confirmed.",
+    "07-vae not reopened (already pass)."
+  ],
+  "actions": [
+    "Optional: expand prose toward ≥3500 for dual length clearance.",
+    "Optional: earlier one-liner for MAF/IAF on first name-drop.",
+    "No rewrite required for deep-teach pass."
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "core_idea": "Localized patch attacks vs dense noise; location/transfer; next topics roadmap",
+  "hop1": [
+    "dense ℓp perturbation vs masked patch",
+    "Expectation over Transformation (EOT)",
+    "physical printability"
+  ],
+  "hop2": [
+    "PGD optimizer reused on patch pixels",
+    "universal vs per-image",
+    "location transfer failures"
+  ],
+  "sources": [
+    {
+      "title": "Brown et al. 2017 — Adversarial Patch",
+      "url_or_path": "https://arxiv.org/abs/1712.09665",
+      "kind": "article",
+      "why_useful": "Universal robust targeted patches; EOT.",
+      "quotes_or_outline": "A(p,x,l,t) operator"
+    },
+    {
+      "title": "Local Brown PDF",
+      "url_or_path": "courses/SPML_40816/teach/resources/papers/brown2017-adversarial-patch.pdf",
+      "kind": "article",
+      "why_useful": "Mirrored copy.",
+      "quotes_or_outline": ""
+    },
+    {
+      "title": "arXiv HTML Adversarial Patch",
+      "url_or_path": "https://arxiv.org/html/1712.09665",
+      "kind": "article",
+      "why_useful": "Readable HTML with figures.",
+      "quotes_or_outline": ""
+    },
+    {
+      "title": "P03 notebook",
+      "url_or_path": "courses/SPML_40816/hw1/practicals/P03_Patch_Attacks.ipynb",
+      "kind": "code",
+      "why_useful": "Course patch practical.",
+      "quotes_or_outline": ""
+    },
+    {
+      "title": "SPML teach how-to-add-topic (deck itself)",
+      "url_or_path": "courses/SPML_40816/teach/content/modules/16-patches-roadmap.json",
+      "kind": "course-pdf",
+      "why_useful": "Roadmap slide content.",
+      "quotes_or_outline": ""
+    }
+  ],
+  "gaps": [
+    "Reputable demo image/GIF of toaster patch; physical-world caveats slide"
+  ],
+  "module": "16-patches-roadmap",
+  "course": "SPML_40816",
+  "hard_problems_found": [],
+  "media_found": []
+}

@@ -1,0 +1,56 @@
+{
+  "core_idea": "ℓp norms and nesting of unit balls B_p ⊆ B_q for p < q",
+  "hop1": [
+    "vector coordinates / ℝⁿ",
+    "definition ‖x‖_p = (∑|x_i|^p)^{1/p}",
+    "unit ball geometry"
+  ],
+  "hop2": [
+    "absolute value and powers",
+    "monotonicity of t ↦ t^{q/p} on [0,1]",
+    "why max-norm is p→∞ limit"
+  ],
+  "sources": [
+    {
+      "title": "Vershynin HDP — ℓp norms and nesting",
+      "url_or_path": "https://webapps.math.uci.edu/~rvershyn/papers/HDP-book/HDP-2.pdf",
+      "kind": "textbook",
+      "why_useful": "‖x‖_q ≤ ‖x‖_p for p≤q; ball pictures.",
+      "quotes_or_outline": "§1.2; B_p ⊂ B_q"
+    },
+    {
+      "title": "Matrix Cookbook (local)",
+      "url_or_path": "courses/SPML_40816/teach/resources/books/matrix-cookbook.pdf",
+      "kind": "textbook",
+      "why_useful": "Quick norm identities for computation.",
+      "quotes_or_outline": "Norm / derivative tables"
+    },
+    {
+      "title": "SPML HW1 theoretical",
+      "url_or_path": "courses/SPML_40816/homeworks/HW1/SPML-HW1-Theoretical.pdf",
+      "kind": "course-pdf",
+      "why_useful": "Attack budgets use ℓp balls.",
+      "quotes_or_outline": "Problem 2 geometry"
+    },
+    {
+      "title": "3Blue1Brown — Essence of linear algebra playlist",
+      "url_or_path": "https://www.youtube.com/playlist?list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab",
+      "kind": "video",
+      "why_useful": "Visual linear-algebra warm-up before norms-as-geometry.",
+      "quotes_or_outline": "Basis / linear maps"
+    }
+  ],
+  "media_found": [
+    {
+      "title": "3B1B Essence of linear algebra",
+      "url": "https://www.youtube.com/playlist?list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab",
+      "kind": "youtube-playlist"
+    }
+  ],
+  "gaps": [
+    "SVG of ℓ1/ℓ2/ℓ∞ balls in 2D; Pyodide computing ‖(1,1)‖_p across p"
+  ],
+  "module": "02-vectors-lp-norms",
+  "course": "SPML_40816",
+  "hard_problems_found": []
+}

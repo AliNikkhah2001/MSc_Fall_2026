@@ -1,0 +1,86 @@
+{
+  "core_idea": "Concentration ladder: Markov→Chebyshev→union bound→Chernoff/Hoeffding→McDiarmid; sample complexity",
+  "hop1": [
+    "Markov / Chebyshev",
+    "union bound",
+    "Hoeffding / Chernoff method",
+    "McDiarmid bounded differences"
+  ],
+  "hop2": [
+    "nonnegative RVs / indicators",
+    "mgf / log-Laplace transform",
+    "inverting a tail bound → n(ε,δ)"
+  ],
+  "sources": [
+    {
+      "title": "StatProofBook — Markov",
+      "url_or_path": "https://statproofbook.github.io/P/mark-ineq.html",
+      "kind": "proof",
+      "why_useful": "Ladder first rung with full proof.",
+      "quotes_or_outline": "Pr(X≥a)≤E[X]/a"
+    },
+    {
+      "title": "StatProofBook — Chebyshev",
+      "url_or_path": "https://statproofbook.github.io/P/cheb-ineq.html",
+      "kind": "proof",
+      "why_useful": "Apply Markov to (X−μ)².",
+      "quotes_or_outline": ""
+    },
+    {
+      "title": "StatProofBook — Boole / union bound",
+      "url_or_path": "https://statproofbook.github.io/P/bool-ineq.html",
+      "kind": "proof",
+      "why_useful": "Finite-class workhorse.",
+      "quotes_or_outline": ""
+    },
+    {
+      "title": "Boucheron–Lugosi–Massart Concentration Inequalities",
+      "url_or_path": "https://stephane-v-boucheron.fr/publication/mr-3185193/",
+      "kind": "textbook",
+      "why_useful": "Canonical advanced reference (Hoeffding, bounded differences, empirical processes).",
+      "quotes_or_outline": "nonasymptotic theory of independence"
+    },
+    {
+      "title": "Concentration notes (local)",
+      "url_or_path": "courses/MLT_40718/platform/sources/open/concentration-abhishek-2019.pdf",
+      "kind": "course-pdf",
+      "why_useful": "Course-friendly concentration writeup.",
+      "quotes_or_outline": ""
+    },
+    {
+      "title": "MIT 18.657 PS1 Problem 4 — Concentration",
+      "url_or_path": "https://ocw.mit.edu/courses/18-657-mathematics-of-machine-learning-fall-2015/83e771a9b96fa08a6bac7bc783411491_MIT18_657F15_PS1.pdf",
+      "kind": "course-pdf",
+      "why_useful": "REAL grad exam-style concentration problems (bin packing McDiarmid; vector means).",
+      "quotes_or_outline": "Problem 4(1)–(3)"
+    },
+    {
+      "title": "MIT PS1 local mirror",
+      "url_or_path": "courses/MLT_40718/platform/sources/open/mit-18657-ps1.pdf",
+      "kind": "course-pdf",
+      "why_useful": "Offline copy.",
+      "quotes_or_outline": ""
+    },
+    {
+      "title": "MIT 18.657 L3 — Azuma / bounded differences / Bernstein",
+      "url_or_path": "https://ocw.mit.edu/courses/18-657-mathematics-of-machine-learning-fall-2015/e1c43cdb5ad222e94adbdf639b12b395_MIT18_657F15_L3.pdf",
+      "kind": "course-pdf",
+      "why_useful": "Teaching notes for next rungs after Hoeffding.",
+      "quotes_or_outline": ""
+    }
+  ],
+  "hard_problems_found": [
+    {
+      "title": "MIT 18.657 Fall 2015 PS1 Problem 4 — Concentration (bin packing + vector means + Rademacher)",
+      "url_or_path": "https://ocw.mit.edu/courses/18-657-mathematics-of-machine-learning-fall-2015/83e771a9b96fa08a6bac7bc783411491_MIT18_657F15_PS1.pdf",
+      "source": "MIT OCW 18.657 Mathematics of Machine Learning — Philippe Rigollet",
+      "note": "Real problem set; also mirrored at courses/MLT_40718/platform/sources/open/mit-18657-ps1.pdf"
+    }
+  ],
+  "gaps": [
+    "Interactive ladder: choose inequality → see rate; Bernstein variance-aware comparison"
+  ],
+  "module": "06-concentration",
+  "course": "MLT_40718",
+  "media_found": []
+}

@@ -1,0 +1,56 @@
+{
+  "core_idea": "Matrices as maps; SVD; spectral vs Frobenius norms",
+  "hop1": [
+    "matrix-vector product as linear map",
+    "singular values / SVD A=UΣVᵀ",
+    "operator (spectral) norm ‖A‖₂ = σ_max"
+  ],
+  "hop2": [
+    "orthogonal rotation intuition",
+    "Frobenius ‖A‖_F = (∑ σ_i²)^{1/2}",
+    "Lipschitz of linear map = operator norm"
+  ],
+  "sources": [
+    {
+      "title": "Gilbert Strang — SVD lecture (MIT OCW style video)",
+      "url_or_path": "https://www.youtube.com/watch?v=rYz83XPxiZo",
+      "kind": "video",
+      "why_useful": "Rectangular SVD: Av = σu story.",
+      "quotes_or_outline": "left/right singular vectors"
+    },
+    {
+      "title": "Vershynin HDP — operator norms / random matrices intro",
+      "url_or_path": "https://www.math.uci.edu/~rvershyn/papers/HDP-book/HDP-book.pdf",
+      "kind": "textbook",
+      "why_useful": "Spectral norms feed concentration later.",
+      "quotes_or_outline": "Norms of matrices chapters"
+    },
+    {
+      "title": "Matrix Cookbook (local)",
+      "url_or_path": "courses/SPML_40816/teach/resources/books/matrix-cookbook.pdf",
+      "kind": "textbook",
+      "why_useful": "Derivatives and SVD identities.",
+      "quotes_or_outline": ""
+    },
+    {
+      "title": "SPML Lec2",
+      "url_or_path": "courses/SPML_40816/slides/Lec2.pdf",
+      "kind": "course-pdf",
+      "why_useful": "Evasion attack setup that uses gradients through matrices.",
+      "quotes_or_outline": "Intriguing properties → evasion"
+    }
+  ],
+  "media_found": [
+    {
+      "title": "Strang SVD",
+      "url": "https://www.youtube.com/embed/rYz83XPxiZo",
+      "kind": "youtube-embed"
+    }
+  ],
+  "gaps": [
+    "2×2 diag(2,0.5) numeric SVD playground"
+  ],
+  "module": "03-matrices-svd-norms",
+  "course": "SPML_40816",
+  "hard_problems_found": []
+}

@@ -1,0 +1,39 @@
+{
+  "agent": "verdict",
+  "module": "13-lipschitz-stability",
+  "course": "SPML_40816",
+  "status": "pass",
+  "checklist": {
+    "min_slides_or_words": true,
+    "two_hop": true,
+    "micro_quiz": true,
+    "numerical_example": true,
+    "diagram_or_media": true,
+    "code_or_playground": true,
+    "history_applications": true,
+    "proof_sourced": true,
+    "no_unexplained_terms": true,
+    "walkthrough_voice": true
+  },
+  "metrics": {
+    "slides": 15,
+    "approx_prose_words": 4128,
+    "quiz_items": 5,
+    "min_slide_prose_words": 176
+  },
+  "prior_fails_recheck": {
+    "hop2_eigenvalue_rayleigh_before_sigma_max": "pass — dedicated Hop-2 slide (eigenpairs + Rayleigh max = λ_max) before operator-norm/SVD and before L(f_W)=σ_max derivation",
+    "bare_lambda_max": "pass — λ_max(A) defined via Av=λv on A=WᵀW with numeric eigenpairs before √λ_max naming",
+    "thin_svd": "pass — SVD framed as naming layer UΣVᵀ after Rayleigh justification; no longer the sole warrant for σ_max",
+    "undefined_spectral_normalization": "pass — <dfn>Spectral normalization</dfn> on first use (rescale W←W/‖W‖₂) plus glossary sweep"
+  },
+  "unexplained_terms": [],
+  "missing_hops": [],
+  "notes": [
+    "Length bar cleared (15 slides, ~4128 prose words; every slide ≥120 prose or rich media).",
+    "Two-hop graph present: Hop-2 suprema, eigenvalues/Rayleigh, operator norms/SVD; Hop-1 Lipschitz def, L(f_W)=‖W‖₂, composition product.",
+    "Ingredients present: orient/warm-up, local Rayleigh derivation with italic why, SVG diagram, Szegedy/Goodfellow history + video, HW1 practice, playground power iteration, 5-item micro-quiz including Rayleigh item, glossary/dfn coverage.",
+    "Did not reopen modules 02/09/14/15."
+  ],
+  "actions": []
+}

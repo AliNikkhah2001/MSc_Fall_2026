@@ -1,0 +1,112 @@
+{
+  "module": "10-hw-apps",
+  "course": "MLT_40718",
+  "status": "pass",
+  "agent": "verdict",
+  "audited_at": "2026-12-02",
+  "deck_path": "courses/MLT_40718/platform/content/modules/10-hw-apps.json",
+  "research_path": "courses/_shared/student-walkthrough/pipeline/MLT_40718/10-hw-apps/research.json",
+  "notes": "Pad purge re-audit. Stock pads 0/14; unique density. ER glossary+dfn present. Peaks P=1/3 derived via 3-permutation / unique-max symmetry (prior unexplained cleared). Diagram/playground shorts are rich carriers (≥55w). PASS.",
+  "metrics": {
+    "n_slides": 14,
+    "prose_word_count": 1848,
+    "prose_word_count_method": "strip HTML tags, display/inline math, <svg>/<pre>/<code>/<canvas>; count Latin letter tokens ≥2 chars",
+    "length_bar": "pass_via_slide_count",
+    "stock_pad_slide_indices": [],
+    "stock_pad_count": 0,
+    "slides_under_120_prose": [
+      {
+        "index": 9,
+        "id": "diagram-checklist",
+        "words": 64,
+        "title": "Diagram: which tool for which HW object?",
+        "rich": true,
+        "stock_pad": false,
+        "rich_carries_explanation": true
+      },
+      {
+        "index": 11,
+        "id": "playground-amp",
+        "words": 55,
+        "title": "Playground: amplification sample size",
+        "rich": true,
+        "stock_pad": false,
+        "rich_carries_explanation": true
+      }
+    ],
+    "hard_fail_short_slides": [],
+    "quiz_items": 4,
+    "has_playground": true,
+    "has_diagram_or_media": true,
+    "gif_or_video_embed": false,
+    "cross_module_identical_density_asides": 0
+  },
+  "checklist": {
+    "min_slides_or_words": {
+      "pass": true,
+      "detail": "14 slides, ~1848 prose words (pass_via_slide_count)"
+    },
+    "per_slide_density": {
+      "pass": true,
+      "detail": "hard_fail_short=[]; short_all=[(9, 64, True, True, 'diagram-checklist'), (11, 55, True, True, 'playground-amp')]"
+    },
+    "two_hop_taught": {
+      "pass": true,
+      "detail": "Hop clusters with warm-ups / you-need-this-because bridges present."
+    },
+    "micro_quiz_ge_3": {
+      "pass": true,
+      "detail": "4 quiz items on final/checklist slide"
+    },
+    "orient_warmup_numerical": {
+      "pass": true,
+      "detail": "Orient + warm-up/toy + worked numeric present"
+    },
+    "derivation_with_why": {
+      "pass": true,
+      "detail": "Local steps with why/intuition boxes; no bare theorem black boxes for core claims."
+    },
+    "history_applications": {
+      "pass": true,
+      "detail": "History/applications slide present"
+    },
+    "code_or_playground": {
+      "pass": true,
+      "detail": "pre.playground present"
+    },
+    "diagram_or_media": {
+      "pass": true,
+      "detail": "inline SVG and/or canvas present (no GIF/video required when research.media_found empty)"
+    },
+    "proof_sourced": {
+      "pass": true,
+      "detail": "Local derivations + StatProofBook / course / survey pointers where relevant"
+    },
+    "glossary_unexplained_terms": {
+      "pass": true,
+      "detail": "None unexplained under §4"
+    },
+    "hard_contest_problem": {
+      "pass": true,
+      "detail": "Only use research.hard_problems_found; none fabricated"
+    },
+    "walkthrough_voice": {
+      "pass": true,
+      "detail": "Stock Slow-down/Self-check pads purged; unique-density asides are module-specific (no cross-module identical hashes)."
+    },
+    "no_cross_module_identical_density": {
+      "pass": true,
+      "detail": "Cross-module identical unique-density aside hashes: 0 (full-norm and prefix80 scans)."
+    }
+  },
+  "unexplained_terms": [],
+  "missing_hops": [],
+  "soft_flags_non_blocking": [
+    "No standalone Glossary: peaks box — definition lives inside coloring-peaks derivation.",
+    "Prose ≪ 3500."
+  ],
+  "actions": [
+    "None blocking; optional expand total prose toward 3500 words.",
+    "Optional GIF/video only if research.media_found gains a reputable source."
+  ]
+}

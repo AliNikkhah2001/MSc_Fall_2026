@@ -1,0 +1,50 @@
+{
+  "core_idea": "Gaussian vectors, χ² energy, concentration of norms (typical ≈ almost sure)",
+  "hop1": [
+    "standard normal coordinates",
+    "‖g‖₂² ~ χ²_n",
+    "concentration: ‖g‖₂ ≈ √n"
+  ],
+  "hop2": [
+    "expectation / variance of Gaussians",
+    "sub-Gaussian tails intuition",
+    "column norms of Gaussian matrices"
+  ],
+  "sources": [
+    {
+      "title": "Vershynin HDP — concentration of the norm / thin shell",
+      "url_or_path": "https://webapps.math.uci.edu/~rvershyn/papers/HDP-book/HDP-2.pdf",
+      "kind": "textbook",
+      "why_useful": "‖X‖₂ concentrates around √n; thin shell exercises.",
+      "quotes_or_outline": "Ex. 0.7–0.8; Ch. 3"
+    },
+    {
+      "title": "Vershynin notes mirror",
+      "url_or_path": "https://kiranvodrahalli.github.io/notes/vershynin_HDP.pdf",
+      "kind": "course-pdf",
+      "why_useful": "Lecture-style writeup of norm concentration.",
+      "quotes_or_outline": "Thm: concentration of the norm"
+    },
+    {
+      "title": "Boucheron–Lugosi–Massart concentration book",
+      "url_or_path": "https://stephane-v-boucheron.fr/publication/mr-3185193/",
+      "kind": "textbook",
+      "why_useful": "General concentration toolkit beyond Gaussians.",
+      "quotes_or_outline": "sums / bounded differences"
+    },
+    {
+      "title": "MISSING_SOURCES — Vershynin download note",
+      "url_or_path": "courses/SPML_40816/teach/resources/notes/MISSING_SOURCES.md",
+      "kind": "course-pdf",
+      "why_useful": "Local pointer if PDF not mirrored.",
+      "quotes_or_outline": ""
+    }
+  ],
+  "gaps": [
+    "Histogram of ‖g‖₂ for n=100; χ² playground"
+  ],
+  "module": "06-gaussians-concentration",
+  "course": "SPML_40816",
+  "hard_problems_found": [],
+  "media_found": []
+}

@@ -1,0 +1,57 @@
+{
+  "core_idea": "What ML systems design asks: maintainability ↔ adaptability; question list",
+  "hop1": [
+    "requirements & constraints",
+    "interfaces between data/model/serving",
+    "adaptability under distribution shift"
+  ],
+  "hop2": [
+    "SLIs/SLOs as design inputs",
+    "ownership boundaries",
+    "config as code"
+  ],
+  "sources": [
+    {
+      "title": "Chip Huyen DMLS",
+      "url_or_path": "https://www.oreilly.com/library/view/designing-machine-learning/9781098107956/",
+      "kind": "textbook",
+      "why_useful": "Design decisions in system context.",
+      "quotes_or_outline": ""
+    },
+    {
+      "title": "Google Rules of ML",
+      "url_or_path": "https://developers.google.com/machine-learning/guides/rules-of-ml",
+      "kind": "article",
+      "why_useful": "Practical design heuristics.",
+      "quotes_or_outline": "pipeline solid end-to-end"
+    },
+    {
+      "title": "Google SRE — Service Level Objectives",
+      "url_or_path": "https://sre.google/sre-book/service-level-objectives/",
+      "kind": "article",
+      "why_useful": "SLO thinking as systems design language.",
+      "quotes_or_outline": "error budgets"
+    },
+    {
+      "title": "MLSE Lecture 1",
+      "url_or_path": "courses/MLSE_40925/slides/01-Introduction.pdf",
+      "kind": "course-pdf",
+      "why_useful": "Course systems-design framing.",
+      "quotes_or_outline": ""
+    },
+    {
+      "title": "Sculley technical debt",
+      "url_or_path": "https://proceedings.neurips.cc/paper_files/paper/2015/file/86df7dcfd896fcaf2674f757a2463eba-Paper.pdf",
+      "kind": "article",
+      "why_useful": "Anti-patterns to design against.",
+      "quotes_or_outline": "entanglement, undeclared consumers"
+    }
+  ],
+  "gaps": [
+    "Five-piece product worksheet template"
+  ],
+  "module": "01b-systems-design",
+  "course": "MLSE_40925",
+  "hard_problems_found": [],
+  "media_found": []
+}

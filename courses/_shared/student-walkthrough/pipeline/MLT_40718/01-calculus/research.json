@@ -1,0 +1,50 @@
+{
+  "core_idea": "Limits, series tails, exp vs poly; derivatives for optimizing Chernoff bounds",
+  "hop1": [
+    "sequence/series convergence",
+    "exp dominates polynomials",
+    "d/dt of mgf / Chernoff exponent"
+  ],
+  "hop2": [
+    "log and exp derivatives",
+    "geometric series sum",
+    "why we minimize the Chernoff upper bound"
+  ],
+  "sources": [
+    {
+      "title": "Course Part-1 lesson PDF",
+      "url_or_path": "courses/MLT_40718/Content/part1-lesson.pdf",
+      "kind": "course-pdf",
+      "why_useful": "Course calculus-in-service-of-tails framing.",
+      "quotes_or_outline": ""
+    },
+    {
+      "title": "Najafi part1 lesson local open",
+      "url_or_path": "courses/MLT_40718/platform/sources/open/najafi-part1-lesson.pdf",
+      "kind": "course-pdf",
+      "why_useful": "Open mirror.",
+      "quotes_or_outline": ""
+    },
+    {
+      "title": "Boucheron–Lugosi–Massart",
+      "url_or_path": "https://stephane-v-boucheron.fr/publication/mr-3185193/",
+      "kind": "textbook",
+      "why_useful": "Chernoff method context once calculus ready.",
+      "quotes_or_outline": "mgf / Legendre transform intuition"
+    },
+    {
+      "title": "MIT 18.657 Lecture notes (OCW hub)",
+      "url_or_path": "https://ocw.mit.edu/courses/18-657-mathematics-of-machine-learning-fall-2015/",
+      "kind": "course-pdf",
+      "why_useful": "Parallel grad course calculus uses.",
+      "quotes_or_outline": ""
+    }
+  ],
+  "gaps": [
+    "Numeric Chernoff dial playground"
+  ],
+  "module": "01-calculus",
+  "course": "MLT_40718",
+  "hard_problems_found": [],
+  "media_found": []
+}

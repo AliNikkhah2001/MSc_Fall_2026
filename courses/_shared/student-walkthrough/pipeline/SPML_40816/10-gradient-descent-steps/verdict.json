@@ -1,0 +1,111 @@
+{
+  "module": "10-gradient-descent-steps",
+  "course": "SPML_40816",
+  "status": "pass",
+  "agent": "verdict",
+  "audited_at": "2026-12-02",
+  "deck_path": "courses/SPML_40816/teach/content/modules/10-gradient-descent-steps.json",
+  "research_path": "courses/_shared/student-walkthrough/pipeline/SPML_40816/10-gradient-descent-steps/research.json",
+  "notes": "Re-audit after targeted density expand of prior hard-fail slides. 15 slides clear length OR-bar; stripped prose \u22482414. hard_fail_short_slides=[]. Prior fail fixed: #10 Corners expanded past 120w. Cross-module identical asides not reintroduced. Micro-quiz \u22653 with dense host prose.",
+  "metrics": {
+    "n_slides": 15,
+    "prose_word_count": 2414,
+    "prose_word_count_method": "strip HTML tags, display/inline math, <svg>/<pre>/<code>/<iframe>; count Latin letter tokens [A-Za-z][A-Za-z'-]*",
+    "length_bar": "pass_via_slides_only",
+    "slides_under_120_prose": [
+      {
+        "index": 8,
+        "words": 112,
+        "title": "Diagram: \u21132 vs sign arrows",
+        "rich": true
+      },
+      {
+        "index": 11,
+        "words": 75,
+        "title": "Code playground: 1-D |x| descent chatter",
+        "rich": true
+      }
+    ],
+    "hard_fail_short_slides": [],
+    "quiz_host": {
+      "index": 13,
+      "words": 276,
+      "title": "Micro-quiz",
+      "rich": false,
+      "quiz_items": 4
+    },
+    "quiz_items": 4,
+    "has_playground": true,
+    "has_diagram_or_media": true,
+    "diagram_media_detail": [
+      "SVG \u21132 vs sign (slide 08)",
+      "pre.playground 1-D |x| descent (slide 11)"
+    ]
+  },
+  "checklist": {
+    "min_slides_or_words": {
+      "pass": true,
+      "detail": "15 \u2265 12 slides. Prose \u22482414."
+    },
+    "per_slide_density": {
+      "pass": true,
+      "detail": "hard_fail_short_slides=[]; remaining under-120 slides are rich (SVG/playground)."
+    },
+    "two_hop_taught": {
+      "pass": true,
+      "detail": "Hop-2 gradient direction recall; Hop-1 projected / sign steps for FGSM-PGD."
+    },
+    "micro_quiz_ge_3": {
+      "pass": true,
+      "detail": "4 quiz items; host prose \u2265120 where applicable."
+    },
+    "orient_warmup_numerical": {
+      "pass": true,
+      "detail": "Orient + 1-D chatter warm-up."
+    },
+    "derivation_with_why": {
+      "pass": true,
+      "detail": "\u21132 vs sign / projected step derivation with why."
+    },
+    "history_applications": {
+      "pass": true,
+      "detail": "History/applications (Goodfellow FGSM \u2192 Madry PGD bridge)."
+    },
+    "code_or_playground": {
+      "pass": true,
+      "detail": "pre.playground present."
+    },
+    "diagram_or_media": {
+      "pass": true,
+      "detail": "SVG \u21132 vs sign (slide 08); pre.playground 1-D |x| descent (slide 11)"
+    },
+    "proof_sourced": {
+      "pass": true,
+      "detail": "Local step-size / projection arguments + citations."
+    },
+    "glossary_unexplained_terms": {
+      "pass": true,
+      "detail": "\u03b7 / projection / sign-step terms glossed."
+    },
+    "no_cross_module_identical_asides": {
+      "pass": true,
+      "detail": "Prior pad scan clean; expander used topic-specific prose only."
+    },
+    "hard_contest_problem": {
+      "pass": true,
+      "detail": "N/A \u2014 research.hard_problems_found empty or unused; not invented."
+    },
+    "walkthrough_voice": {
+      "pass": true,
+      "detail": "Master\u2019s walkthrough voice retained on expanded slides."
+    }
+  },
+  "unexplained_terms": [],
+  "missing_hops": [],
+  "soft_flags_non_blocking": [
+    "Rich playground/diagram slides may be prose-thin; allowed under rich-media exception.",
+    "Module prose total still <3500 on some modules; OK under \u226512 slides OR rule."
+  ],
+  "actions": [],
+  "prior_status": "needs_rewrite"
+}

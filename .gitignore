@@ -1,3 +1,12 @@
-_shared/
+# Keep local hub/parent mirrors out of the semester repo, but track shared
+# deep-teaching specs used by all course submodules.
+_shared/*
+!_shared/student-walkthrough/
+!_shared/student-walkthrough/**
+!_shared/playground/
+!_shared/playground/**
+!_shared/student-theory.css
 _hub/
 _AI_MSc_parent/
+.cursor/
+.jupyter-logs/

@@ -1,0 +1,57 @@
+{
+  "core_idea": "GenAI scaling laws intuition and cost as a first-class systems metric",
+  "hop1": [
+    "compute/data/parameters scaling",
+    "inference cost vs training cost",
+    "emergent behavior as ops headache"
+  ],
+  "hop2": [
+    "FLOPs / tokens as billable units",
+    "capacity planning",
+    "when smaller distilled models win"
+  ],
+  "sources": [
+    {
+      "title": "Kaplan et al. 2020 — Scaling Laws for Neural Language Models",
+      "url_or_path": "https://arxiv.org/abs/2001.08361",
+      "kind": "article",
+      "why_useful": "Empirical scaling law reference from course sources index.",
+      "quotes_or_outline": ""
+    },
+    {
+      "title": "Dettmers et al. — LLM.int8()",
+      "url_or_path": "https://arxiv.org/abs/2208.07339",
+      "kind": "article",
+      "why_useful": "Quantization as cost lever.",
+      "quotes_or_outline": ""
+    },
+    {
+      "title": "Google Cloud — Applying SRE to MLOps",
+      "url_or_path": "https://cloud.google.com/blog/products/devops-sre/applying-sre-principles-to-your-mlops-pipelines",
+      "kind": "article",
+      "why_useful": "Efficiency / capacity for ML pipelines.",
+      "quotes_or_outline": "serving efficiency"
+    },
+    {
+      "title": "MLSE Lecture 1",
+      "url_or_path": "courses/MLSE_40925/slides/01-Introduction.pdf",
+      "kind": "course-pdf",
+      "why_useful": "Course GenAI/cost discussion.",
+      "quotes_or_outline": ""
+    },
+    {
+      "title": "Chip Huyen DMLS",
+      "url_or_path": "https://www.oreilly.com/library/view/designing-machine-learning/9781098107956/",
+      "kind": "textbook",
+      "why_useful": "Cost/latency tradeoffs in serving.",
+      "quotes_or_outline": ""
+    }
+  ],
+  "gaps": [
+    "Toy cost ledger spreadsheet/playground"
+  ],
+  "module": "01c-genai-scale-cost",
+  "course": "MLSE_40925",
+  "hard_problems_found": [],
+  "media_found": []
+}

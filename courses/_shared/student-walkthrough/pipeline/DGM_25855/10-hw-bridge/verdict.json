@@ -1,0 +1,116 @@
+{
+  "module": "10-hw-bridge",
+  "course": "DGM_25855",
+  "status": "pass",
+  "agent": "verdict",
+  "audited_at": "2026-12-02",
+  "deck_path": "courses/DGM_25855/study/slides/decks/10-hw-bridge.json",
+  "research_path": "courses/_shared/student-walkthrough/pipeline/DGM_25855/10-hw-bridge/research.json",
+  "notes": "Re-audit after rewrite. Prior hard fails cleared: Micro-quiz host ≈249 prose words (pre-quiz routing recitation + self-score + remediation) — quiz JSON alone still not rich; orient glossary now dfn's CVAE, posterior collapse, dequantization, Flow++, MAF, RealNVP, Glow, LU. Length still OK via 12 slides (≈1851 stripped prose). Short slides are SVG dependency map (≈85w) and study-loop playground (≈55w) with rich carriers. Explicit P1→07 / P2→08 / P3–P5→09(+02) table, hop hooks, 4-item quiz, walkthrough voice intact. Soft only: foundation reopen keywords (ELBO, Jensen, MADE, Jacobian) used without local dfn because hop2 points into 03–09. Pass. Did not reopen 08-hierarchical.",
+  "metrics": {
+    "n_slides": 12,
+    "prose_word_count": 1851,
+    "prose_word_count_method": "strip HTML tags, display/inline math, <svg>/<pre>/<code>; count Latin letter tokens ≥2 chars",
+    "length_bar": "pass_via_slide_count",
+    "slides_under_120_prose": [
+      {
+        "index": 2,
+        "words": 85,
+        "title": "Hop 1: dependency diagram",
+        "rich": true,
+        "rich_carries_explanation": true
+      },
+      {
+        "index": 9,
+        "words": 55,
+        "title": "Playground: study-loop checklist",
+        "rich": true,
+        "rich_carries_explanation": true
+      }
+    ],
+    "hard_fail_short_slides": [],
+    "quiz_host_prose_words": 249,
+    "quiz_json_counted_as_rich_media": false,
+    "quiz_items": 4,
+    "has_playground": true,
+    "has_diagram_or_media": true,
+    "diagram_media_detail": [
+      "inline SVG HW2→module dependency sketch",
+      "pre.playground study-loop checklist"
+    ],
+    "gif_or_video_embed": false,
+    "gif_or_video_note": "CS236 / 3B1B / MIT chips as videos[]; no figure.media embed (research media_found empty)"
+  },
+  "checklist": {
+    "min_slides_or_words": {
+      "pass": true,
+      "detail": "12 ≥ 12 slides (prose ≈1851 < 3500 alone; OR satisfied by slide count)."
+    },
+    "per_slide_density": {
+      "pass": true,
+      "detail": "No non-rich slide under 120. SVG + playground shorts OK as rich carriers. Micro-quiz ≈249 prose; quiz JSON not counted as rich media."
+    },
+    "two_hop_taught": {
+      "pass": true,
+      "detail": "Hop0 explicit HW map; hop1 dependency SVG + where walkthroughs live; hop2 per-problem reopen hooks with why (not full re-derivations — appropriate for bridge)."
+    },
+    "micro_quiz_ge_3": {
+      "pass": true,
+      "detail": "4 items: P2→08, Glow+02, study-loop order, HW1 Gaussian KL reuse."
+    },
+    "orient_warmup_numerical": {
+      "pass": true,
+      "detail": "Orient+glossary; warm-up name-three-modules; affine Gaussian numeric bridge; coupling 2-D warm-up map."
+    },
+    "derivation_with_why": {
+      "pass": true,
+      "detail": "N/A new math; italic why on routing / study traps present."
+    },
+    "history_applications": {
+      "pass": true,
+      "detail": "Study-map gap callouts + paper trail names (Sohn CVAE, Flow++, Glow, Ladder); applications = HW routing."
+    },
+    "code_or_playground": {
+      "pass": true,
+      "detail": "pre.playground study-loop boolean checklist."
+    },
+    "diagram_or_media": {
+      "pass": true,
+      "detail": "SVG dependency sketch demanded by research pack."
+    },
+    "proof_sourced": {
+      "pass": true,
+      "detail": "N/A new proofs; HW walkthroughs / Lecture 4–5 / Tomczak cited as reopen targets."
+    },
+    "glossary_unexplained_terms": {
+      "pass": true,
+      "detail": "Prior fail list now dfn'd on orient (CVAE, posterior collapse, dequantization, Flow++, MAF, RealNVP, Glow, LU) plus homework bridge / study loop / Walkthrough HTML. Soft foundation reopen keywords under soft_flags only."
+    },
+    "hard_contest_problem": {
+      "pass": true,
+      "detail": "N/A — research hard_problems empty; none invented."
+    },
+    "walkthrough_voice": {
+      "pass": true,
+      "detail": "Study-note routing voice; orient → warm-up → hooks → traps → loop → quiz."
+    }
+  },
+  "unexplained_terms": [],
+  "soft_flags_non_blocking": [
+    "ELBO / Jensen / MADE / Jacobian / reparameterization used as reopen pointers without local dfn — optional one-liners if strict glossary sweep expands.",
+    "MAF gloss mentions ‘MADE-style’ without defining MADE in-module — optional cross-gloss.",
+    "Videos are chips only; optional figure.media.",
+    "Prose ≪ 3500 despite 12 slides — optional thicken."
+  ],
+  "missing_hops": [],
+  "writer_self_check_delta": [
+    "Writer left no self-pass; independent re-audit upgrades prior needs_rewrite → pass.",
+    "Prior actions (quiz host ≥120 prose; routing-term glosses) verified fixed in deck."
+  ],
+  "actions": [
+    "Optional: one-sentence glosses for ELBO / Jensen / MADE when they appear as bridge reopen keywords.",
+    "Optional: thicken hop2 hooks further so bridge prose is less table-like.",
+    "Optional: embed study-map orientation media if a concrete clip is found.",
+    "No rewrite required for deep-teach pass."
+  ]
+}

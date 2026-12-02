@@ -1,0 +1,274 @@
+[
+  {
+    "file": "/home/ali/Documents/university/courses/SPML_40816/teach/content/modules/00-how-to-use.json",
+    "id": "00-how-to-use",
+    "n_slides": 14,
+    "words": 2729,
+    "short_slide_indices": [],
+    "has_quiz": true,
+    "has_playground": true,
+    "has_media": false,
+    "len_ok": true,
+    "deep_heuristic_pass": false
+  },
+  {
+    "file": "/home/ali/Documents/university/courses/SPML_40816/teach/content/modules/01-sets-functions-sup.json",
+    "id": "01-sets-functions-sup",
+    "n_slides": 14,
+    "words": 2184,
+    "short_slide_indices": [
+      12
+    ],
+    "has_quiz": true,
+    "has_playground": true,
+    "has_media": false,
+    "len_ok": true,
+    "deep_heuristic_pass": false
+  },
+  {
+    "file": "/home/ali/Documents/university/courses/SPML_40816/teach/content/modules/02-vectors-lp-norms.json",
+    "id": "02-vectors-lp-norms",
+    "n_slides": 14,
+    "words": 2366,
+    "short_slide_indices": [],
+    "has_quiz": true,
+    "has_playground": true,
+    "has_media": false,
+    "len_ok": true,
+    "deep_heuristic_pass": false
+  },
+  {
+    "file": "/home/ali/Documents/university/courses/SPML_40816/teach/content/modules/03-matrices-svd-norms.json",
+    "id": "03-matrices-svd-norms",
+    "n_slides": 14,
+    "words": 1988,
+    "short_slide_indices": [
+      4,
+      6,
+      10,
+      13
+    ],
+    "has_quiz": true,
+    "has_playground": true,
+    "has_media": false,
+    "len_ok": true,
+    "deep_heuristic_pass": false
+  },
+  {
+    "file": "/home/ali/Documents/university/courses/SPML_40816/teach/content/modules/04-gradients-chain-rule.json",
+    "id": "04-gradients-chain-rule",
+    "n_slides": 15,
+    "words": 1966,
+    "short_slide_indices": [
+      1,
+      2,
+      5,
+      6,
+      7,
+      8,
+      10,
+      11,
+      14
+    ],
+    "has_quiz": true,
+    "has_playground": true,
+    "has_media": false,
+    "len_ok": true,
+    "deep_heuristic_pass": false
+  },
+  {
+    "file": "/home/ali/Documents/university/courses/SPML_40816/teach/content/modules/05-hessian-taylor.json",
+    "id": "05-hessian-taylor",
+    "n_slides": 15,
+    "words": 1778,
+    "short_slide_indices": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      11
+    ],
+    "has_quiz": true,
+    "has_playground": true,
+    "has_media": false,
+    "len_ok": true,
+    "deep_heuristic_pass": false
+  },
+  {
+    "file": "/home/ali/Documents/university/courses/SPML_40816/teach/content/modules/06-gaussians-concentration.json",
+    "id": "06-gaussians-concentration",
+    "n_slides": 15,
+    "words": 1947,
+    "short_slide_indices": [
+      1,
+      3,
+      4,
+      5,
+      8,
+      11,
+      12
+    ],
+    "has_quiz": true,
+    "has_playground": true,
+    "has_media": false,
+    "len_ok": true,
+    "deep_heuristic_pass": false
+  },
+  {
+    "file": "/home/ali/Documents/university/courses/SPML_40816/teach/content/modules/07-high-dim-geometry.json",
+    "id": "07-high-dim-geometry",
+    "n_slides": 15,
+    "words": 2272,
+    "short_slide_indices": [
+      11
+    ],
+    "has_quiz": true,
+    "has_playground": true,
+    "has_media": false,
+    "len_ok": true,
+    "deep_heuristic_pass": false
+  },
+  {
+    "file": "/home/ali/Documents/university/courses/SPML_40816/teach/content/modules/08-convexity-basics.json",
+    "id": "08-convexity-basics",
+    "n_slides": 15,
+    "words": 2170,
+    "short_slide_indices": [
+      3,
+      5,
+      6,
+      7,
+      8,
+      11
+    ],
+    "has_quiz": true,
+    "has_playground": true,
+    "has_media": false,
+    "len_ok": true,
+    "deep_heuristic_pass": false
+  },
+  {
+    "file": "/home/ali/Documents/university/courses/SPML_40816/teach/content/modules/09-dual-norms-projection.json",
+    "id": "09-dual-norms-projection",
+    "n_slides": 14,
+    "words": 2348,
+    "short_slide_indices": [],
+    "has_quiz": true,
+    "has_playground": true,
+    "has_media": false,
+    "len_ok": true,
+    "deep_heuristic_pass": false
+  },
+  {
+    "file": "/home/ali/Documents/university/courses/SPML_40816/teach/content/modules/10-gradient-descent-steps.json",
+    "id": "10-gradient-descent-steps",
+    "n_slides": 15,
+    "words": 2202,
+    "short_slide_indices": [
+      1,
+      6,
+      8,
+      11
+    ],
+    "has_quiz": true,
+    "has_playground": true,
+    "has_media": false,
+    "len_ok": true,
+    "deep_heuristic_pass": false
+  },
+  {
+    "file": "/home/ali/Documents/university/courses/SPML_40816/teach/content/modules/11-linear-classifiers-logistic.json",
+    "id": "11-linear-classifiers-logistic",
+    "n_slides": 15,
+    "words": 2097,
+    "short_slide_indices": [
+      3,
+      4,
+      5,
+      6,
+      8,
+      11
+    ],
+    "has_quiz": true,
+    "has_playground": true,
+    "has_media": false,
+    "len_ok": true,
+    "deep_heuristic_pass": false
+  },
+  {
+    "file": "/home/ali/Documents/university/courses/SPML_40816/teach/content/modules/12-regularization-margins.json",
+    "id": "12-regularization-margins",
+    "n_slides": 15,
+    "words": 2024,
+    "short_slide_indices": [
+      1,
+      4,
+      6,
+      8,
+      11,
+      12
+    ],
+    "has_quiz": true,
+    "has_playground": true,
+    "has_media": false,
+    "len_ok": true,
+    "deep_heuristic_pass": false
+  },
+  {
+    "file": "/home/ali/Documents/university/courses/SPML_40816/teach/content/modules/13-lipschitz-stability.json",
+    "id": "13-lipschitz-stability",
+    "n_slides": 15,
+    "words": 3063,
+    "short_slide_indices": [],
+    "has_quiz": true,
+    "has_playground": true,
+    "has_media": false,
+    "len_ok": true,
+    "deep_heuristic_pass": false
+  },
+  {
+    "file": "/home/ali/Documents/university/courses/SPML_40816/teach/content/modules/14-fgsm.json",
+    "id": "14-fgsm",
+    "n_slides": 16,
+    "words": 3258,
+    "short_slide_indices": [],
+    "has_quiz": true,
+    "has_playground": true,
+    "has_media": false,
+    "len_ok": true,
+    "deep_heuristic_pass": false
+  },
+  {
+    "file": "/home/ali/Documents/university/courses/SPML_40816/teach/content/modules/15-pgd-evaluation.json",
+    "id": "15-pgd-evaluation",
+    "n_slides": 14,
+    "words": 2321,
+    "short_slide_indices": [],
+    "has_quiz": true,
+    "has_playground": true,
+    "has_media": false,
+    "len_ok": true,
+    "deep_heuristic_pass": false
+  },
+  {
+    "file": "/home/ali/Documents/university/courses/SPML_40816/teach/content/modules/16-patches-roadmap.json",
+    "id": "16-patches-roadmap",
+    "n_slides": 16,
+    "words": 2376,
+    "short_slide_indices": [
+      1,
+      7,
+      8,
+      12
+    ],
+    "has_quiz": true,
+    "has_playground": true,
+    "has_media": false,
+    "len_ok": true,
+    "deep_heuristic_pass": false
+  }
+]

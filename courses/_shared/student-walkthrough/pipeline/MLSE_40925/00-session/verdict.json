@@ -1,0 +1,122 @@
+{
+  "module": "00-session",
+  "course": "MLSE_40925",
+  "status": "pass",
+  "agent": "verdict",
+  "audited_at": "2026-12-02",
+  "audit_pass": "re-audit-after-density-fix",
+  "deck_path": "courses/MLSE_40925/slides/interactive/decks/00-session.json",
+  "research_path": "courses/_shared/student-walkthrough/pipeline/MLSE_40925/00-session/research.json",
+  "notes": "Strict re-audit after density rewrite vs DEEP_TEACHING.md §2–§4 + walkthrough_voice. Prior HARD fail: Practice [11] ≈99 prose non-rich (false densRich from the word “playground” — no <pre class=\"playground\">). Now: Practice [11] ≈171 prose, still non-rich under strict markers, ≥120. No other non-rich <120 slides. Length OK via 14≥12; quiz=4; playground+SVG; shell wired; BANK/cross-identical asides=0; chrome/micro-quiz <dfn> present. Soft only: chrome/Student Walkthrough plain use on [0] before Glossary on [1] (01a precedent). Status: pass.",
+  "metrics": {
+    "n_slides": 14,
+    "prose_word_count": 2129,
+    "prose_word_count_method": "strip HTML tags + display math \\[ \\] \\( \\) + $$ + svg/pre; count Latin letter tokens ≥2 chars (do NOT strip bare $ — dollar amounts)",
+    "length_bar": "pass_via_slide_count",
+    "slides_under_120_prose_non_rich": [],
+    "thin_rich_or_hop_slides": [
+      {"index": 9, "title": "Playground — plan a four-line study loop", "prose_excl_svg_pre": 63, "rich": "PG"},
+      {"index": 13, "title": "Micro-quiz — session logistics & intent", "prose_excl_svg_pre": 56, "rich": "Q"}
+    ],
+    "hop_slide_prose": [
+      {"index": 2, "title": "Hop 2 — why systems before models", "prose": 151, "prose_excl_svg_pre": 151},
+      {"index": 3, "title": "Hop 2 — how lecture PDFs link to decks", "prose": 133, "prose_excl_svg_pre": 133},
+      {"index": 5, "title": "Hop 1 — how a walkthrough slide is built", "prose": 179, "prose_excl_svg_pre": 179},
+      {"index": 6, "title": "Hop 1 — keyboard and chrome", "prose": 179, "prose_excl_svg_pre": 179},
+      {"index": 7, "title": "Hop 1 — map of modules (don’t skip 01)", "prose": 198, "prose_excl_svg_pre": 189}
+    ],
+    "prior_fail_slide_now": {
+      "index": 11,
+      "title": "Practice + sample meta-question",
+      "prose": 171,
+      "strict_rich": false,
+      "density_py_false_rich": "word playground without pre.playground"
+    },
+    "density_bank_aside_count": 0,
+    "cross_module_identical_aside_bodies": 0,
+    "legacy_bank_marker_hits": 0,
+    "quiz_items": 4,
+    "has_playground": true,
+    "has_diagram_or_media": true,
+    "diagram_media_detail": [
+      "module map SVG (figure.media)",
+      "pre.playground (four-line study loop)"
+    ],
+    "gif_or_video_embed": false,
+    "playground_shell_wired": true,
+    "playground_host_prose_excl_pre": 63,
+    "quiz_host_prose": 56
+  },
+  "checklist": {
+    "min_slides_or_words": {
+      "pass": true,
+      "detail": "14 slides (≥12). Independent prose words ≈2129 excl. svg/pre; OR word bar not required."
+    },
+    "per_slide_density": {
+      "pass": true,
+      "detail": "No hard-fail non-rich <120 slides. Prior Practice [11] now ≈171w. Under-120 hosts are playground [9] / quiz [13] (strictly rich)."
+    },
+    "two_hop_taught": {
+      "pass": true,
+      "detail": "Hop2 [2],[3] and Hop1 [5],[6],[7] all ≥120 excl. SVG/pre; map hop dense; hops taught with why/what-if, not name-drops."
+    },
+    "micro_quiz_ge_3": {
+      "pass": true,
+      "detail": "4 quiz items with choices/answer/why on final slide."
+    },
+    "orient_warmup_numerical": {
+      "pass": true,
+      "detail": "Orient + warm-up click-around + study-loop playground present."
+    },
+    "derivation_with_why": {
+      "pass": true,
+      "detail": "Session logistics taught with intuition/why boxes (unique prose); Practice [11] explains why each of the four plan lines."
+    },
+    "history_applications": {
+      "pass": true,
+      "detail": "History of walkthrough decks + study-loop applications cite research/sources."
+    },
+    "code_or_playground": {
+      "pass": true,
+      "detail": "pre.playground present; shell wiring confirmed."
+    },
+    "diagram_or_media": {
+      "pass": true,
+      "detail": "Module-map SVG in figure.media; no GIF/video (research.media_found empty — allowed)."
+    },
+    "proof_sourced": {
+      "pass": true,
+      "detail": "N/A for session chrome; course README / DEEP_TEACHING / lecture PDFs cited."
+    },
+    "glossary_unexplained_terms": {
+      "pass": true,
+      "detail": "chrome + micro-quiz have <dfn>/Glossary. Soft: chrome / Student Walkthrough appear on orient [0] before Glossary on [1] — same soft pattern as passed 01a; not a hard unexplained list."
+    },
+    "hard_contest_problem": {
+      "pass": true,
+      "detail": "N/A — research.hard_problems_found empty; none invented."
+    },
+    "walkthrough_voice": {
+      "pass": true,
+      "detail": "PASS: 0 exact identical aside bodies across priority modules; legacy BANK markers absent; asides slide-specific."
+    },
+    "playground_shell_wired": {
+      "pass": true,
+      "detail": "index.html loads ../../../_shared/playground/{playground.css,playground.js}; platform.js CoursePlayground.enhance + enhanceQuizzes. CONFIRMED WIRED."
+    }
+  },
+  "unexplained_terms": [],
+  "soft_flags_non_blocking": [
+    "Chrome / Student Walkthrough plain-word use on orient [0] before Glossary on [1] — optional one-liner dfn on [0].",
+    "Playground host ~63w / quiz host ~56w — acceptable as rich; optional orient sentences.",
+    "No GIF/video; research gap notes short navigation GIF — optional.",
+    "Words ≈2129 <3500; length passes via ≥12 slides."
+  ],
+  "missing_hops": [],
+  "writer_claim_delta": [
+    "Prior verdict needs_rewrite solely on Practice [11]≈99 non-rich.",
+    "Independent check: Practice [11]=171 prose, strict_rich=false, short_non_rich=[]; identical_cross_asides=0; BANK=0.",
+    "Verdict status=pass (overturns prior needs_rewrite)."
+  ],
+  "actions": []
+}

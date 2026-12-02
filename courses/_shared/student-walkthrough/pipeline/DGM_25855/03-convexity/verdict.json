@@ -1,0 +1,108 @@
+{
+  "module": "03-convexity",
+  "course": "DGM_25855",
+  "status": "pass",
+  "agent": "verdict",
+  "audited_at": "2026-12-02",
+  "deck_path": "courses/DGM_25855/study/slides/decks/03-convexity.json",
+  "research_path": "courses/_shared/student-walkthrough/pipeline/DGM_25855/03-convexity/research.json",
+  "notes": "Independent audit; writer left needs_rewrite / self-checklist not trusted. 12 slides clear OR length bar (stripped prose ≈1495 < 3500). Hop-2 line segments/sublevels and expectation/first-order are full clusters with warm-ups; hop-1 convex sets/functions/Jensen/local=global taught with SVG+why. Quiz=4, playground, Boyd Ch.3 matches research. Soft flags only for peripheral/course-arc terms (KL/ELBO/subgradient/log-sum-exp) and thin quiz shell — not blocking under peer DGM 07-vae/05-kl precedent.",
+  "metrics": {
+    "n_slides": 12,
+    "prose_word_count": 1495,
+    "prose_word_count_method": "strip HTML tags, display/inline math, <svg>/<pre>/<code>/<iframe>; count Latin letter tokens ≥2 chars",
+    "writer_words_approx": 1408,
+    "length_bar": "pass_via_slides_only",
+    "slides_under_120_prose": [
+      {"index": 4, "words": 80, "title": "Hop 1: convex sets", "rich": true},
+      {"index": 5, "words": 82, "title": "Hop 1: convex functions & epigraphs", "rich": true},
+      {"index": 8, "words": 38, "title": "Playground: Jensen gap for −log / log", "rich": true},
+      {"index": 11, "words": 13, "title": "Micro-quiz", "rich": true, "quiz_items": 4, "quiz_words_approx": 160}
+    ],
+    "hard_fail_short_slides": [],
+    "quiz_items": 4,
+    "has_playground": true,
+    "has_diagram_or_media": true,
+    "diagram_media_detail": [
+      "inline SVG convex-set segment (slide 04)",
+      "inline SVG chord-above-graph / epigraph (slide 05)",
+      "pre.playground Jensen gap −log vs log (slide 08)"
+    ],
+    "gif_or_video_embed": false,
+    "gif_or_video_note": "Boyd lecture playlist linked; SVG+playground satisfy §3.7."
+  },
+  "checklist": {
+    "min_slides_or_words": {
+      "pass": true,
+      "detail": "12 ≥ 12 slides. Prose ≈1495 < 3500 — OK under OR rule."
+    },
+    "per_slide_density": {
+      "pass": true,
+      "detail": "No non-rich slide under 120. Thin hosts are SVG set/epigraph, playground, quiz[]. Local-min slide sits at 121 — fragile but currently clears."
+    },
+    "two_hop_taught": {
+      "pass": true,
+      "detail": "Hop2: line segment + sublevel (02) with disk/circle warm-up; expectation as convex combination + first-order inequality local derivation (03). Hop1: convex sets/functions/epigraphs, Jensen+concave log, local=global sketch with neural nonconvex what-if."
+    },
+    "micro_quiz_ge_3": {
+      "pass": true,
+      "detail": "4 items (convex set, Jensen direction, neural nonconvex what-if, log concave inequality)."
+    },
+    "orient_warmup_numerical": {
+      "pass": true,
+      "detail": "Disk vs circle; x² first-order check; Jensen numeric via playground."
+    },
+    "derivation_with_why": {
+      "pass": true,
+      "detail": "First-order inequality from tangent underestimator; Jensen for log; local⇒global sketch from segment contradiction — no bare theorem names without local story."
+    },
+    "history_applications": {
+      "pass": true,
+      "detail": "Boyd/EE364a packaging; MacKay Gibbs; ELBO analytical convexity vs nonconvex φ."
+    },
+    "code_or_playground": {
+      "pass": true,
+      "detail": "pre.playground Jensen gap for −log / log."
+    },
+    "diagram_or_media": {
+      "pass": true,
+      "detail": "Two SVGs (set segment + chord/epigraph)."
+    },
+    "proof_sourced": {
+      "pass": true,
+      "detail": "Local first-order + Jensen; Boyd Ch.3 / StatProofBook Jensen / MacKay cited."
+    },
+    "glossary_unexplained_terms": {
+      "pass": true,
+      "detail": "Core terms (line segment, sublevel, convex set/function, epigraph, Jensen) glossed in box.def. Peripheral KL/ELBO/subgradient/log-sum-exp are soft_flags only."
+    },
+    "hard_contest_problem": {
+      "pass": true,
+      "detail": "Boyd Ch.3 from research.hard_problems_found — not invented."
+    },
+    "walkthrough_voice": {
+      "pass": true,
+      "detail": "Behind-Master’s notes; nonconvex-neural what-if is especially clear."
+    }
+  },
+  "unexplained_terms": [],
+  "soft_flags_non_blocking": [
+    "KL / ELBO appear as course-arc pointers without a one-line gloss — optional dfn.",
+    "Subgradient and log-sum-exp are name-dropped in corner/further; one-liners would tighten §4.",
+    "Strictly convex used on corner slide without formal definition.",
+    "Micro-quiz shell ~13 words; expand toward peer shells.",
+    "Local-min slide is 121 words — keep above 120 on future edits.",
+    "Prose ~1.5k is slide-OR-bar minimal."
+  ],
+  "missing_hops": [],
+  "writer_self_check_delta": [
+    "Writer status=needs_rewrite upgraded to pass after independent checklist.",
+    "Writer prose_approx 1408; independent ≈1495.",
+    "Writer hard_fail_short_slides=[] confirmed; two_hop/glossary core pass with soft peripheral flags."
+  ],
+  "actions": [
+    "Optional: one-line glosses for KL, ELBO, subgradient, log-sum-exp, strictly convex.",
+    "Optional: expand Micro-quiz shell prose and add ~20 words to local-min slide for margin above 120.",
+    "No rewrite required for deep-teach pass."
+  ]
+}

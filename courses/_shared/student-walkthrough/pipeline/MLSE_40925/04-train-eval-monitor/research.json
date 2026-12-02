@@ -1,0 +1,64 @@
+{
+  "core_idea": "Training vs release decision vs monitoring; error analysis bridge",
+  "hop1": [
+    "offline metrics vs online metrics",
+    "candidate selection gates",
+    "drift / freshness monitoring"
+  ],
+  "hop2": [
+    "four golden signals",
+    "training–serving skew",
+    "error analysis loops"
+  ],
+  "sources": [
+    {
+      "title": "Google SRE — Monitoring Distributed Systems",
+      "url_or_path": "https://sre.google/sre-book/monitoring-distributed-systems/",
+      "kind": "article",
+      "why_useful": "Four golden signals.",
+      "quotes_or_outline": "latency traffic errors saturation"
+    },
+    {
+      "title": "Google ML crash course — Production monitoring",
+      "url_or_path": "https://developers.google.com/machine-learning/crash-course/production-ml-systems/monitoring",
+      "kind": "article",
+      "why_useful": "Pipeline monitoring + skew.",
+      "quotes_or_outline": ""
+    },
+    {
+      "title": "SRE↔MLOps freshness SLOs",
+      "url_or_path": "https://cloud.google.com/blog/products/devops-sre/applying-sre-principles-to-your-mlops-pipelines",
+      "kind": "article",
+      "why_useful": "Data freshness as SLO.",
+      "quotes_or_outline": ""
+    },
+    {
+      "title": "Google Rules of ML",
+      "url_or_path": "https://developers.google.com/machine-learning/guides/rules-of-ml",
+      "kind": "article",
+      "why_useful": "Keep pipeline solid; measure.",
+      "quotes_or_outline": ""
+    },
+    {
+      "title": "Chip Huyen DMLS",
+      "url_or_path": "https://www.oreilly.com/library/view/designing-machine-learning/9781098107956/",
+      "kind": "textbook",
+      "why_useful": "Monitoring chapter themes.",
+      "quotes_or_outline": ""
+    },
+    {
+      "title": "MLSE Lecture 2",
+      "url_or_path": "courses/MLSE_40925/slides/02_ML_System_Development_Life_Cycle.pdf",
+      "kind": "course-pdf",
+      "why_useful": "Eval/monitor bridge.",
+      "quotes_or_outline": ""
+    }
+  ],
+  "gaps": [
+    "Two-dashboard sketch SVG; skew taxonomy table"
+  ],
+  "module": "04-train-eval-monitor",
+  "course": "MLSE_40925",
+  "hard_problems_found": [],
+  "media_found": []
+}

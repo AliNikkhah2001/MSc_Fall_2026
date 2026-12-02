@@ -1,0 +1,58 @@
+{
+  "core_idea": "Lipschitz continuity; layer Lip constants multiply; link to adversarial instability",
+  "hop1": [
+    "Lipschitz definition via sup ratio",
+    "linear layer L=‖W‖₂",
+    "composition multiplies constants"
+  ],
+  "hop2": [
+    "eigenvalue/eigenvector of symmetric A=WᵀW via Av=λv; Rayleigh R(v)=vᵀAv/vᵀv; 2×2 numeric before σ_max=√λ_max",
+    "operator norms / SVD (module 03)",
+    "suprema (module 01)",
+    "Szegedy→Goodfellow historical arc"
+  ],
+  "sources": [
+    {
+      "title": "Szegedy et al. 2014",
+      "url_or_path": "https://arxiv.org/abs/1312.6199",
+      "kind": "article",
+      "why_useful": "Original intriguing properties / instability.",
+      "quotes_or_outline": ""
+    },
+    {
+      "title": "Goodfellow et al. 2015",
+      "url_or_path": "https://arxiv.org/abs/1412.6572",
+      "kind": "article",
+      "why_useful": "Linear explanation of adversarial examples.",
+      "quotes_or_outline": ""
+    },
+    {
+      "title": "Oberman & Finlay Lipschitz",
+      "url_or_path": "https://cfinlay.github.io/files/publications/Lipschitz.pdf",
+      "kind": "article",
+      "why_useful": "Lipschitz / FGSM dual-norm connection.",
+      "quotes_or_outline": ""
+    },
+    {
+      "title": "SPML HW1 Problem 1",
+      "url_or_path": "courses/SPML_40816/homeworks/HW1/SPML-HW1-Theoretical.pdf",
+      "kind": "course-pdf",
+      "why_useful": "Lipschitz homework.",
+      "quotes_or_outline": ""
+    },
+    {
+      "title": "Local Szegedy PDF",
+      "url_or_path": "courses/SPML_40816/teach/resources/papers/szegedy2014-intriguing-properties.pdf",
+      "kind": "article",
+      "why_useful": "Mirrored paper.",
+      "quotes_or_outline": ""
+    }
+  ],
+  "gaps": [
+    "Deep net Lip product numeric toy"
+  ],
+  "module": "13-lipschitz-stability",
+  "course": "SPML_40816",
+  "hard_problems_found": [],
+  "media_found": []
+}

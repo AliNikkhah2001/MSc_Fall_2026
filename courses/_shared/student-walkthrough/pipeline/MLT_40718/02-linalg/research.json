@@ -1,0 +1,50 @@
+{
+  "core_idea": "Vectors, inner products, norms; Lipschitz ↔ bounded differences; graph cuts preview",
+  "hop1": [
+    "inner product / Euclidean norm",
+    "changing one coordinate",
+    "bounded-differences constants c_i"
+  ],
+  "hop2": [
+    "coordinates as features",
+    "adjacency / cut viewpoint",
+    "why McDiarmid needs Lipschitz-in-each-coordinate"
+  ],
+  "sources": [
+    {
+      "title": "Vershynin HDP — norms refresher",
+      "url_or_path": "https://www.math.uci.edu/~rvershyn/papers/HDP-book/HDP-book.pdf",
+      "kind": "textbook",
+      "why_useful": "Norms and Lipschitz language.",
+      "quotes_or_outline": "§1.2"
+    },
+    {
+      "title": "Concentration notes (local Abhishek)",
+      "url_or_path": "courses/MLT_40718/platform/sources/open/concentration-abhishek-2019.pdf",
+      "kind": "course-pdf",
+      "why_useful": "Bounded differences discussion.",
+      "quotes_or_outline": ""
+    },
+    {
+      "title": "Boucheron–Lugosi–Massart",
+      "url_or_path": "https://doi.org/10.1093/acprof:oso/9780199535255.001.0001",
+      "kind": "textbook",
+      "why_useful": "Bounded differences / McDiarmid chapter.",
+      "quotes_or_outline": ""
+    },
+    {
+      "title": "UML",
+      "url_or_path": "https://www.cs.huji.ac.il/~shais/UnderstandingMachineLearning/understanding-machine-learning-theory-algorithms.pdf",
+      "kind": "textbook",
+      "why_useful": "Linear algebra used in learning bounds.",
+      "quotes_or_outline": ""
+    }
+  ],
+  "gaps": [
+    "Find c_i for a concrete g playground"
+  ],
+  "module": "02-linalg",
+  "course": "MLT_40718",
+  "hard_problems_found": [],
+  "media_found": []
+}

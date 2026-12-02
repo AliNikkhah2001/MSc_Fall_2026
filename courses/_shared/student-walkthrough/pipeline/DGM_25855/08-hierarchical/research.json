@@ -1,0 +1,103 @@
+{
+  "module": "08-hierarchical",
+  "course": "DGM_25855",
+  "core_idea": "Two-or-more-layer latent VAEs and the hierarchical ELBO",
+  "hop1": [
+    "hierarchical-generative-model",
+    "hierarchical-ELBO",
+    "top-down-vs-bottom-up-inference",
+    "conditional-prior-p(z1|z2)"
+  ],
+  "hop2": [
+    "single-layer-ELBO",
+    "chain-rule-of-probability",
+    "tower-property",
+    "KL-chain-decomposition",
+    "amortized-inference"
+  ],
+  "sources": [
+    {
+      "title": "Course guide — Hierarchical latents",
+      "url_or_path": "/home/ali/Documents/university/courses/DGM_25855/study/tex/chapters/09-hierarchical-latents.tex",
+      "kind": "course-pdf",
+      "why_useful": "Local derivation expanding hierarchical ELBO into readable terms.",
+      "quotes_or_outline": "Why two latents; hierarchical ELBO; compare to one-layer bound."
+    },
+    {
+      "title": "DGM Lecture 4 VAEs",
+      "url_or_path": "/home/ali/Documents/university/courses/DGM_25855/lectures/DGM_Presentation-4_Variational_Autoencoders.pdf",
+      "kind": "course-pdf",
+      "why_useful": "Lecture context; hierarchical discussion often follows single-layer VAE.",
+      "quotes_or_outline": "ELBO building blocks reused."
+    },
+    {
+      "title": "Sønderby et al. — Ladder Variational Autoencoders",
+      "url_or_path": "https://arxiv.org/abs/1602.02282",
+      "kind": "article",
+      "why_useful": "Canonical hierarchical VAE / top-down inference paper.",
+      "quotes_or_outline": "arXiv:1602.02282; recursive correction of generative prior by approximate likelihood; warm-up of KL term."
+    },
+    {
+      "title": "Ladder VAE NeurIPS PDF",
+      "url_or_path": "https://proceedings.neurips.cc/paper_files/paper/2016/file/6ae07dcb33ec3b7c814df797cbda0f87-Paper.pdf",
+      "kind": "article",
+      "why_useful": "Full paper PDF for quotes/figures.",
+      "quotes_or_outline": "Fig.1 bottom-up vs ladder inference; identical generative model."
+    },
+    {
+      "title": "Kingma & Welling VAE tutorial (local) — hierarchical remarks",
+      "url_or_path": "/home/ali/Documents/university/courses/DGM_25855/study/slides/sources/papers/kingma-welling-vae-tutorial.pdf",
+      "kind": "article",
+      "why_useful": "Tutorial treatment of deeper latent hierarchies.",
+      "quotes_or_outline": "Sections on hierarchical latent variables / extensions."
+    },
+    {
+      "title": "Ermon group blog — Learning Hierarchical Features from Generative Models",
+      "url_or_path": "https://ermongroup.github.io/blog/hierarchy/",
+      "kind": "article",
+      "why_useful": "Clear explanation of stacked latents and ELBO vs feature hierarchy.",
+      "quotes_or_outline": "p(x|z)=p(x|z1)∏ p(zℓ|zℓ+1); inference difficulties."
+    },
+    {
+      "title": "Hierarchical VAEs Know What They Don’t Know (background)",
+      "url_or_path": "https://arxiv.org/abs/2102.08248",
+      "kind": "article",
+      "why_useful": "Clean formulas for bottom-up vs top-down q factorization.",
+      "quotes_or_outline": "Eqs (2)–(3) inference factorizations; still train with ELBO."
+    },
+    {
+      "title": "HW2 theory PDF",
+      "url_or_path": "/home/ali/Documents/university/courses/DGM_25855/hw2/theory/DGM-HW2.pdf",
+      "kind": "course-pdf",
+      "why_useful": "Course homework Problem 2 is hierarchical VAEs.",
+      "quotes_or_outline": "Problem 2. Hierarchical VAEs (see hw2-theory-qa.tex)."
+    },
+    {
+      "title": "StatProofBook — Law of total expectation",
+      "url_or_path": "https://statproofbook.github.io/P/mean-tot.html",
+      "kind": "proof",
+      "why_useful": "Hop-2 for nested expectations in hierarchical ELBO.",
+      "quotes_or_outline": "E[E[X|Y]]=E[X]."
+    }
+  ],
+  "hard_problems_found": [
+    {
+      "title": "Edinburgh ATML Week 3 — IW-ELBO (applies to hierarchical latents too)",
+      "url_or_path": "https://opencourse.inf.ed.ac.uk/sites/default/files/https/opencourse.inf.ed.ac.uk/atml/2026/problems2.pdf",
+      "kind": "exam",
+      "why_useful": "Real problem on tighter bounds relevant when hierarchical posteriors are loose.",
+      "problem_sketch": "Show IW-ELBO tighter than ELBO for any K≥1 using log-average ≥ average-log."
+    }
+  ],
+  "media_found": [
+    {
+      "title": "Ermon hierarchy blog diagrams",
+      "url_or_path": "https://ermongroup.github.io/blog/hierarchy/",
+      "kind": "article"
+    }
+  ],
+  "gaps": [
+    "No classic olympiad problem on hierarchical ELBO found; only advanced-course exercises.",
+    "Writer should draw coarse→fine latent plate diagram and expand three-term hierarchical ELBO carefully."
+  ]
+}

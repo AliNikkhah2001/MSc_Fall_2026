@@ -1,0 +1,107 @@
+{
+  "module": "07-vae",
+  "course": "DGM_25855",
+  "status": "pass",
+  "agent": "verdict",
+  "audited_at": "2026-12-02",
+  "deck_path": "courses/DGM_25855/study/slides/decks/07-vae.json",
+  "research_path": "courses/_shared/student-walkthrough/pipeline/DGM_25855/07-vae/research.json",
+  "notes": "Independent re-audit after writer density/glossary rewrite. Confirmed: 18 slides (≥12), ≈2571 stripped prose words (OR length bar via slides), zero hard-fail short slides (playground 13 and quiz 17 are <120 with rich blocks), prior thin 04/05/07 now 212/167/175, SGVB glossed on first use as Stochastic Gradient Variational Bayes via <dfn>, 4-item quiz, playground, SVG plate diagram, hop-1/2 clusters taught locally (Bayes posterior, Jensen, importance identity, Gaussian KL, MC gradients). Status pass.",
+  "metrics": {
+    "n_slides": 18,
+    "prose_word_count": 2571,
+    "prose_word_count_method": "strip HTML tags, display/inline math, <svg>/<pre>/<code>/<iframe>; count Latin letter tokens ≥2 chars",
+    "writer_words_approx": 2640,
+    "length_bar": "pass_via_slides_only",
+    "slides_under_120_prose": [
+      {"index": 13, "words": 72, "title": "Playground: discrete ELBO and the KL gap", "rich": true},
+      {"index": 17, "words": 84, "title": "Micro-quiz", "rich": true}
+    ],
+    "hard_fail_short_slides": [],
+    "prior_fail_slides_rechecked": [
+      {"index": 4, "words": 212, "title": "Hop 2: Jensen for log (local, not a black box)", "ok": true},
+      {"index": 5, "words": 167, "title": "Hop 2: importance-sampling identity", "ok": true},
+      {"index": 7, "words": 175, "title": "ELBO — Path A (importance + Jensen)", "ok": true}
+    ],
+    "quiz_items": 4,
+    "has_playground": true,
+    "has_diagram_or_media": true,
+    "diagram_media_detail": [
+      "inline SVG latent plate (slide 02)",
+      "pre.playground discrete ELBO + KL gap (slide 13)"
+    ],
+    "gif_or_video_embed": false,
+    "gif_or_video_note": "No video embed; SVG + playground satisfy diagram/media ingredient (and/or)."
+  },
+  "checklist": {
+    "min_slides_or_words": {
+      "pass": true,
+      "detail": "18 ≥ 12 slides (OR rule). Prose ≈2571 < 3500 — ok because slide count clears."
+    },
+    "per_slide_density": {
+      "pass": true,
+      "detail": "No non-rich slide under 120 prose words. Prior thin 04/05/07 cleared (212/167/175). Only playground+quiz hosts are short-with-rich."
+    },
+    "two_hop_taught": {
+      "pass": true,
+      "detail": "Hop clusters taught in full: latent/marginal (02), Bayes posterior (03), Jensen for log (04), importance identity (05), diagonal-Gaussian KL (10), MC gradients / score-function contrast (12). Explicit ‘you need this because’ bridges into Path A/B."
+    },
+    "micro_quiz_ge_3": {
+      "pass": true,
+      "detail": "4 items: Path A why rewrite, Path B equality condition, reparam why, discrete toy numeric."
+    },
+    "orient_warmup_numerical": {
+      "pass": true,
+      "detail": "Orient+map; discrete latent toy with ELBO vs log p gap; playground repeats numbers."
+    },
+    "derivation_with_why": {
+      "pass": true,
+      "detail": "Path A and Path B derived with local why; reconstruction−KL split; reparam affine-Gaussian — no bare theorem names."
+    },
+    "history_applications": {
+      "pass": true,
+      "detail": "AEVB / Kingma–Welling 2014 + amortized gloss; SGVB defined; Lecture 4 / HW2; applications + CVAE + IW-ELBO practice."
+    },
+    "code_or_playground": {
+      "pass": true,
+      "detail": "pre.playground discrete ELBO identity + gap."
+    },
+    "diagram_or_media": {
+      "pass": true,
+      "detail": "SVG latent diagram + playground satisfy diagram requirement."
+    },
+    "proof_sourced": {
+      "pass": true,
+      "detail": "StatProofBook Jensen + KL; Kingma–Welling AEVB / tutorial; Lecture 4; Edinburgh ATML IW-ELBO cited."
+    },
+    "glossary_unexplained_terms": {
+      "pass": true,
+      "detail": "Prior unexplained SGVB now glossed on history slide as Stochastic Gradient Variational Bayes (reparameterized ELBO gradient from AEVB). ELBO/amortized/reparam/score-function/posterior-collapse glossed in place."
+    },
+    "hard_contest_problem": {
+      "pass": true,
+      "detail": "N/A — research hard_problems empty; Edinburgh ATML used as real harder practice — not fabricated olympiad."
+    },
+    "walkthrough_voice": {
+      "pass": true,
+      "detail": "Slow Master’s tone; orient → warm-up → steps+why → corner/what-if → practice throughout."
+    }
+  },
+  "unexplained_terms": [],
+  "soft_flags_non_blocking": [
+    "No GIF/video embed (optional; SVG+playground already clear media bar).",
+    "Prose ≈2571 < 3500 — passes only via ≥12 slides; optional density expansion later.",
+    "IW-ELBO / IWAE / CVAE introduced with parenthetical expansion rather than dedicated <dfn> — acceptable."
+  ],
+  "missing_hops": [],
+  "writer_self_check_delta": [
+    "Prior needs_rewrite (short 04/05/07 + unexplained SGVB) cleared on independent recount.",
+    "hard_fail_short_slides=[] confirmed.",
+    "SGVB <dfn> on first use confirmed."
+  ],
+  "actions": [
+    "Optional: add a short video/GIF embed if a reputable source is already in research.media_found.",
+    "Optional: expand prose toward ≥3500 for dual length clearance.",
+    "No rewrite required for deep-teach pass."
+  ]
+}

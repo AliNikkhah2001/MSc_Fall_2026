@@ -1,0 +1,102 @@
+{
+  "module": "02-vectors-lp-norms",
+  "course": "SPML_40816",
+  "status": "pass",
+  "agent": "verdict",
+  "audited_at": "2026-12-02",
+  "deck_path": "courses/SPML_40816/teach/content/modules/02-vectors-lp-norms.json",
+  "research_path": "courses/_shared/student-walkthrough/pipeline/SPML_40816/02-vectors-lp-norms/research.json",
+  "notes": "Independent audit; writer self-pass not trusted. 14 slides clear the length OR-bar. Stripped prose ≈2729 (<3500). Zero hard-fail short slides (playground slide 10 is 117 words but has pre.playground). Hop-2 absolute-value/[0,1] powers and Hop-1 coordinates/defs are full clusters; nesting derived from definitions with warm-up (0.4,0.4) and steps+why. 4-item quiz, SVG+lp-balls plot, playground, Banach→attack-budget history/apps, HW1 P2 practice. No fabricated contest problem.",
+  "metrics": {
+    "n_slides": 14,
+    "prose_word_count": 2729,
+    "prose_word_count_method": "strip HTML tags, display/inline math, <svg>/<pre>/<code>/<iframe>; count Latin letter tokens",
+    "writer_words_approx": 2366,
+    "length_bar": "pass_via_slides_only",
+    "slides_under_120_prose": [
+      {"index": 10, "words": 117, "title": "Code playground: ‖(1,1)‖p across p", "rich": true}
+    ],
+    "hard_fail_short_slides": [],
+    "quiz_items": 4,
+    "has_playground": true,
+    "has_diagram_or_media": true,
+    "diagram_media_detail": [
+      "inline SVG ℓ1/ℓ2/ℓ∞ balls (slide 07)",
+      "lp-balls-2d plot widget (slide 07)",
+      "pre.playground ‖(1,1)‖p across p (slide 10)"
+    ],
+    "gif_or_video_embed": false,
+    "gif_or_video_note": "3B1B linked in sources on glossary slide; no figure.media iframe. Diagram/playground satisfy §3.7."
+  },
+  "checklist": {
+    "min_slides_or_words": {
+      "pass": true,
+      "detail": "14 ≥ 12 slides. Prose ≈2729 < 3500 — OK under OR rule."
+    },
+    "per_slide_density": {
+      "pass": true,
+      "detail": "No non-rich slide under 120 stripped prose words."
+    },
+    "two_hop_taught": {
+      "pass": true,
+      "detail": "Hop2 slides 01–02 teach |·|, [0,1] power monotonicity with numbers, and ∞ as p→∞ with numeric squeeze. Hop1 slides 03–04 teach coordinates and ‖·‖p / balls. Nesting proof on 06 uses those hops explicitly — not name-drops."
+    },
+    "micro_quiz_ge_3": {
+      "pass": true,
+      "detail": "4 items on slide 12 (ordering, |xi|≤1, B∞⊆B2 false, unnamed-p budget)."
+    },
+    "orient_warmup_numerical": {
+      "pass": true,
+      "detail": "Orient+glossary; (1,1)/(0.4,0.4)/(3,−4) numerics; playground."
+    },
+    "derivation_with_why": {
+      "pass": true,
+      "detail": "Bp⊆Bq from |xi|≤1 and t↦t^{q/p} on [0,1]; ∞ case from Step 1; no bare nesting theorem."
+    },
+    "history_applications": {
+      "pass": true,
+      "detail": "Banach/Vershynin/Boyd arc + attack budgets, dual-norm bridge, compressed sensing; ethics note."
+    },
+    "code_or_playground": {
+      "pass": true,
+      "detail": "pre.playground computes ‖(1,1)‖p across p."
+    },
+    "diagram_or_media": {
+      "pass": true,
+      "detail": "SVG + lp-balls-2d satisfy diagram requirement."
+    },
+    "proof_sourced": {
+      "pass": true,
+      "detail": "Local nesting derivation; Vershynin HDP / Boyd / HW1 cited in sources."
+    },
+    "glossary_unexplained_terms": {
+      "pass": true,
+      "detail": "Core terms (vector, ℓp, unit ball, attack budget, homogeneity) glossed in dfn/def or inline. Peripheral Cauchy–Schwarz on practice slide is soft_flag only."
+    },
+    "hard_contest_problem": {
+      "pass": true,
+      "detail": "N/A — research.hard_problems_found empty; not invented."
+    },
+    "walkthrough_voice": {
+      "pass": true,
+      "detail": "Behind-Master’s study-note tone; orient → warm-up → why → corner throughout."
+    }
+  },
+  "unexplained_terms": [],
+  "soft_flags_non_blocking": [
+    "Slide 02 says ‘formally one can show’ lim p→∞ ‖x‖p=‖x‖∞ without a full ε-proof — intuition + numerics carry the hop; optional short squeeze argument.",
+    "Practice slide mentions Cauchy–Schwarz / Lagrange without a one-liner gloss.",
+    "3B1B is source-linked, not embedded as figure.media."
+  ],
+  "missing_hops": [],
+  "writer_self_check_delta": [
+    "Writer status=pass confirmed for density/quiz/playground/2-hop.",
+    "Writer words_approx 2366 underestimated; independent stripped count ≈2729 (still <3500; slide OR-bar holds).",
+    "Writer short_slide_indices=[] confirmed for hard fails; playground 10 is thin-but-rich."
+  ],
+  "actions": [
+    "Optional: add a short lim p→∞ squeeze sketch on hop-2 slide 02.",
+    "Optional: one-line Cauchy–Schwarz gloss on the practice slide.",
+    "No rewrite required for deep-teach pass."
+  ]
+}

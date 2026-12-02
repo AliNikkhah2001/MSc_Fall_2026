@@ -1,0 +1,63 @@
+.playground-widget {
+  margin: 1rem 0;
+  border: 1px solid #d9d2c6;
+  border-radius: 10px;
+  background: #1e1e1e;
+  color: #f3ebe3;
+  padding: 12px;
+}
+.playground-code {
+  width: 100%;
+  box-sizing: border-box;
+  font: 13px/1.45 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  background: #111;
+  color: #f3ebe3;
+  border: 1px solid #333;
+  border-radius: 8px;
+  padding: 10px;
+  resize: vertical;
+}
+.playground-run {
+  margin-top: 8px;
+  font: 650 13px ui-sans-serif, system-ui, sans-serif;
+  padding: 6px 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  cursor: pointer;
+  background: #fbf3e4;
+  color: #1c1915;
+}
+.playground-out {
+  margin: 10px 0 0;
+  padding: 10px;
+  background: #0b0b0b;
+  border-radius: 8px;
+  min-height: 2.5rem;
+  white-space: pre-wrap;
+  font: 12.5px/1.45 ui-monospace, Menlo, Consolas, monospace;
+}
+.box.quiz {
+  background: #f0eef5;
+  border: 1px solid #c8c3d8;
+  border-radius: 8px;
+  padding: 12px 14px;
+  margin: 12px 0;
+}
+.box.quiz ul {
+  list-style: none;
+  padding: 0;
+}
+.box.quiz li button {
+  margin: 4px 0;
+  width: 100%;
+  text-align: left;
+  padding: 8px 10px;
+  border-radius: 6px;
+  border: 1px solid #d9d2c6;
+  background: #fff;
+  cursor: pointer;
+}
+.quiz-feedback {
+  font-style: italic;
+  color: #3a3548;
+}

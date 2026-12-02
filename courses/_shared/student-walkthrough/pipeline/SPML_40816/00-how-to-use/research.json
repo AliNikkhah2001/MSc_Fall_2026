@@ -1,0 +1,50 @@
+{
+  "core_idea": "How to study the SPML interactive deck (walkthrough slide sequence)",
+  "hop1": [
+    "student-walkthrough roles (orient, warm-up, why, corner, practice)",
+    "box vocabulary (def/result/intuition/watch)",
+    "link from slides to HW1 theory"
+  ],
+  "hop2": [
+    "why toy examples before symbols",
+    "what a Lipschitz / attack problem looks like in HW1",
+    "how KaTeX/slide chrome works"
+  ],
+  "sources": [
+    {
+      "title": "Student walkthrough README",
+      "url_or_path": "courses/_shared/student-walkthrough/README.md",
+      "kind": "course-pdf",
+      "why_useful": "Canonical structure the deck mirrors.",
+      "quotes_or_outline": "orient→warm-up→steps+why→corner→practice"
+    },
+    {
+      "title": "Deep teaching bar",
+      "url_or_path": "courses/_shared/student-walkthrough/DEEP_TEACHING.md",
+      "kind": "course-pdf",
+      "why_useful": "Two-hop + density requirements for later expansion.",
+      "quotes_or_outline": "≥12 slides or ≥3500 words; micro-quiz"
+    },
+    {
+      "title": "SPML teach README",
+      "url_or_path": "courses/SPML_40816/teach/README.md",
+      "kind": "course-pdf",
+      "why_useful": "Local how-to for the teach platform.",
+      "quotes_or_outline": ""
+    },
+    {
+      "title": "SPML HW1 theoretical PDF",
+      "url_or_path": "courses/SPML_40816/homeworks/HW1/SPML-HW1-Theoretical.pdf",
+      "kind": "course-pdf",
+      "why_useful": "Destination problems the deck prepares for.",
+      "quotes_or_outline": "Problems 1–4"
+    }
+  ],
+  "gaps": [
+    "Short screencast of navigating one module; quiz on box types"
+  ],
+  "module": "00-how-to-use",
+  "course": "SPML_40816",
+  "hard_problems_found": [],
+  "media_found": []
+}

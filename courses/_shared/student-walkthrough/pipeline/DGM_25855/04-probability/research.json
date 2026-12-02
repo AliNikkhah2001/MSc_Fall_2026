@@ -1,0 +1,158 @@
+{
+  "module": "04-probability",
+  "course": "DGM_25855",
+  "core_idea": "Densities vs probabilities; joints/conditionals/Bayes; expectation as weighted average",
+  "hop1": [
+    "pdf-vs-pmf",
+    "support",
+    "joint-marginal-conditional",
+    "Bayes-theorem",
+    "expectation-LOTUS"
+  ],
+  "hop2": [
+    "integral-as-probability-mass",
+    "product-rule",
+    "law-of-total-probability",
+    "indicator-variable",
+    "linearity-of-expectation"
+  ],
+  "sources": [
+    {
+      "title": "StatProofBook — Probability density function",
+      "url_or_path": "https://statproofbook.github.io/D/pdf.html",
+      "kind": "proof",
+      "why_useful": "Definition: nonnegative, integrates to 1, Pr(A)=∫_A f.",
+      "quotes_or_outline": "PDF axioms; height can exceed 1."
+    },
+    {
+      "title": "StatProofBook — Joint PDF",
+      "url_or_path": "https://statproofbook.github.io/D/pdf-joint.html",
+      "kind": "proof",
+      "why_useful": "Joint density definition for vectors.",
+      "quotes_or_outline": "Same axioms on R^n."
+    },
+    {
+      "title": "StatProofBook — Law of conditional probability",
+      "url_or_path": "https://statproofbook.github.io/D/prob-cond.html",
+      "kind": "proof",
+      "why_useful": "Product rule p(A|B)=p(A,B)/p(B).",
+      "quotes_or_outline": "Definition used before Bayes."
+    },
+    {
+      "title": "StatProofBook — Bayes’ theorem",
+      "url_or_path": "https://statproofbook.github.io/P/bayes-th.html",
+      "kind": "proof",
+      "why_useful": "Short derivation from product rule both ways.",
+      "quotes_or_outline": "p(A|B)=p(B|A)p(A)/p(B)."
+    },
+    {
+      "title": "StatProofBook — Law of the unconscious statistician",
+      "url_or_path": "https://statproofbook.github.io/P/mean-lotus.html",
+      "kind": "proof",
+      "why_useful": "E[g(X)] without deriving law of g(X) first — used everywhere in MC/ELBO.",
+      "quotes_or_outline": "Discrete and continuous LOTUS proofs."
+    },
+    {
+      "title": "StatProofBook — Law of total expectation",
+      "url_or_path": "https://statproofbook.github.io/P/mean-tot.html",
+      "kind": "proof",
+      "why_useful": "Tower property for hierarchical/VAE stories.",
+      "quotes_or_outline": "E[X]=E[E[X|Y]]."
+    },
+    {
+      "title": "MacKay — Probability, Entropy, and Inference (Ch.2)",
+      "url_or_path": "https://inference.org.uk/itprnn/book.pdf",
+      "kind": "textbook",
+      "why_useful": "Classic free textbook on probability→entropy→KL pipeline.",
+      "quotes_or_outline": "Expectations (2.54); entropy; relative entropy; exercises 2.21–2.22."
+    },
+    {
+      "title": "3Blue1Brown — Bayes theorem, the geometry of changing beliefs",
+      "url_or_path": "https://www.youtube.com/watch?v=HZGCoVF3YvM",
+      "kind": "video",
+      "why_useful": "Geometric prior×likelihood picture for Bayes.",
+      "quotes_or_outline": "Librarian/farmer; area diagram; update not overwrite."
+    },
+    {
+      "title": "3Blue1Brown — Quick proof of Bayes",
+      "url_or_path": "https://www.3blue1brown.com/lessons/bayes-theorem-quick/",
+      "kind": "article",
+      "why_useful": "Short written companion to the video.",
+      "quotes_or_outline": "Common misconceptions; quick derivation."
+    },
+    {
+      "title": "MIT RES.6-012 Introduction to Probability playlist",
+      "url_or_path": "https://www.youtube.com/playlist?list=PLUl4u3cNGP60hI9OQeCQ5N3TIhngZKv7s",
+      "kind": "video",
+      "why_useful": "Already linked in deck; Bertsekas/Tsitsiklis course.",
+      "quotes_or_outline": "Discrete/continuous probability foundations."
+    },
+    {
+      "title": "DGM Lecture 2 Foundation",
+      "url_or_path": "/home/ali/Documents/university/courses/DGM_25855/lectures/DGM_Presentation-2_Foundation.pdf",
+      "kind": "course-pdf",
+      "why_useful": "Course lecture covering density, expectation, MC, KL.",
+      "quotes_or_outline": "Primary local lecture for this module."
+    },
+    {
+      "title": "Course guide — Probability chapter",
+      "url_or_path": "/home/ali/Documents/university/courses/DGM_25855/study/tex/chapters/02-probability.tex",
+      "kind": "course-pdf",
+      "why_useful": "Student-walkthrough prose with toy coin examples.",
+      "quotes_or_outline": "Density vs probability; joints; expectation; Jensen."
+    },
+    {
+      "title": "Murphy PML Book 2 (HTML)",
+      "url_or_path": "https://probml.github.io/pml-book/book2.html",
+      "kind": "textbook",
+      "why_useful": "Course-listed free advanced PML reference.",
+      "quotes_or_outline": "Background chapters feeding VI/VAEs later."
+    }
+  ],
+  "hard_problems_found": [
+    {
+      "title": "MIT 6.041 Fall 2010 Problem Set 4",
+      "url_or_path": "https://ocw.mit.edu/courses/6-041-probabilistic-systems-analysis-and-applied-probability-fall-2010/23d3729be6470f352ec532ad7e3f9981_MIT6_041F10_assn04.pdf",
+      "kind": "exam",
+      "why_useful": "Real OCW problem set: joint PMF, marginals, expectations, conditional expectation.",
+      "problem_sketch": "PS4 Q1: joint PMF c(x²+y²); find c, P(Y<X), marginals, E[X], E[XY], var, E[X|A]."
+    },
+    {
+      "title": "MIT 6.041 Fall 2010 Problem Set 5 (solutions PDF contains problem statements)",
+      "url_or_path": "https://ocw.mit.edu/courses/6-041-probabilistic-systems-analysis-and-applied-probability-fall-2010/d7bdb82c344a0ba36de6b6b086689d87_MIT6_041F10_assn05_sol.pdf",
+      "kind": "exam",
+      "why_useful": "Continuous joint PDF, Bayes with continuous prior on coin bias.",
+      "problem_sketch": "Joint continuous density problems; Bayes update f_{P|A}; total probability integral."
+    },
+    {
+      "title": "Edinburgh ATML DGM Problem Set Week 2 — Expectations",
+      "url_or_path": "https://opencourse.inf.ed.ac.uk/sites/default/files/https/opencourse.inf.ed.ac.uk/atml/2026/problems1.pdf",
+      "kind": "exam",
+      "why_useful": "Real advanced-course problem set: Uniform/Gaussian E[X], Var via integrals.",
+      "problem_sketch": "Problem 1: density+support; express and evaluate E and Var for Uniform[-3,5] and N(m,s²)."
+    },
+    {
+      "title": "Weizmann Statistical Inference and Learning Ex-1 (Nadler)",
+      "url_or_path": "http://dev.ipol.im/~yiqing/2015_statistics/ex1.pdf",
+      "kind": "exam",
+      "why_useful": "Grad-course exercise with KL definition + Gaussian closed form (bridges to next modules).",
+      "problem_sketch": "Q3: show KL≥0; asymmetry; compute KL of two 1-D Gaussians; support vs finite KL."
+    }
+  ],
+  "media_found": [
+    {
+      "title": "3B1B Bayes theorem video",
+      "url_or_path": "https://www.youtube.com/watch?v=HZGCoVF3YvM",
+      "kind": "video"
+    },
+    {
+      "title": "MIT RES.6-012 playlist",
+      "url_or_path": "https://www.youtube.com/playlist?list=PLUl4u3cNGP60hI9OQeCQ5N3TIhngZKv7s",
+      "kind": "video"
+    }
+  ],
+  "gaps": [
+    "Writer needs area-under-curve SVG for ‘tall density, valid probability’ warm-up.",
+    "Find/embed a short GIF of Bayes rectangle update if desired (3B1B stills OK)."
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "module": "00-session",
+  "course": "DGM_25855",
+  "status": "pass",
+  "agent": "verdict",
+  "audited_at": "2026-12-02",
+  "deck_path": "courses/DGM_25855/study/slides/decks/00-session.json",
+  "research_path": "courses/_shared/student-walkthrough/pipeline/DGM_25855/00-session/research.json",
+  "notes": "Re-audit after rewrite. Prior hard fails cleared: length now 12 slides / ≈2160 stripped prose (OR via slide count); Micro-quiz host ≈255 prose words with pre-quiz checklist + remediation (quiz JSON alone still not counted as rich); dedicated forward-glossary slide adds dfn one-liners for Jensen, KL, ELBO, VAE, Monte Carlo, MADE, RealNVP, Glow. Zero hard-fail short slides. Meta two-hop, SVG map, phrase→module playground, 4-item quiz, walkthrough voice intact. Soft only: a few peripheral routing words (dequantization / reparameterization / affine coupling) appear later without their own dfn — acceptable for a meta deck that already glossed the prior acronym list. Pass.",
+  "metrics": {
+    "n_slides": 12,
+    "prose_word_count": 2160,
+    "prose_word_count_method": "strip HTML tags, display/inline math, <svg>/<pre>/<code>; count Latin letter tokens ≥2 chars",
+    "length_bar": "pass_via_slide_count",
+    "slides_under_120_prose": [],
+    "hard_fail_short_slides": [],
+    "quiz_host_prose_words": 255,
+    "quiz_json_counted_as_rich_media": false,
+    "quiz_items": 4,
+    "has_playground": true,
+    "has_diagram_or_media": true,
+    "diagram_media_detail": [
+      "inline SVG module dependency sketch (Hop 0 map)",
+      "pre.playground phrase→module mapper"
+    ],
+    "gif_or_video_embed": false,
+    "gif_or_video_note": "CS236 / video chips as links; no figure.media embed (research media_found is hub only)"
+  },
+  "checklist": {
+    "min_slides_or_words": {
+      "pass": true,
+      "detail": "12 ≥ 12 slides (prose ≈2160 < 3500 alone; OR satisfied by slide count)."
+    },
+    "per_slide_density": {
+      "pass": true,
+      "detail": "No non-rich slide under 120. Micro-quiz ≈255 prose (checklist + rubric + remediation); playground short-with-rich not needed. Quiz widget not treated as rich media."
+    },
+    "two_hop_taught": {
+      "pass": true,
+      "detail": "Hop0 navigation/module map; hop1 L0 prereqs + where files live; hop2 HW1 vs HW2 topic split with you-need-this-because — plus worked 25-min study loop."
+    },
+    "micro_quiz_ge_3": {
+      "pass": true,
+      "detail": "4 items (walkthrough order, HW2 §1.3 modules, TOC key, Jensen skip failure)."
+    },
+    "orient_warmup_numerical": {
+      "pass": true,
+      "detail": "Orient; glossary numeric two-point Jensen check; phrase→module warm-ups; timed HW2 §1.1 loop."
+    },
+    "derivation_with_why": {
+      "pass": true,
+      "detail": "N/A new math derivation; italic why on study voice / traps / glossary placement present."
+    },
+    "history_applications": {
+      "pass": true,
+      "detail": "Course arc + CS236 parallel curriculum cited; applications = how to study HW1/HW2."
+    },
+    "code_or_playground": {
+      "pass": true,
+      "detail": "pre.playground phrase→module self-check."
+    },
+    "diagram_or_media": {
+      "pass": true,
+      "detail": "SVG module band diagram satisfies plot/diagram."
+    },
+    "proof_sourced": {
+      "pass": true,
+      "detail": "N/A for meta deck; Lecture 0 / guide / walkthroughs cited."
+    },
+    "glossary_unexplained_terms": {
+      "pass": true,
+      "detail": "Platform dfn (module / walkthrough cluster / homework bridge / Sources / Videos) plus forward acronym dfn slide covering prior fail list (Jensen, KL, ELBO, VAE, Monte Carlo, MADE, RealNVP, Glow). Soft peripheral names under soft_flags only."
+    },
+    "hard_contest_problem": {
+      "pass": true,
+      "detail": "N/A — research hard_problems empty; none invented."
+    },
+    "walkthrough_voice": {
+      "pass": true,
+      "detail": "Master’s study-note tone; orient → warm-up → traps → practice → quiz."
+    }
+  },
+  "unexplained_terms": [],
+  "soft_flags_non_blocking": [
+    "dequantization / reparameterization / affine coupling / importance sampling appear as later routing words without dedicated dfn — optional one-liners.",
+    "ELBO/Jensen previewed on orient before glossary slide with explicit ‘next slide’ pointer — acceptable deferred gloss.",
+    "No figure.media video embed (chips only).",
+    "Total prose ≪ 3500; optional thicken if preferring word bar."
+  ],
+  "missing_hops": [],
+  "writer_self_check_delta": [
+    "Writer left no self-pass; independent re-audit upgrades prior needs_rewrite → pass.",
+    "Prior actions (length, quiz host ≥120 prose, acronym glosses) verified fixed in deck."
+  ],
+  "actions": [
+    "Optional: one-sentence glosses for dequantization / reparameterization / affine coupling if those keep showing up as stickers.",
+    "Optional: embed one reputable orientation video in figure.media if research finds a concrete clip (not just the CS236 hub).",
+    "No rewrite required for deep-teach pass."
+  ]
+}

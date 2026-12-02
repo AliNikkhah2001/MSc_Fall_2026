@@ -1,0 +1,106 @@
+{
+  "module": "04-probability",
+  "course": "DGM_25855",
+  "status": "pass",
+  "agent": "verdict",
+  "audited_at": "2026-12-02",
+  "deck_path": "courses/DGM_25855/study/slides/decks/04-probability.json",
+  "research_path": "courses/_shared/student-walkthrough/pipeline/DGM_25855/04-probability/research.json",
+  "notes": "Independent audit; writer left needs_rewrite / self-checklist not trusted. Strongest of this foundation batch: 14 slides, stripped prose ≈1852, hop-1/2 clusters taught with explicit ‘you need this because’, SVG Bayes + tall-density figures, playground, 4-item quiz, MIT 6.041 PS4 sketch + other hard sets match research.hard_problems_found (not invented). LOTUS glossed on first use in orient. Soft flags only (KL/CVAE/dequantization forward refs; quiz shell 27 words).",
+  "metrics": {
+    "n_slides": 14,
+    "prose_word_count": 1852,
+    "prose_word_count_method": "strip HTML tags, display/inline math, <svg>/<pre>/<code>/<iframe>; count Latin letter tokens ≥2 chars",
+    "writer_words_approx": 1764,
+    "length_bar": "pass_via_slides_only",
+    "slides_under_120_prose": [
+      {"index": 3, "words": 114, "title": "Hop 1: pdf vs pmf and support", "rich": true},
+      {"index": 5, "words": 84, "title": "Hop 1: joints, conditionals, Bayes", "rich": true},
+      {"index": 8, "words": 65, "title": "Playground: Bayes update & expectation", "rich": true},
+      {"index": 13, "words": 27, "title": "Micro-quiz", "rich": true, "quiz_items": 4, "quiz_words_approx": 235}
+    ],
+    "hard_fail_short_slides": [],
+    "quiz_items": 4,
+    "has_playground": true,
+    "has_diagram_or_media": true,
+    "diagram_media_detail": [
+      "inline SVG tall density / area=1 (slide 03)",
+      "inline SVG Bayes coin update (slide 05)",
+      "pre.playground Bayes + LOTUS expectation (slide 08)"
+    ],
+    "gif_or_video_embed": false,
+    "gif_or_video_note": "MIT / 3B1B Bayes linked; SVG+playground satisfy §3.7."
+  },
+  "checklist": {
+    "min_slides_or_words": {
+      "pass": true,
+      "detail": "14 ≥ 12 slides. Prose ≈1852 < 3500 — OK under OR rule."
+    },
+    "per_slide_density": {
+      "pass": true,
+      "detail": "No non-rich slide under 120. Thin hosts: SVG pdf/Bayes, playground, quiz[]."
+    },
+    "two_hop_taught": {
+      "pass": true,
+      "detail": "Hop2: integral-as-mass, product/total probability, indicators+linearity. Hop1: pdf/pmf/support, joints/conditionals/Bayes, expectation/LOTUS. Explicit bridges into Jensen/ELBO preview."
+    },
+    "micro_quiz_ge_3": {
+      "pass": true,
+      "detail": "4 items (tall density numeric, Bayes numeric, LOTUS conceptual, support mismatch what-if)."
+    },
+    "orient_warmup_numerical": {
+      "pass": true,
+      "detail": "p=10 on width 0.1; coin Bayes; uniform LOTUS; playground edits."
+    },
+    "derivation_with_why": {
+      "pass": true,
+      "detail": "Bayes from product-rule rewrite; linearity from discrete sum; LOTUS stated with StatProofBook pointer."
+    },
+    "history_applications": {
+      "pass": true,
+      "detail": "Betting/Bayes history → generative models; HW1/HW2/CVAE arc; Jensen bridge."
+    },
+    "code_or_playground": {
+      "pass": true,
+      "detail": "pre.playground Bayes update + expectation."
+    },
+    "diagram_or_media": {
+      "pass": true,
+      "detail": "Tall-density SVG + Bayes rectangle SVG."
+    },
+    "proof_sourced": {
+      "pass": true,
+      "detail": "Local Bayes/linearity; StatProofBook LOTUS; MIT 6.041 PS4 sourced."
+    },
+    "glossary_unexplained_terms": {
+      "pass": true,
+      "detail": "Core pdf/pmf/support/conditional/indicator/LOTUS glossed. Absolute continuity absent (not used). KL/CVAE/dequantization soft forward refs only."
+    },
+    "hard_contest_problem": {
+      "pass": true,
+      "detail": "MIT 6.041 PS4 (+ listed PS5/Edinburgh/Weizmann) from research — not invented."
+    },
+    "walkthrough_voice": {
+      "pass": true,
+      "detail": "Study-note tone; support-mismatch and decoder-collapse samples are concrete."
+    }
+  },
+  "unexplained_terms": [],
+  "soft_flags_non_blocking": [
+    "KL / CVAE / dequantization are course-arc mentions — optional one-liners.",
+    "‘Marginal’ appears in the hop map before a dedicated gloss (Bayes slide implies it).",
+    "Micro-quiz shell 27 words (better than siblings still below peer 05-kl ~114).",
+    "No figure.media video embed; links only."
+  ],
+  "missing_hops": [],
+  "writer_self_check_delta": [
+    "Writer status=needs_rewrite upgraded to pass after independent checklist.",
+    "Writer prose_approx 1764; independent ≈1852.",
+    "Writer hard_fail_short_slides=[] confirmed; two_hop and hard-practice sourcing look solid."
+  ],
+  "actions": [
+    "Optional: one-line glosses for marginal, dequantization, CVAE on first mention.",
+    "Optional: expand Micro-quiz shell toward peer density.",
+    "No rewrite required for deep-teach pass."
+  ]
+}

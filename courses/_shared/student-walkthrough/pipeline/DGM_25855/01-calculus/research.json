@@ -1,0 +1,101 @@
+{
+  "module": "01-calculus",
+  "course": "DGM_25855",
+  "core_idea": "Derivatives, chain rule, multivariable gradients, and Jensen via concavity of log",
+  "hop1": [
+    "derivative-as-local-slope",
+    "chain-rule",
+    "gradient-vector",
+    "concave-vs-convex",
+    "Jensen-for-log"
+  ],
+  "hop2": [
+    "limit-definition-of-derivative",
+    "partial-derivative",
+    "epigraph-intuition",
+    "expectation-as-weighted-average"
+  ],
+  "sources": [
+    {
+      "title": "StatProofBook — Jensen’s inequality",
+      "url_or_path": "https://statproofbook.github.io/P/jens-ineq.html",
+      "kind": "proof",
+      "why_useful": "Full proof from discrete convex combinations → continuous densities via LOTUS.",
+      "quotes_or_outline": "g(E[X]) ≤ E[g(X)] for convex g; extends weighted sums to integrals against a density."
+    },
+    {
+      "title": "Boyd & Vandenberghe — Convex Optimization (Ch. 3)",
+      "url_or_path": "https://web.stanford.edu/~boyd/cvxbook/bv_cvxbook.pdf",
+      "kind": "textbook",
+      "why_useful": "Canonical treatment of convex/concave functions and Jensen used in ELBO Path A.",
+      "quotes_or_outline": "Ch.3 Convex functions; Jensen: f(Ez) ≤ E f(z); log is concave ⇒ −log convex."
+    },
+    {
+      "title": "MacKay — Information Theory, Inference, and Learning Algorithms",
+      "url_or_path": "https://inference.org.uk/itprnn/book.pdf",
+      "kind": "textbook",
+      "why_useful": "Uses convexity/Jensen to prove Gibbs’ inequality for relative entropy.",
+      "quotes_or_outline": "Ch.2: E[f(x)] ≥ f(E[x]) for convex f; Gibbs inequality for DKL."
+    },
+    {
+      "title": "Matrix Cookbook",
+      "url_or_path": "https://www.math.uwaterloo.ca/~hwolkowi/matrixcookbook.pdf",
+      "kind": "textbook",
+      "why_useful": "Quick identities for gradients / log-det later needed by flows & Gaussian KL.",
+      "quotes_or_outline": "Derivatives w.r.t. vectors/matrices; useful bridge to multivariable section."
+    },
+    {
+      "title": "3Blue1Brown — Essence of calculus playlist",
+      "url_or_path": "https://www.youtube.com/playlist?list=PLZHQObOWTQDMsr9K-rj53DwVRMYO3t5Yr",
+      "kind": "video",
+      "why_useful": "Visual intuition for derivatives and chain rule before symbols.",
+      "quotes_or_outline": "Ch.1–3 derivatives; Ch.8 integration/FTC; Ch.12 alternate derivative visualization."
+    },
+    {
+      "title": "3Blue1Brown — The other way to visualize derivatives",
+      "url_or_path": "https://www.youtube.com/watch?v=CfW845LNObM",
+      "kind": "video",
+      "why_useful": "Input→output stretch picture that foreshadows Jacobian determinants in flows.",
+      "quotes_or_outline": "Derivative as local stretch of the number line."
+    },
+    {
+      "title": "Course theory guide — Probability (Jensen section)",
+      "url_or_path": "/home/ali/Documents/university/courses/DGM_25855/study/tex/chapters/02-probability.tex",
+      "kind": "course-pdf",
+      "why_useful": "Local walkthrough building ELBO move from Jensen alone.",
+      "quotes_or_outline": "Section ‘Jensen's inequality: why a gap appears’ + ELBO move."
+    },
+    {
+      "title": "DGM Lecture 2 Foundation",
+      "url_or_path": "/home/ali/Documents/university/courses/DGM_25855/lectures/DGM_Presentation-2_Foundation.pdf",
+      "kind": "course-pdf",
+      "why_useful": "Where Jensen/expectation appear in the lecture arc before VAEs.",
+      "quotes_or_outline": "Density, expectation, Monte Carlo, KL prerequisites."
+    }
+  ],
+  "hard_problems_found": [
+    {
+      "title": "Boyd & Vandenberghe Convex Optimization — Chapter 3 exercises",
+      "url_or_path": "https://web.stanford.edu/~boyd/cvxbook/bv_cvxbook.pdf",
+      "kind": "exam",
+      "why_useful": "Real textbook exercises on convexity/Jensen (pp.113+); not invented.",
+      "problem_sketch": "Prove/verify Jensen extensions; check convexity of compositions; log-sum-exp convexity."
+    }
+  ],
+  "media_found": [
+    {
+      "title": "Essence of calculus playlist",
+      "url_or_path": "https://www.youtube.com/playlist?list=PLZHQObOWTQDMsr9K-rj53DwVRMYO3t5Yr",
+      "kind": "video"
+    },
+    {
+      "title": "Boyd Convex Optimization lecture slides — functions",
+      "url_or_path": "https://web.stanford.edu/class/ee364a/lectures/functions.pdf",
+      "kind": "article"
+    }
+  ],
+  "gaps": [
+    "Need a tiny numeric chain-rule playground (Pyodide) for writer.",
+    "Optional GIF of chord-above-curve for convex f from Boyd slides."
+  ]
+}

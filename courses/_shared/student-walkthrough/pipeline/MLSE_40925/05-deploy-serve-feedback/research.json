@@ -1,0 +1,64 @@
+{
+  "core_idea": "Deployment & serving: canaries, versions, cloud vs edge, feedback loops",
+  "hop1": [
+    "canary releases",
+    "model versioning / rollback",
+    "online feedback / data engine loops"
+  ],
+  "hop2": [
+    "error budgets",
+    "batch vs online serving",
+    "hidden feedback loops (Sculley)"
+  ],
+  "sources": [
+    {
+      "title": "Google SRE Workbook — Canarying Releases",
+      "url_or_path": "https://sre.google/workbook/canarying-releases/",
+      "kind": "article",
+      "why_useful": "Canary population, duration, metrics.",
+      "quotes_or_outline": "5% canary error-budget example"
+    },
+    {
+      "title": "Google SRE — Release Engineering",
+      "url_or_path": "https://sre.google/sre-book/release-engineering/",
+      "kind": "article",
+      "why_useful": "Build artifacts → canary → prod.",
+      "quotes_or_outline": ""
+    },
+    {
+      "title": "Google MLOps CD document",
+      "url_or_path": "https://cloud.google.com/architecture/mlops-continuous-delivery-and-automation-pipelines-in-machine-learning",
+      "kind": "article",
+      "why_useful": "Deployment automation patterns.",
+      "quotes_or_outline": ""
+    },
+    {
+      "title": "Sculley — hidden feedback loops",
+      "url_or_path": "https://proceedings.neurips.cc/paper_files/paper/2015/file/86df7dcfd896fcaf2674f757a2463eba-Paper.pdf",
+      "kind": "article",
+      "why_useful": "Feedback loops as systems risk.",
+      "quotes_or_outline": ""
+    },
+    {
+      "title": "Brief Guide to Running ML in Production",
+      "url_or_path": "https://research.google/pubs/a-brief-guide-to-running-ml-systems-in-production/",
+      "kind": "article",
+      "why_useful": "Prod serving practices.",
+      "quotes_or_outline": ""
+    },
+    {
+      "title": "MLSE Lecture 1/2",
+      "url_or_path": "courses/MLSE_40925/slides/01-Introduction.pdf",
+      "kind": "course-pdf",
+      "why_useful": "Serving modes in course.",
+      "quotes_or_outline": ""
+    }
+  ],
+  "gaps": [
+    "Canary vs blue/green comparison diagram"
+  ],
+  "module": "05-deploy-serve-feedback",
+  "course": "MLSE_40925",
+  "hard_problems_found": [],
+  "media_found": []
+}

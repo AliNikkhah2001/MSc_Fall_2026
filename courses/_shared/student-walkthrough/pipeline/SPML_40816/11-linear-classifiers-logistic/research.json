@@ -1,0 +1,50 @@
+{
+  "core_idea": "Linear scores, margins, logistic loss; ∇_x of logistic for attacks",
+  "hop1": [
+    "score wᵀx + b",
+    "label y∈{±1} / margin y·score",
+    "logistic ℓ(z)=log(1+e^{−z})"
+  ],
+  "hop2": [
+    "sigmoid / probability link",
+    "chain rule ∂ℓ/∂x",
+    "decision boundary hyperplane"
+  ],
+  "sources": [
+    {
+      "title": "Shalev-Shwartz & Ben-David UML (web PDF)",
+      "url_or_path": "https://www.cs.huji.ac.il/~shais/UnderstandingMachineLearning/understanding-machine-learning-theory-algorithms.pdf",
+      "kind": "textbook",
+      "why_useful": "Linear predictors, logistic loss, ERM framing.",
+      "quotes_or_outline": "Ch. on linear predictors / convex losses"
+    },
+    {
+      "title": "UML local mirror",
+      "url_or_path": "courses/MLT_40718/platform/sources/open/shalev-shwartz-uml.pdf",
+      "kind": "textbook",
+      "why_useful": "Offline copy in MLT sources (shared useful).",
+      "quotes_or_outline": ""
+    },
+    {
+      "title": "SPML HW1 Problem 3",
+      "url_or_path": "courses/SPML_40816/homeworks/HW1/SPML-HW1-Theoretical.pdf",
+      "kind": "course-pdf",
+      "why_useful": "Logistic / margin attack calculations.",
+      "quotes_or_outline": "Problem 3"
+    },
+    {
+      "title": "Goodfellow FGSM",
+      "url_or_path": "https://arxiv.org/abs/1412.6572",
+      "kind": "article",
+      "why_useful": "Linear models accumulate adversarial perturbation.",
+      "quotes_or_outline": "εmn activation story"
+    }
+  ],
+  "gaps": [
+    "2-D logistic decision boundary + FGSM arrow playground"
+  ],
+  "module": "11-linear-classifiers-logistic",
+  "course": "SPML_40816",
+  "hard_problems_found": [],
+  "media_found": []
+}

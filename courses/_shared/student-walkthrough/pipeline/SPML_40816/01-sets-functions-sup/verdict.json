@@ -1,0 +1,101 @@
+{
+  "module": "01-sets-functions-sup",
+  "course": "SPML_40816",
+  "status": "pass",
+  "agent": "verdict",
+  "audited_at": "2026-12-02",
+  "deck_path": "courses/SPML_40816/teach/content/modules/01-sets-functions-sup.json",
+  "research_path": "courses/_shared/student-walkthrough/pipeline/SPML_40816/01-sets-functions-sup/research.json",
+  "notes": "Independent verdict after template-pad cleanup. 14 slides clear length OR-bar. Stripped prose \u22482613 (<3500). Zero hard-fail short slides. Cross-module identical aside scan: 0. Quiz=4, playground+diagram present. Two-hop clusters taught; glossary present. Writer self-pass/needs_rewrite not trusted.",
+  "metrics": {
+    "n_slides": 14,
+    "prose_word_count": 2613,
+    "prose_word_count_method": "strip HTML tags, display/inline math, <svg>/<pre>/<code>/<iframe>; count Latin letter tokens",
+    "writer_words_approx_stale": "writer verdict metrics pre-cleanup were inflated by shared expander pads; independent recount after cleanup used here",
+    "length_bar": "pass_via_slides_only",
+    "slides_under_120_prose": [],
+    "hard_fail_short_slides": [],
+    "quiz_items": 4,
+    "has_playground": true,
+    "has_diagram_or_media": true,
+    "diagram_media_detail": [
+      "SVG chords/slopes for x\u00b2 (slide 07)",
+      "pre.playground L estimate for ax+b (slide 10)"
+    ],
+    "cross_module_identical_asides": 0,
+    "cross_module_identical_asides_note": "Exact aside/box prose + 20-gram scan across audited SPML modules: 0 shared template pads remaining after cleanup."
+  },
+  "checklist": {
+    "min_slides_or_words": {
+      "pass": true,
+      "detail": "14 \u2265 12 slides. Prose \u22482613 < 3500 \u2014 OK under OR rule."
+    },
+    "per_slide_density": {
+      "pass": true,
+      "detail": "No non-rich slide under 120 stripped prose words."
+    },
+    "two_hop_taught": {
+      "pass": true,
+      "detail": "Hop-2 real-line order/least upper bound, domain/codomain, difference-quotient slopes taught with numbers. Hop-1 maps, formal sup, L(f) as sup of ratios \u2014 explicit \u2018you need this because\u2019."
+    },
+    "micro_quiz_ge_3": {
+      "pass": true,
+      "detail": "4 items on slide 12 (124 stripped prose words)."
+    },
+    "orient_warmup_numerical": {
+      "pass": true,
+      "detail": "Orient+dfn glossary; f(x)=3x / (0,1) warm-ups; playground."
+    },
+    "derivation_with_why": {
+      "pass": true,
+      "detail": "L(f)=sup ratios built from definitions; max vs sup contrast with why."
+    },
+    "history_applications": {
+      "pass": true,
+      "detail": "Classical Lipschitz \u2192 robust ML certificates; Boyd/Vershynin/HW1 bridge."
+    },
+    "code_or_playground": {
+      "pass": true,
+      "detail": "pre.playground estimates L for f(x)=ax+b on a grid."
+    },
+    "diagram_or_media": {
+      "pass": true,
+      "detail": "SVG chords/slopes for x\u00b2 (slide 07); pre.playground L estimate for ax+b (slide 10)"
+    },
+    "proof_sourced": {
+      "pass": true,
+      "detail": "Local sup/Lipschitz derivation; Lec2 / Boyd / Vershynin HDP cited."
+    },
+    "glossary_unexplained_terms": {
+      "pass": true,
+      "detail": "dfn + box.def for set, function, upper bound, supremum, Lipschitz, domain, codomain."
+    },
+    "no_cross_module_identical_asides": {
+      "pass": true,
+      "detail": "0 identical aside/box blocks shared with other audited modules."
+    },
+    "hard_contest_problem": {
+      "pass": true,
+      "detail": "N/A \u2014 research.hard_problems_found empty; not invented."
+    },
+    "walkthrough_voice": {
+      "pass": true,
+      "detail": "Walkthrough voice with orient\u2192warm-up\u2192why\u2192corner on each cluster."
+    }
+  },
+  "unexplained_terms": [],
+  "soft_flags_non_blocking": [
+    "Micro-quiz prose is only 124 words \u2014 above bar but thin; optional expansion of warm-up.",
+    "3B1B/video not embedded; SVG+playground cover \u00a73.7."
+  ],
+  "missing_hops": [],
+  "writer_self_check_delta": [
+    "Prior writer verdict claimed much higher word counts from expander pads; independent post-cleanup count used.",
+    "Shared expander template residue not found.",
+    "Status upgraded to pass on independent audit."
+  ],
+  "actions": [
+    "Optional: thicken quiz slide warm-up slightly for margin above 120.",
+    "No rewrite required for deep-teach pass."
+  ]
+}

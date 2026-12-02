@@ -1,0 +1,116 @@
+{
+  "module": "01d-research-vs-production",
+  "course": "MLSE_40925",
+  "status": "pass",
+  "agent": "verdict",
+  "audited_at": "2026-12-02",
+  "audit_pass": "strict-remaining-mlse",
+  "deck_path": "courses/MLSE_40925/slides/interactive/decks/01d-research-vs-production.json",
+  "research_path": "courses/_shared/student-walkthrough/pipeline/MLSE_40925/01d-research-vs-production/research.json",
+  "notes": "Strict audit vs DEEP_TEACHING.md §2–§4 + walkthrough_voice. 14≥12 slides; quiz=4; playground+SVG; shell wired; BANK/cross-identical asides=0. No hard-fail non-rich <120 slides. All Hop1/Hop2 slides ≥120 prose with taught (not name-dropped) clusters. History/apps (Rules of ML, Brief Guide, SRE golden signals, Sculley) present. Glossary: core terms via <dfn>/def; latency/throughput given in-place lecture metaphor. Soft only: thin warm-up/playground/quiz hosts; fairness/p95 lack formal <dfn> but appear in taught context. Status: pass.",
+  "metrics": {
+    "n_slides": 14,
+    "prose_word_count": 1896,
+    "prose_word_count_method": "strip HTML tags + display/inline math + svg/pre; count Latin letter tokens ≥2 chars",
+    "length_bar": "pass_via_slide_count",
+    "slides_under_120_prose_non_rich": [],
+    "thin_rich_or_hop_slides": [
+      {"index": 4, "title": "Warm-up — four sticky notes", "prose_excl_svg_pre": 73, "rich": "SVG"},
+      {"index": 9, "title": "Playground — tiny multi-objective utility", "prose_excl_svg_pre": 43, "rich": "PG"},
+      {"index": 13, "title": "Micro-quiz — research vs production", "prose_excl_svg_pre": 9, "rich": "Q"}
+    ],
+    "hop_slide_prose": [
+      {"index": 2, "title": "Hop 2 — offline accuracy ≠ online utility", "prose": 122, "prose_excl_svg_pre": 122},
+      {"index": 3, "title": "Hop 2 — A/B tests and incident ownership", "prose": 190, "prose_excl_svg_pre": 190},
+      {"index": 5, "title": "Hop 1 — different success metrics", "prose": 124, "prose_excl_svg_pre": 124},
+      {"index": 6, "title": "Hop 1 — latency vs throughput", "prose": 121, "prose_excl_svg_pre": 121},
+      {"index": 7, "title": "Hop 1 — data, fairness, interpretability rows", "prose": 196, "prose_excl_svg_pre": 196}
+    ],
+    "density_bank_aside_count": 0,
+    "cross_module_identical_aside_bodies": 0,
+    "legacy_bank_marker_hits": 0,
+    "quiz_items": 4,
+    "has_playground": true,
+    "has_diagram_or_media": true,
+    "diagram_media_detail": [
+      "four sticky-notes SVG",
+      "pre.playground (multi-objective utility)"
+    ],
+    "gif_or_video_embed": false,
+    "playground_shell_wired": true,
+    "playground_host_prose_excl_pre": 43,
+    "quiz_host_prose": 9
+  },
+  "checklist": {
+    "min_slides_or_words": {
+      "pass": true,
+      "detail": "14 slides (≥12). Independent prose words ≈1896; OR word bar not required."
+    },
+    "per_slide_density": {
+      "pass": true,
+      "detail": "No hard-fail non-rich <120 slides. Thin warm-up/playground/quiz count as rich (SVG/PG/Q)."
+    },
+    "two_hop_taught": {
+      "pass": true,
+      "detail": "Hop1 + Hop2 clusters taught with examples, italic why, what-ifs; all hop slides ≥120 prose."
+    },
+    "micro_quiz_ge_3": {
+      "pass": true,
+      "detail": "4 quiz items with choices/answer/why."
+    },
+    "orient_warmup_numerical": {
+      "pass": true,
+      "detail": "Orient + sticky-note warm-up + numeric utility playground."
+    },
+    "derivation_with_why": {
+      "pass": true,
+      "detail": "Multi-objective / offline≠online reasoning with intuition boxes; unique asides."
+    },
+    "history_applications": {
+      "pass": true,
+      "detail": "Rules of ML / Brief Guide / SRE monitoring / Sculley; course+outside applications."
+    },
+    "code_or_playground": {
+      "pass": true,
+      "detail": "pre.playground utility scorer; shell wired."
+    },
+    "diagram_or_media": {
+      "pass": true,
+      "detail": "Sticky-notes SVG; no GIF/video (allowed)."
+    },
+    "proof_sourced": {
+      "pass": true,
+      "detail": "N/A formal proof; primary guides/papers cited."
+    },
+    "glossary_unexplained_terms": {
+      "pass": true,
+      "detail": "Core terms via <dfn>/def (online utility, A/B, incident ownership, stakeholder metric, interpretability); latency/throughput defined in-place via lecture metaphor. Soft: fairness and p95 lack formal <dfn> tags but are contextualized in taught slides."
+    },
+    "hard_contest_problem": {
+      "pass": true,
+      "detail": "N/A — none found; none invented."
+    },
+    "walkthrough_voice": {
+      "pass": true,
+      "detail": "PASS: 0 cross-module identical aside bodies; no BANK padding."
+    },
+    "playground_shell_wired": {
+      "pass": true,
+      "detail": "CONFIRMED WIRED."
+    }
+  },
+  "unexplained_terms": [],
+  "soft_flags_non_blocking": [
+    "Warm-up SVG host ~73w / playground host ~43w / quiz host ~9w — optional prose thicken.",
+    "Optional <dfn> for fairness and p95 latency percentile on first use.",
+    "Words ≈1896 <3500; length passes via ≥12 slides.",
+    "No GIF/video; research.media_found empty — allowed."
+  ],
+  "missing_hops": [],
+  "writer_claim_delta": [
+    "Writer claimed density + unique walkthroughs.",
+    "Independent check: short_non_rich=0, thin_hops_lt_100=0, identical_cross_asides=0, legacy_BANK_hits=0.",
+    "Verdict status=pass."
+  ],
+  "actions": []
+}

@@ -1,0 +1,57 @@
+{
+  "core_idea": "Dual norms via Hölder; max 〈g,δ〉 on ‖δ‖_p≤ε; projection onto attack sets",
+  "hop1": [
+    "Hölder inequality",
+    "dual norm ‖g‖_* = sup_{‖δ‖≤1} 〈g,δ〉",
+    "projection onto ℓp balls / boxes"
+  ],
+  "hop2": [
+    "ℓp nesting",
+    "sign / soft-threshold geometry",
+    "why L∞ attack uses sign(g)"
+  ],
+  "sources": [
+    {
+      "title": "Boyd & Vandenberghe — dual norms in equality-constrained norm min",
+      "url_or_path": "https://web.stanford.edu/~boyd/cvxbook/bv_cvxbook.pdf",
+      "kind": "textbook",
+      "why_useful": "‖v‖_* = sup_{‖u‖≤1} uᵀv; appears in dual of norm minimization.",
+      "quotes_or_outline": "Ch. 5 duality slides/book"
+    },
+    {
+      "title": "Boyd EE364A duality slides",
+      "url_or_path": "https://web.stanford.edu/class/ee364a/lectures/duality.pdf",
+      "kind": "course-pdf",
+      "why_useful": "Norm dual example g(ν)=bᵀν if ‖Aᵀν‖_*≤1.",
+      "quotes_or_outline": "Equality constrained norm minimization"
+    },
+    {
+      "title": "Vershynin HDP — Hölder",
+      "url_or_path": "https://webapps.math.uci.edu/~rvershyn/papers/HDP-book/HDP-2.pdf",
+      "kind": "textbook",
+      "why_useful": "‖x‖_p dual is ‖·‖_{p′}.",
+      "quotes_or_outline": "§1.2 Hölder"
+    },
+    {
+      "title": "SPML HW1 Problem 3",
+      "url_or_path": "courses/SPML_40816/homeworks/HW1/SPML-HW1-Theoretical.pdf",
+      "kind": "course-pdf",
+      "why_useful": "Worst-case linear shift / dual-norm identity in HW.",
+      "quotes_or_outline": "Problem 3(1)"
+    },
+    {
+      "title": "Oberman & Finlay Lipschitz / signed gradient",
+      "url_or_path": "https://cfinlay.github.io/files/publications/Lipschitz.pdf",
+      "kind": "article",
+      "why_useful": "max 〈∇ℓ,d〉 s.t. ‖d‖∞≤1 ⇒ sign; value ‖∇ℓ‖₁.",
+      "quotes_or_outline": ""
+    }
+  ],
+  "gaps": [
+    "2-D dual-norm maximizer animation"
+  ],
+  "module": "09-dual-norms-projection",
+  "course": "SPML_40816",
+  "hard_problems_found": [],
+  "media_found": []
+}

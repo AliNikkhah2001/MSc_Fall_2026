@@ -1,0 +1,57 @@
+{
+  "core_idea": "Sets, functions as maps, supremum / least upper bound (Lipschitz as a sup)",
+  "hop1": [
+    "function as map f:X→Y",
+    "upper bounds and least upper bound",
+    "Lipschitz constant L = sup |f(x)-f(y)|/|x-y|"
+  ],
+  "hop2": [
+    "real-line order / completeness intuition",
+    "domain vs codomain",
+    "ratio of differences as a slope"
+  ],
+  "sources": [
+    {
+      "title": "Vershynin HDP — analysis refresher",
+      "url_or_path": "https://www.math.uci.edu/~rvershyn/papers/HDP-book/HDP-book.pdf",
+      "kind": "textbook",
+      "why_useful": "Norms, balls, and analysis warm-ups used later for Lipschitz.",
+      "quotes_or_outline": "Ch. 0–1 refresher"
+    },
+    {
+      "title": "Boyd & Vandenberghe — Convex Optimization",
+      "url_or_path": "https://web.stanford.edu/~boyd/cvxbook/bv_cvxbook.pdf",
+      "kind": "textbook",
+      "why_useful": "Suprema appear in dual norms and support functions.",
+      "quotes_or_outline": "App. A norms; Ch. 3 convex functions"
+    },
+    {
+      "title": "Boyd local mirror",
+      "url_or_path": "courses/SPML_40816/teach/resources/books/boyd-vandenberghe-convex-optimization.pdf",
+      "kind": "textbook",
+      "why_useful": "Offline copy in SPML resources.",
+      "quotes_or_outline": ""
+    },
+    {
+      "title": "SPML Lec1-1",
+      "url_or_path": "courses/SPML_40816/slides/Lec1-1.pdf",
+      "kind": "course-pdf",
+      "why_useful": "Course framing of threat model / ML security setup.",
+      "quotes_or_outline": "Course logistics → threat surface"
+    },
+    {
+      "title": "SPML HW1 theory walkthrough",
+      "url_or_path": "courses/SPML_40816/hw1/theory/hw1-theory-qa.pdf",
+      "kind": "course-pdf",
+      "why_useful": "Where Lip constants as suprema appear in HW.",
+      "quotes_or_outline": "Problem 1"
+    }
+  ],
+  "gaps": [
+    "Numeric 1-D Lip example playground; diagram of epigraph vs graph"
+  ],
+  "module": "01-sets-functions-sup",
+  "course": "SPML_40816",
+  "hard_problems_found": [],
+  "media_found": []
+}

@@ -1,0 +1,64 @@
+{
+  "core_idea": "Probability spaces, expectation, variance, indicators, MGFs, i.i.d.",
+  "hop1": [
+    "(Ω,F,P)",
+    "E[X], Var(X), indicators",
+    "moment generating function"
+  ],
+  "hop2": [
+    "linearity of expectation",
+    "independence ⇒ Var sum",
+    "why MGF unlocks Chernoff"
+  ],
+  "sources": [
+    {
+      "title": "StatProofBook — expectation linearity",
+      "url_or_path": "https://statproofbook.github.io/P/mean-lin.html",
+      "kind": "proof",
+      "why_useful": "E[aX+bY]=… local proof.",
+      "quotes_or_outline": ""
+    },
+    {
+      "title": "StatProofBook — variance additivity under independence",
+      "url_or_path": "https://statproofbook.github.io/P/var-add.html",
+      "kind": "proof",
+      "why_useful": "Hop-2 for Chebyshev/WLLN.",
+      "quotes_or_outline": ""
+    },
+    {
+      "title": "StatProofBook — Markov",
+      "url_or_path": "https://statproofbook.github.io/P/mark-ineq.html",
+      "kind": "proof",
+      "why_useful": "Builds toward concentration ladder.",
+      "quotes_or_outline": ""
+    },
+    {
+      "title": "StatProofBook ToC",
+      "url_or_path": "https://statproofbook.github.io/I/ToC.html",
+      "kind": "proof",
+      "why_useful": "Index of expectation/variance proofs.",
+      "quotes_or_outline": ""
+    },
+    {
+      "title": "Course notes",
+      "url_or_path": "courses/MLT_40718/Content/part1-lesson.pdf",
+      "kind": "course-pdf",
+      "why_useful": "Course probability chapter.",
+      "quotes_or_outline": ""
+    },
+    {
+      "title": "MLT HW1 Problem 1(a)–(b)",
+      "url_or_path": "courses/MLT_40718/Homeworks/HW1/MLT_HW1.pdf",
+      "kind": "course-pdf",
+      "why_useful": "HW sample.",
+      "quotes_or_outline": ""
+    }
+  ],
+  "gaps": [
+    "Coin-flip MGF numeric playground"
+  ],
+  "module": "04-probability",
+  "course": "MLT_40718",
+  "hard_problems_found": [],
+  "media_found": []
+}

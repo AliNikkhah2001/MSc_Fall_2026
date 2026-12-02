@@ -1,0 +1,50 @@
+{
+  "core_idea": "Why ML systems: the long reality list beyond a tiny model black box",
+  "hop1": [
+    "model code is a small fraction of the system",
+    "data/features/monitoring/serving debt",
+    "maintainability over time"
+  ],
+  "hop2": [
+    "technical debt metaphor",
+    "training–serving skew preview",
+    "stakeholders beyond the notebook"
+  ],
+  "sources": [
+    {
+      "title": "Sculley et al. 2015 — Hidden Technical Debt in ML Systems",
+      "url_or_path": "https://proceedings.neurips.cc/paper_files/paper/2015/file/86df7dcfd896fcaf2674f757a2463eba-Paper.pdf",
+      "kind": "article",
+      "why_useful": "Canonical “complex real-world ML systems” paper.",
+      "quotes_or_outline": "glue code, data deps, feedback loops"
+    },
+    {
+      "title": "Google Rules of ML",
+      "url_or_path": "https://developers.google.com/machine-learning/guides/rules-of-ml",
+      "kind": "article",
+      "why_useful": "Engineering-first ML rules.",
+      "quotes_or_outline": "Rule #4 keep first model simple; infrastructure"
+    },
+    {
+      "title": "Chip Huyen — Designing Machine Learning Systems",
+      "url_or_path": "https://www.oreilly.com/library/view/designing-machine-learning/9781098107956/",
+      "kind": "textbook",
+      "why_useful": "Holistic ML systems textbook.",
+      "quotes_or_outline": "reliable, scalable, maintainable"
+    },
+    {
+      "title": "MLSE Lecture 1 PDF",
+      "url_or_path": "courses/MLSE_40925/slides/01-Introduction.pdf",
+      "kind": "course-pdf",
+      "why_useful": "Course “why systems” lecture.",
+      "quotes_or_outline": ""
+    }
+  ],
+  "gaps": [
+    "Diagram contrasting notebook vs production checklist"
+  ],
+  "module": "01a-why-systems",
+  "course": "MLSE_40925",
+  "hard_problems_found": [],
+  "media_found": []
+}

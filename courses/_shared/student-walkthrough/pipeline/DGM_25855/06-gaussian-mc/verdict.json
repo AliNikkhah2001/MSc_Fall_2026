@@ -1,0 +1,112 @@
+{
+  "module": "06-gaussian-mc",
+  "course": "DGM_25855",
+  "status": "pass",
+  "agent": "verdict",
+  "audited_at": "2026-12-02",
+  "deck_path": "courses/DGM_25855/study/slides/decks/06-gaussian-mc.json",
+  "research_path": "courses/_shared/student-walkthrough/pipeline/DGM_25855/06-gaussian-mc/research.json",
+  "notes": "Re-audit after rewrite. Prior hard fails cleared: (1) Chebyshev stated + one-line sketch → WLLN locally; (2) MGF-LTT replaced by 1-D CoV density argument + LOTUS/linearity (explicit ‘no MGF’); (3) hop-2 1-D change-of-variables cluster taught with Gaussian warm-up; (4) score-function glossary on diagram slide; REINFORCE/baseline glossed on corner. 15 slides clear OR length bar (stripped prose ≈2250). Quiz=4, SVG+playground, Edinburgh ATML + Tsinghua match research. Soft: one plain-text ‘score-function estimators’ forward pointer remains on WLLN slide before the glossary.",
+  "metrics": {
+    "n_slides": 15,
+    "prose_word_count": 2250,
+    "prose_word_count_method": "strip HTML tags, display/inline math, <svg>/<pre>/<code>/<iframe>; count Latin letter tokens ≥2 chars",
+    "writer_words_approx": null,
+    "length_bar": "pass_via_slides_only",
+    "slides_under_120_prose": [
+      {"index": 6, "words": 85, "title": "Diagram: reparameterization vs score-function", "rich": true},
+      {"index": 9, "words": 49, "title": "Playground: MC vs IS variance", "rich": true},
+      {"index": 14, "words": 86, "title": "Micro-quiz", "rich": true, "quiz_items": 4}
+    ],
+    "hard_fail_short_slides": [],
+    "quiz_items": 4,
+    "has_playground": true,
+    "has_diagram_or_media": true,
+    "diagram_media_detail": [
+      "inline SVG reparam vs score-function (slide 06)",
+      "pre.playground MC vs IS variance (slide 09)"
+    ],
+    "gif_or_video_embed": false,
+    "gif_or_video_note": "MIT probability playlist linked; SVG+playground satisfy §3.7."
+  },
+  "checklist": {
+    "min_slides_or_words": {
+      "pass": true,
+      "detail": "15 ≥ 12 slides. Prose ≈2250 < 3500 — OK under OR rule."
+    },
+    "per_slide_density": {
+      "pass": true,
+      "detail": "No non-rich slide under 120. Thin hosts: diagram SVG (06), playground (09), quiz (14). IS slide sits at ≈122 — fragile but clears."
+    },
+    "two_hop_taught": {
+      "pass": true,
+      "detail": "Research hop-2 taught: mean/covariance/LOTUS, WLLN via local Chebyshev, Var of sample mean, 1-D CoV cluster. Hop-1 MVN+affine, MC, IS, reparam link intact."
+    },
+    "micro_quiz_ge_3": {
+      "pass": true,
+      "detail": "4 items (affine Gaussian law, Var of mean, IS support condition, reparam vs score variance)."
+    },
+    "orient_warmup_numerical": {
+      "pass": true,
+      "detail": "z=2+3ε CoV warm-up; five-draw MC for E[z²]; discrete IS toy; playground."
+    },
+    "derivation_with_why": {
+      "pass": true,
+      "detail": "Chebyshev→WLLN two-line local argument; 1-D LTT via CoV (no MGF black box); IS identity; reparam vs score contrast."
+    },
+    "history_applications": {
+      "pass": true,
+      "detail": "Gauss → Monte Carlo → reparam; VAE encoder/ELBO packaging."
+    },
+    "code_or_playground": {
+      "pass": true,
+      "detail": "pre.playground MC vs IS variance comparison."
+    },
+    "diagram_or_media": {
+      "pass": true,
+      "detail": "Reparam vs score-function SVG."
+    },
+    "proof_sourced": {
+      "pass": true,
+      "detail": "Local Chebyshev→WLLN and CoV-1D walkthroughs; StatProofBook WLLN/MVN-LTT/LOTUS cited as pointers not substitutes."
+    },
+    "glossary_unexplained_terms": {
+      "pass": true,
+      "detail": "LOTUS, Chebyshev/WLLN, CoV-1D, score-function, REINFORCE, baseline glossed. Residual WLLN forward pointer to score-function is soft only (peer course-arc pattern)."
+    },
+    "hard_contest_problem": {
+      "pass": true,
+      "detail": "Edinburgh ATML Week 2 + optional Tsinghua qual from research — not invented."
+    },
+    "walkthrough_voice": {
+      "pass": true,
+      "detail": "Study-note tone with corner what-ifs (σ→0, bad proposals, baselines, dependent samples)."
+    }
+  },
+  "unexplained_terms": [],
+  "soft_flags_non_blocking": [
+    "WLLN slide still says ‘against score-function estimators’ as a next-diagram pointer before the glossary — optional cut or one-line gloss there.",
+    "PSD inside covariance def without expanding ‘positive semidefinite’ — optional one-liner.",
+    "IS slide ≈122 words — keep above 120 on future edits.",
+    "No figure.media video embed; links only.",
+    "Prose ≈2.3k relies on slide-count OR-bar."
+  ],
+  "missing_hops": [],
+  "prior_fail_resolution": [
+    "Chebyshev: local inequality + sketch + apply to sample mean.",
+    "MGF: removed as LTT proof path; 1-D CoV + LOTUS used instead.",
+    "CoV-1D: dedicated hop-2 slide with density factor 1/|b|.",
+    "score-function: glossary on diagram slide; REINFORCE/baseline on corner."
+  ],
+  "writer_self_check_delta": [
+    "Writer left status=needs_rewrite; independent re-audit upgrades to pass.",
+    "Writer claimed WLLN no longer names score-function bare — still one forward pointer; treated as soft, not blocking.",
+    "Slide count 15 (was 14); CoV-1D slide added."
+  ],
+  "actions": [
+    "Optional: delete or gloss the WLLN ‘score-function estimators’ forward pointer.",
+    "Optional: one-line PSD gloss beside covariance.",
+    "Optional: add ~20 words to IS slide for margin above 120.",
+    "No rewrite required for deep-teach pass."
+  ]
+}

@@ -24,39 +24,39 @@
 <div class="wrap">
   <p><a href="https://alinikkhah2001.github.io/AI_MSc/">AI MSc</a> · local courses root</p>
   <h1>Homework status</h1>
-  <p class="lede">Inventory of theory and simulation assignments across the four Fall courses. Existing answer sheets are audited rather than rewritten; new material is added only where missing.</p>
+  <p class="lede">Inventory of theory and simulation assignments across the four Fall courses. Theory answers are Master’s-style walkthroughs (warm-ups, step-by-step <em>why</em>, corner cases) with HTML + PDF exports.</p>
   <table>
     <thead>
-      <tr><th>Course</th><th>Assignment</th><th>Theory Q/A</th><th>Simulation</th><th>Critique / PDF</th></tr>
+      <tr><th>Course</th><th>Assignment</th><th>Theory walkthrough</th><th>Simulation</th><th>Critique / PDF</th></tr>
     </thead>
     <tbody>
       <tr>
         <td>DGM 25855</td>
         <td><a href="DGM_25855/hw1/">HW1</a></td>
-        <td class="ok">Existing (<code>solutions.md</code>, <code>validated.md</code>, study sheet)</td>
+        <td class="ok"><a href="DGM_25855/hw1/theory-solutions.html">Detailed walkthrough</a> · <a href="DGM_25855/hw1/theory/hw1-theory-qa.pdf">PDF</a> (79 pp)</td>
         <td class="ok"><a href="DGM_25855/hw1/chw1/results.html">CHW1 results</a> (MADE 0.303 / PixelCNN 0.172 bpd)</td>
-        <td class="ok"><a href="DGM_25855/hw1/critique.md">critique</a> · <a href="DGM_25855/hw1/theory/hw1-theory-qa.pdf">PDF</a></td>
+        <td class="ok"><a href="DGM_25855/hw1/critique.md">critique</a> · terse archive in <code>solutions.md</code></td>
       </tr>
       <tr>
         <td>DGM 25855</td>
         <td><a href="DGM_25855/hw2/">HW2</a></td>
-        <td class="ok">Done — <a href="DGM_25855/hw2/theory-solutions.html">HTML</a> · <a href="DGM_25855/hw2/theory/solutions.md">md</a></td>
+        <td class="ok"><a href="DGM_25855/hw2/theory-solutions.html">Detailed walkthrough</a> · <a href="DGM_25855/hw2/theory/hw2-theory-qa.pdf">PDF</a></td>
         <td class="ok">VAE + Flow · <a href="DGM_25855/hw2/simulation/results.html">results</a></td>
-        <td class="ok"><a href="DGM_25855/hw2/theory/critique.md">critique</a> · <a href="DGM_25855/hw2/theory/hw2-theory-qa.pdf">PDF</a></td>
+        <td class="ok"><a href="DGM_25855/hw2/theory/critique.md">critique</a></td>
       </tr>
       <tr>
         <td>SPML 40816</td>
         <td><a href="SPML_40816/hw1/">HW1</a></td>
-        <td class="ok"><a href="SPML_40816/hw1/theory-solutions.html">HTML</a> · <a href="SPML_40816/hw1/theory/hw1-theory-qa.pdf">PDF</a></td>
+        <td class="ok"><a href="SPML_40816/hw1/theory-solutions.html">Detailed walkthrough</a> · <a href="SPML_40816/hw1/theory/hw1-theory-qa.pdf">PDF</a></td>
         <td class="ok">P01–P03 · <a href="SPML_40816/hw1/practicals/results.html">results</a></td>
         <td class="ok"><a href="SPML_40816/hw1/critique.md">critique</a> · <a href="SPML_40816/hw1/practical-results.html">practical summary</a></td>
       </tr>
       <tr>
         <td>MLT 40718</td>
-        <td><a href="MLT_40718/Homeworks/HW1/study/hw1-theory-guide.html">HW1</a></td>
-        <td class="ok">Guide · <a href="MLT_40718/Homeworks/HW1/theory/hw1-theory-qa.pdf">PDF</a></td>
+        <td><a href="MLT_40718/Homeworks/HW1/">HW1</a></td>
+        <td class="ok"><a href="MLT_40718/Homeworks/HW1/theory-solutions.html">Detailed walkthrough</a> · <a href="MLT_40718/Homeworks/HW1/theory/hw1-theory-qa.pdf">PDF</a> (25 pp)</td>
         <td class="na">Theory-only</td>
-        <td class="ok"><a href="MLT_40718/Homeworks/HW1/critique.md">critique</a></td>
+        <td class="ok"><a href="MLT_40718/Homeworks/HW1/critique.md">critique</a> · <a href="MLT_40718/Homeworks/HW1/study/hw1-theory-guide.html">study guide</a></td>
       </tr>
       <tr>
         <td>MLSE 40925</td>
@@ -67,7 +67,19 @@
       </tr>
     </tbody>
   </table>
-  <p class="lede">All released homeworks have theory Q/A (HTML and/or PDF), critiques, and simulation results sheets where applicable. MLSE has no handout yet.</p>
+  <p class="lede">All released homeworks have detailed walkthrough Q/A (HTML + PDF), critiques, and simulation results where applicable. MLSE has no handout yet.</p>
+  <h2>Teaching decks (student walkthrough → deep teaching)</h2>
+  <p class="lede">Baseline walkthrough decks exist. <strong>Deep teaching</strong> (2-hop prerequisites, min length, micro-quizzes, playgrounds, sourced proofs/media) is the active goal. Spec: <a href="_shared/student-walkthrough/DEEP_TEACHING.md">DEEP_TEACHING.md</a> · pipeline: <a href="_shared/student-walkthrough/pipeline/">pipeline/</a> · <a href="../AGENTS.md">AGENTS.md</a>.</p>
+  <table>
+    <thead><tr><th>Course</th><th>Interactive teaching</th><th>Deep-teach verdict</th></tr></thead>
+    <tbody>
+      <tr><td>DGM</td><td><a href="DGM_25855/study/slides/">study/slides</a> · 11 modules</td><td class="ok">pipeline <strong>11/11</strong> <code>pass</code> · independent scan <strong>11/11</strong> clean</td></tr>
+      <tr><td>SPML</td><td><a href="SPML_40816/teach/">teach/</a> · 17 modules</td><td class="ok">pipeline <strong>17/17</strong> <code>pass</code> · independent scan <strong>17/17</strong> clean</td></tr>
+      <tr><td>MLT</td><td><a href="MLT_40718/platform/">platform/</a> · 12 modules</td><td class="ok">pipeline <strong>12/12</strong> <code>pass</code> · independent scan <strong>12/12</strong> clean</td></tr>
+      <tr><td>MLSE</td><td><a href="MLSE_40925/slides/interactive/">interactive</a> · 13 modules</td><td class="ok">pipeline <strong>13/13</strong> <code>pass</code> · independent scan <strong>13/13</strong> clean</td></tr>
+    </tbody>
+  </table>
+  <p class="lede">Deep-teach decks: <strong>53/53</strong> pipeline <code>pass</code> and <strong>53/53</strong> independent strip-count clean (non-rich slides ≥120 Latin tokens; quiz ≥3; rich svg/playground allowed thinner). Remaining goal work is mostly HW deep-bar polish (esp. DGM HW2 P3/P5 length) — Cursor goal not marked complete until that audit is signed off.</p>
 </div>
 </body>
 </html>

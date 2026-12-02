@@ -1,0 +1,64 @@
+{
+  "core_idea": "Practice sets & further study across life cycle, data-centric MLOps, serving",
+  "hop1": [
+    "exam-style synthesis questions",
+    "how to practice one claim",
+    "further reading map"
+  ],
+  "hop2": [
+    "tie back to Lectures 1–2",
+    "SRE+MLOps primary docs",
+    "Huyen + Sculley canon"
+  ],
+  "sources": [
+    {
+      "title": "Interactive sources index",
+      "url_or_path": "courses/MLSE_40925/slides/interactive/sources/index.json",
+      "kind": "course-pdf",
+      "why_useful": "Books/papers/videos list.",
+      "quotes_or_outline": ""
+    },
+    {
+      "title": "Chip Huyen DMLS",
+      "url_or_path": "https://www.oreilly.com/library/view/designing-machine-learning/9781098107956/",
+      "kind": "textbook",
+      "why_useful": "Further study backbone.",
+      "quotes_or_outline": ""
+    },
+    {
+      "title": "SRE book TOC",
+      "url_or_path": "https://sre.google/sre-book/table-of-contents/",
+      "kind": "article",
+      "why_useful": "More SRE chapters for systems depth.",
+      "quotes_or_outline": ""
+    },
+    {
+      "title": "Google Rules of ML",
+      "url_or_path": "https://developers.google.com/machine-learning/guides/rules-of-ml",
+      "kind": "article",
+      "why_useful": "Checklist practice.",
+      "quotes_or_outline": ""
+    },
+    {
+      "title": "MLOps GCP guide",
+      "url_or_path": "https://cloud.google.com/architecture/mlops-continuous-delivery-and-automation-pipelines-in-machine-learning",
+      "kind": "article",
+      "why_useful": "Engineering further study.",
+      "quotes_or_outline": ""
+    },
+    {
+      "title": "Course site",
+      "url_or_path": "https://sut-ce-courses.github.io/mlse/",
+      "kind": "article",
+      "why_useful": "Official further links.",
+      "quotes_or_outline": ""
+    }
+  ],
+  "gaps": [
+    "Timed practice rubric; link answers only after attempt"
+  ],
+  "module": "06-practice-further",
+  "course": "MLSE_40925",
+  "hard_problems_found": [],
+  "media_found": []
+}

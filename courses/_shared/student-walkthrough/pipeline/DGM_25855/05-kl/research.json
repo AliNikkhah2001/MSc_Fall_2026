@@ -1,0 +1,95 @@
+{
+  "module": "05-kl",
+  "course": "DGM_25855",
+  "core_idea": "Kullback–Leibler divergence",
+  "hop1": [
+    "expectation under a distribution",
+    "log-density / probability mass",
+    "support and absolute continuity",
+    "cross-entropy and Shannon entropy"
+  ],
+  "hop2": [
+    "integral or sum as expectation",
+    "logarithm and change of base (bits vs nats)",
+    "Jensen for concave log (local derivation)",
+    "0 log 0 convention"
+  ],
+  "sources": [
+    {
+      "title": "KL divergence definition — Book of Statistical Proofs",
+      "url_or_path": "https://statproofbook.github.io/D/kl.html",
+      "kind": "proof",
+      "why_useful": "Clean discrete/continuous definitions + 0 log 0 convention; cites MacKay.",
+      "quotes_or_outline": "KL[P||Q]=∑ p log(p/q) or ∫ p log(p/q)"
+    },
+    {
+      "title": "Non-negativity of KL — StatProofBook",
+      "url_or_path": "https://statproofbook.github.io/P/kl-nonneg.html",
+      "kind": "proof",
+      "why_useful": "Walk-through of non-negativity; links Gibbs. Writer must re-derive locally without black-box citation.",
+      "quotes_or_outline": "Rewrite as cross-entropy − entropy; compare"
+    },
+    {
+      "title": "Non-symmetry of KL — StatProofBook",
+      "url_or_path": "https://statproofbook.github.io/P/kl-nonsymm.html",
+      "kind": "proof",
+      "why_useful": "Concrete Bin(2,1/2) vs Uniform{0,1,2} numeric example for asymmetry.",
+      "quotes_or_outline": "KL(P||Q)≈0.0589 vs KL(Q||P)≈0.0566 (nats/log as in source)"
+    },
+    {
+      "title": "KL vs entropy — StatProofBook",
+      "url_or_path": "https://statproofbook.github.io/P/kl-ent.html",
+      "kind": "proof",
+      "why_useful": "KL = cross-entropy − entropy bridge to 3B1B story.",
+      "quotes_or_outline": "KL[P||Q]=H(P,Q)−H(P)"
+    },
+    {
+      "title": "MacKay Information Theory, Inference, and Learning Algorithms",
+      "url_or_path": "https://www.inference.org.uk/itprnn/book.pdf",
+      "kind": "textbook",
+      "why_useful": "Classic exposition of KL / relative entropy; free PDF.",
+      "quotes_or_outline": "Ch. 2 relative entropy"
+    },
+    {
+      "title": "3Blue1Brown — But what is cross-entropy? (KL from ~31:35)",
+      "url_or_path": "https://www.youtube.com/watch?v=GlYgs6v2YfU",
+      "kind": "video",
+      "why_useful": "Compression intuition: KL = wasted bits; embed/link in media slide.",
+      "quotes_or_outline": "KL as cross-entropy minus entropy; asymmetry"
+    },
+    {
+      "title": "3Blue1Brown — How to invent entropy (part 1)",
+      "url_or_path": "https://www.youtube.com/watch?v=l6DKRf-fAAM",
+      "kind": "video",
+      "why_useful": "Hop-1/2 background on entropy before KL.",
+      "quotes_or_outline": "Information content −log p"
+    },
+    {
+      "title": "DGM Lecture 2 Foundation (local)",
+      "url_or_path": "courses/DGM_25855/lectures/DGM_Presentation-2_Foundation.pdf",
+      "kind": "course-pdf",
+      "why_useful": "Course framing of divergences for generative models.",
+      "quotes_or_outline": "Course path into VAEs"
+    },
+    {
+      "title": "Kullback & Leibler 1951 — On information and sufficiency",
+      "url_or_path": "https://www.jstor.org/stable/2236703",
+      "kind": "article",
+      "why_useful": "Historical origin / inventors for history slide.",
+      "quotes_or_outline": "Relative entropy as discrimination information"
+    }
+  ],
+  "hard_problems_found": [],
+  "media_found": [
+    {
+      "title": "3B1B cross-entropy / KL",
+      "url": "https://www.youtube.com/embed/GlYgs6v2YfU?start=1895",
+      "kind": "youtube-embed"
+    }
+  ],
+  "gaps": [
+    "Search for a genuine contest/qual problem on relative entropy if any (do not invent)",
+    "SVG diagram of two discrete pmfs for numeric KL",
+    "Pyodide playground computing discrete KL"
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "module": "01c-genai-scale-cost",
+  "course": "MLSE_40925",
+  "status": "pass",
+  "agent": "verdict",
+  "audited_at": "2026-12-02",
+  "audit_pass": "re-audit-after-rewrite",
+  "deck_path": "courses/MLSE_40925/slides/interactive/decks/01c-genai-scale-cost.json",
+  "research_path": "courses/_shared/student-walkthrough/pipeline/MLSE_40925/01c-genai-scale-cost/research.json",
+  "notes": "Strict re-audit after rewrite vs DEEP_TEACHING.md §2–§4 + walkthrough_voice. Prior fails: Hop2 FLOPs/tokens [2]≈111; Hop1 train-vs-infer [6]≈73; distill unexplained. Now: [2]≈210w; [6]≈224w with warm-up numbers + why + traffic what-ifs; distill/distillation have <dfn> + Glossary on first substantive slide [1]. Length OK via 14≥12; quiz=4; playground+SVG; shell wired; BANK/cross-identical asides=0; history/apps (Kaplan, Dettmers, Huyen, SRE-MLOps) present. No hard non-rich <120 slides. Status: pass.",
+  "metrics": {
+    "n_slides": 14,
+    "prose_word_count": 2310,
+    "prose_word_count_method": "strip HTML tags + display math \\[ \\] \\( \\) + $$ + svg/pre; count Latin letter tokens ≥2 chars (do NOT strip bare $ — dollar amounts)",
+    "length_bar": "pass_via_slide_count",
+    "slides_under_120_prose_non_rich": [],
+    "thin_rich_or_hop_slides": [
+      {"index": 4, "title": "Warm-up — a toy cost ledger", "prose_excl_svg_pre": 82, "rich": "SVG+MEDIA"},
+      {"index": 9, "title": "Playground — inference ledger vs training", "prose_excl_svg_pre": 43, "rich": "PG"},
+      {"index": 13, "title": "Micro-quiz — scale & cost", "prose_excl_svg_pre": 24, "rich": "Q"}
+    ],
+    "hop_slide_prose": [
+      {"index": 2, "title": "Hop 2 — FLOPs and tokens as billable units", "prose": 210, "prose_excl_svg_pre": 210},
+      {"index": 3, "title": "Hop 2 — capacity planning & when smaller models win", "prose": 183, "prose_excl_svg_pre": 183},
+      {"index": 5, "title": "Hop 1 — scaling intuition (without fake-deriving Kaplan)", "prose": 238, "prose_excl_svg_pre": 238},
+      {"index": 6, "title": "Hop 1 — train cost vs inference cost", "prose": 224, "prose_excl_svg_pre": 224},
+      {"index": 7, "title": "Hop 1 — emergent behavior as an ops headache", "prose": 209, "prose_excl_svg_pre": 209}
+    ],
+    "density_bank_aside_count": 0,
+    "cross_module_identical_aside_bodies": 0,
+    "legacy_bank_marker_hits": 0,
+    "quiz_items": 4,
+    "has_playground": true,
+    "has_diagram_or_media": true,
+    "diagram_media_detail": [
+      "toy cost ledger SVG",
+      "pre.playground (inference ledger vs training)"
+    ],
+    "gif_or_video_embed": false,
+    "playground_shell_wired": true,
+    "playground_host_prose_excl_pre": 43,
+    "quiz_host_prose": 24
+  },
+  "checklist": {
+    "min_slides_or_words": {
+      "pass": true,
+      "detail": "14 slides (≥12). Independent prose words ≈2310; OR word bar not required."
+    },
+    "per_slide_density": {
+      "pass": true,
+      "detail": "No hard-fail non-rich <120 slides. Under-120 hosts are SVG warm-up / playground / quiz (rich)."
+    },
+    "two_hop_taught": {
+      "pass": true,
+      "detail": "Hop2 units [2] and capacity [3] dense; Hop1 scaling [5], train/infer [6], emergent [7] all ≥200w excl. svg/pre with why/what-if. Prior thin hop [6] overturned."
+    },
+    "micro_quiz_ge_3": {
+      "pass": true,
+      "detail": "4 quiz items with choices/answer/why."
+    },
+    "orient_warmup_numerical": {
+      "pass": true,
+      "detail": "Orient + toy cost ledger + growing-traffic playground present."
+    },
+    "derivation_with_why": {
+      "pass": true,
+      "detail": "Numeric cost reasoning with intuition boxes on dense slides including expanded train-vs-infer hop."
+    },
+    "history_applications": {
+      "pass": true,
+      "detail": "Kaplan scaling laws + industry serving bill + course/outside applications cited."
+    },
+    "code_or_playground": {
+      "pass": true,
+      "detail": "pre.playground inference ledger; shell wired."
+    },
+    "diagram_or_media": {
+      "pass": true,
+      "detail": "Cost-ledger SVG; no GIF/video (allowed)."
+    },
+    "proof_sourced": {
+      "pass": true,
+      "detail": "N/A formal proof; Kaplan/Dettmers/Huyen/SRE-MLOps cited instead of StatProofBook."
+    },
+    "glossary_unexplained_terms": {
+      "pass": true,
+      "detail": "Prior unexplained distill/distillation now defined with <dfn> + Glossary on first substantive use (slide [1]); FLOPs/tokens/scaling/emergent also glossed."
+    },
+    "hard_contest_problem": {
+      "pass": true,
+      "detail": "N/A — none found; none invented."
+    },
+    "walkthrough_voice": {
+      "pass": true,
+      "detail": "PASS: 0 cross-module identical aside bodies; no legacy BANK strings."
+    },
+    "playground_shell_wired": {
+      "pass": true,
+      "detail": "CONFIRMED WIRED via index.html + platform.js."
+    }
+  },
+  "unexplained_terms": [],
+  "soft_flags_non_blocking": [
+    "Warm-up SVG host ~82w — optional prose thicken around ledger.",
+    "Playground host ~43w / quiz host ~24w — optional orient sentences.",
+    "Words ≈2310 <3500; length OK via slide count.",
+    "No GIF/video — research.media_found empty — allowed."
+  ],
+  "missing_hops": [],
+  "writer_claim_delta": [
+    "Writer claimed density target met + distill glossary.",
+    "Independent check: short_non_rich=[]; hop[2]=210; hop[6]=224; distill first_use=first_def=1; identical_cross_asides=0.",
+    "Verdict status=pass (overturns prior needs_rewrite)."
+  ],
+  "actions": []
+}

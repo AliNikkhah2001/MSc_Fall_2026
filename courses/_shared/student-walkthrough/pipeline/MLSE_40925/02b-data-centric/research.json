@@ -1,0 +1,57 @@
+{
+  "core_idea": "Data-centric AI: fix data/labels before chasing model architecture",
+  "hop1": [
+    "commodity models vs unique data mess",
+    "label errors / slice bugs",
+    "data iteration loop"
+  ],
+  "hop2": [
+    "guidelines as contracts",
+    "evaluation sets as product",
+    "versioned datasets"
+  ],
+  "sources": [
+    {
+      "title": "MLSE Lecture 2",
+      "url_or_path": "courses/MLSE_40925/slides/02_ML_System_Development_Life_Cycle.pdf",
+      "kind": "course-pdf",
+      "why_useful": "Data-centric section.",
+      "quotes_or_outline": ""
+    },
+    {
+      "title": "Chip Huyen DMLS",
+      "url_or_path": "https://www.oreilly.com/library/view/designing-machine-learning/9781098107956/",
+      "kind": "textbook",
+      "why_useful": "Create/process training data decisions.",
+      "quotes_or_outline": ""
+    },
+    {
+      "title": "Google Rules of ML",
+      "url_or_path": "https://developers.google.com/machine-learning/guides/rules-of-ml",
+      "kind": "article",
+      "why_useful": "Features and data before fancy models.",
+      "quotes_or_outline": "Phase I rules"
+    },
+    {
+      "title": "Sculley technical debt",
+      "url_or_path": "https://proceedings.neurips.cc/paper_files/paper/2015/file/86df7dcfd896fcaf2674f757a2463eba-Paper.pdf",
+      "kind": "article",
+      "why_useful": "Data dependency debt.",
+      "quotes_or_outline": ""
+    },
+    {
+      "title": "CRISP-ML(Q)",
+      "url_or_path": "https://ml-ops.org/content/crisp-ml",
+      "kind": "article",
+      "why_useful": "Data understanding / preparation phases.",
+      "quotes_or_outline": ""
+    }
+  ],
+  "gaps": [
+    "Titanic-style bug checklist exercise"
+  ],
+  "module": "02b-data-centric",
+  "course": "MLSE_40925",
+  "hard_problems_found": [],
+  "media_found": []
+}

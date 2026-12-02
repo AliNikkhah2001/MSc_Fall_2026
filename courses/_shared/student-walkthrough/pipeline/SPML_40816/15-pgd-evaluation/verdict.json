@@ -1,0 +1,104 @@
+{
+  "module": "15-pgd-evaluation",
+  "course": "SPML_40816",
+  "status": "pass",
+  "agent": "verdict",
+  "audited_at": "2026-12-02",
+  "deck_path": "courses/SPML_40816/teach/content/modules/15-pgd-evaluation.json",
+  "research_path": "courses/_shared/student-walkthrough/pipeline/SPML_40816/15-pgd-evaluation/research.json",
+  "notes": "Independent audit; writer self-pass not trusted a priori but confirmed. 14 slides clear length OR-bar; stripped prose ≈2465. Zero hard-fail short slides (playground 10 is 68 words + pre.playground; hop1 update slide 03 is ≈132). Hop-2 FGSM baseline and dual-norm step directions are taught with warm-ups (not ‘see module 14/09’ only). Hop-1 PGD update, best-iterate monotonicity bookkeeping, and attack-failure≠certificate are full clusters with HW1 scalar oscillation. 4-item quiz, SVG, playground, Madry/Carlini history+apps. No fabricated contest problem.",
+  "metrics": {
+    "n_slides": 14,
+    "prose_word_count": 2465,
+    "prose_word_count_method": "strip HTML tags, display/inline math, <svg>/<pre>/<code>/<iframe>; count Latin letter tokens",
+    "writer_words_approx": 2321,
+    "length_bar": "pass_via_slides_only",
+    "slides_under_120_prose": [
+      {"index": 10, "words": 68, "title": "Code playground: scalar PGD + best-iterate", "rich": true}
+    ],
+    "hard_fail_short_slides": [],
+    "quiz_items": 4,
+    "has_playground": true,
+    "has_diagram_or_media": true,
+    "diagram_media_detail": [
+      "inline SVG PGD iterates in L∞ box (slide 07)",
+      "pre.playground scalar PGD + best-iterate (slide 10)"
+    ],
+    "gif_or_video_embed": false,
+    "gif_or_video_note": "research.gaps noted GIF; media_found empty. SVG/playground satisfy §3.7."
+  },
+  "checklist": {
+    "min_slides_or_words": {
+      "pass": true,
+      "detail": "14 ≥ 12 slides. Prose ≈2465 < 3500 — OK under OR rule."
+    },
+    "per_slide_density": {
+      "pass": true,
+      "detail": "No non-rich slide under 120 stripped prose words. Slide 03 is the thinnest non-rich (~132)."
+    },
+    "two_hop_taught": {
+      "pass": true,
+      "detail": "Hop2: FGSM as one-step with formula+hill analogy (01); dual-norm sign/L2 steps + clamp warm-up (02). Hop1: PGD update (03), best-iterate (04), evaluation moral (05). Scalar oscillation (06) makes best-iterate≠global concrete."
+    },
+    "micro_quiz_ge_3": {
+      "pass": true,
+      "detail": "4 items: numeric x1, best-iterate definition, failure≠certificate, PGD K=1≡FGSM."
+    },
+    "orient_warmup_numerical": {
+      "pass": true,
+      "detail": "Scalar L(z)=1+10z−8z² oscillation end-to-end; playground reproduces."
+    },
+    "derivation_with_why": {
+      "pass": true,
+      "detail": "PGD step from dual-norm local model + Π_C; best-iterate monotone by set enlargement; certificate distinction argued without fake proof claims."
+    },
+    "history_applications": {
+      "pass": true,
+      "detail": "Weak FGSM evals → Madry saddle point; HW1 P4 / P02 / adversarial training / AutoAttack pointer."
+    },
+    "code_or_playground": {
+      "pass": true,
+      "detail": "pre.playground scalar PGD with best-iterate tracking."
+    },
+    "diagram_or_media": {
+      "pass": true,
+      "detail": "SVG PGD-in-box satisfies diagram requirement."
+    },
+    "proof_sourced": {
+      "pass": true,
+      "detail": "Madry 2018 + Carlini–Wagner 2017 + Madry Lec11 + Lec3 / HW1 cited; local scalar bookkeeping."
+    },
+    "glossary_unexplained_terms": {
+      "pass": true,
+      "detail": "Core PGD / α / Π_C / best-iterate / certificate / gradient-masking glossed. BIM, defensive distillation, AutoAttack, convex relaxation are peripheral history/toolbox names — soft_flags only (same policy as module 14 verdict)."
+    },
+    "hard_contest_problem": {
+      "pass": true,
+      "detail": "N/A — research.hard_problems_found empty."
+    },
+    "walkthrough_voice": {
+      "pass": true,
+      "detail": "Slow evaluation-honesty tone; warm-ups and what-ifs present."
+    }
+  },
+  "unexplained_terms": [],
+  "soft_flags_non_blocking": [
+    "BIM named once on history slide without expansion (Basic Iterative Method).",
+    "defensive distillation named as Carlini example without a one-liner of what it was.",
+    "AutoAttack-style suites mentioned as ensembles — light gloss only.",
+    "convex relaxations listed in the certificate toolbox without definition.",
+    "research GIF gap remains; optional embed later."
+  ],
+  "missing_hops": [],
+  "writer_self_check_delta": [
+    "Writer status=pass confirmed for density/quiz/playground/2-hop/core glossary.",
+    "Writer words_approx 2321 close to independent ≈2465.",
+    "Peripheral history acronyms recorded as soft_flags, not §4 blockers."
+  ],
+  "actions": [
+    "Optional: one-sentence glosses for BIM, defensive distillation, AutoAttack, convex relaxation.",
+    "Optional: thicken slide 03 (PGD update) above the 120 floor with another numeric step.",
+    "Optional: embed a reputable PGD GIF/video if research later finds one.",
+    "No rewrite required for deep-teach pass."
+  ]
+}

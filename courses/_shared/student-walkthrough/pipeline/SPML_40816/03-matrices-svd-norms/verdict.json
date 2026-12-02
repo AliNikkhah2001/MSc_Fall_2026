@@ -1,0 +1,116 @@
+{
+  "module": "03-matrices-svd-norms",
+  "course": "SPML_40816",
+  "status": "pass",
+  "agent": "verdict",
+  "audited_at": "2026-12-02",
+  "deck_path": "courses/SPML_40816/teach/content/modules/03-matrices-svd-norms.json",
+  "research_path": "courses/_shared/student-walkthrough/pipeline/SPML_40816/03-matrices-svd-norms/research.json",
+  "notes": "Re-audit after Micro-quiz host rewrite. 14 slides clear length OR-bar; stripped prose ≈2357. Cross-module identical asides: 0 (no shared pads returned; quiz openings share a short stem also present on already-passed modules, but full aside bodies are topic-specific). Micro-quiz host #12 now 237 stripped prose words (writer claimed ~268–304; independent Latin-token count used) with 4 quiz items — quiz JSON alone not treated as rich. Zero hard-fail short slides. Prior sole fail (thin quiz host) cleared.",
+  "metrics": {
+    "n_slides": 14,
+    "prose_word_count": 2357,
+    "prose_word_count_method": "strip HTML tags, display/inline math, <svg>/<pre>/<code>/<iframe>; count Latin letter tokens",
+    "writer_quiz_host_claim": "~268–304 prose words",
+    "independent_quiz_host_words": 237,
+    "length_bar": "pass_via_slides_only",
+    "slides_under_120_prose": [
+      {
+        "index": 10,
+        "words": 77,
+        "title": "Code playground: SVD of diag(2,0.5) and a shear",
+        "rich": true
+      }
+    ],
+    "hard_fail_short_slides": [],
+    "quiz_host": {
+      "index": 12,
+      "words": 237,
+      "title": "Micro-quiz",
+      "rich": false,
+      "quiz_items": 4
+    },
+    "quiz_items": 4,
+    "has_playground": true,
+    "has_diagram_or_media": true,
+    "diagram_media_detail": [
+      "SVG unit circle→ellipse (slide 07)",
+      "pre.playground SVD diag/shear (slide 10)"
+    ],
+    "cross_module_identical_asides": 0,
+    "cross_module_identical_asides_note": "Exact aside/box prose hash across all 17 SPML modules: 0 shared template pads. Parallel quiz 'Check yourself…' stems are short and already used on passed modules; full asides differ."
+  },
+  "checklist": {
+    "min_slides_or_words": {
+      "pass": true,
+      "detail": "14 ≥ 12 slides. Prose ≈2357 < 3500 — OK under OR rule."
+    },
+    "per_slide_density": {
+      "pass": true,
+      "detail": "No non-rich slide under 120 stripped prose words."
+    },
+    "two_hop_taught": {
+      "pass": true,
+      "detail": "Hop-2 orthogonal length preservation, Frobenius, Lip=op-norm; Hop-1 matvec + SVD; derivation σ_max=L(W) present."
+    },
+    "micro_quiz_ge_3": {
+      "pass": true,
+      "detail": "4 items on slide 12; host prose 237w (≥120)."
+    },
+    "orient_warmup_numerical": {
+      "pass": true,
+      "detail": "Orient + numeric warm-ups present on earlier slides."
+    },
+    "derivation_with_why": {
+      "pass": true,
+      "detail": "Local derivations / why boxes present on core slides after cleanup."
+    },
+    "history_applications": {
+      "pass": true,
+      "detail": "History/applications slide present with course bridge."
+    },
+    "code_or_playground": {
+      "pass": true,
+      "detail": "pre.playground present."
+    },
+    "diagram_or_media": {
+      "pass": true,
+      "detail": "SVG unit circle→ellipse (slide 07); pre.playground SVD diag/shear (slide 10)"
+    },
+    "proof_sourced": {
+      "pass": true,
+      "detail": "Local derivations + research/course citations on key slides."
+    },
+    "glossary_unexplained_terms": {
+      "pass": true,
+      "detail": "Core terms glossed (operator norm, SVD, Frobenius, orthogonal); final glossary a bit telegraphic but earlier defs exist."
+    },
+    "no_cross_module_identical_asides": {
+      "pass": true,
+      "detail": "0 identical aside/box blocks shared with other SPML modules; shared pads not returned."
+    },
+    "hard_contest_problem": {
+      "pass": true,
+      "detail": "N/A — research.hard_problems_found empty; not invented."
+    },
+    "walkthrough_voice": {
+      "pass": true,
+      "detail": "Topic-specific walkthrough prose; quiz host now topic-specific (diag/SVD/Lip), not shared pad."
+    }
+  },
+  "unexplained_terms": [],
+  "soft_flags_non_blocking": [
+    "Rich playground/diagram/plots slides may be prose-thin; allowed under rich-media exception.",
+    "Writer quiz-host word claims (~268–304) slightly above independent Latin-token counts (237–286); still clear of 120.",
+    "Quiz hosts share a short 'Check yourself / Warm-up before you click / What breaks if… / Quiz mindset' skeleton also present on passed modules; bodies are module-specific — not counted as identical pads."
+  ],
+  "missing_hops": [],
+  "writer_self_check_delta": [
+    "Prior sole hard fail was thin Micro-quiz host; quiz hosts now 237–286w independent.",
+    "Identical expander pads: still 0.",
+    "Independent hard_fail_short_slides=[]."
+  ],
+  "actions": [
+    "None required for density; keep quiz hosts topic-specific and avoid shared expander pads."
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "module": "10-hw-bridge",
+  "course": "DGM_25855",
+  "core_idea": "Map Homework 1/2 theory parts onto interactive modules and a study loop",
+  "hop1": [
+    "HW2-problem-map",
+    "HW1-prerequisite-reminders",
+    "module-dependencies"
+  ],
+  "hop2": [
+    "ELBO",
+    "flows",
+    "hierarchical-ELBO",
+    "Gaussian-KL",
+    "change-of-variables"
+  ],
+  "sources": [
+    {
+      "title": "DGM HW2 theory PDF",
+      "url_or_path": "/home/ali/Documents/university/courses/DGM_25855/hw2/theory/DGM-HW2.pdf",
+      "kind": "course-pdf",
+      "why_useful": "Authoritative problem statements to map onto modules.",
+      "quotes_or_outline": "P1 Conditional VAEs; P2 Hierarchical VAEs; P3 Flow-based priors; P4 Normalizing flows; P5 Glow 1×1."
+    },
+    {
+      "title": "HW2 theory Q/A LaTeX",
+      "url_or_path": "/home/ali/Documents/university/courses/DGM_25855/hw2/theory/hw2-theory-qa.tex",
+      "kind": "course-pdf",
+      "why_useful": "Structured solutions headings for bridge links.",
+      "quotes_or_outline": "Same five problem sections."
+    },
+    {
+      "title": "HW1 theory Q/A",
+      "url_or_path": "/home/ali/Documents/university/courses/DGM_25855/hw1/theory/hw1-theory-qa.tex",
+      "kind": "course-pdf",
+      "why_useful": "Reminders still in play (KL, Gaussians, MC).",
+      "quotes_or_outline": "Foundation topics reused by HW2."
+    },
+    {
+      "title": "Study map",
+      "url_or_path": "/home/ali/Documents/university/courses/DGM_25855/study/study-map.md",
+      "kind": "course-pdf",
+      "why_useful": "Existing human map from problems to chapters.",
+      "quotes_or_outline": "Module ↔ chapter ↔ HW links."
+    },
+    {
+      "title": "DGM theory guide",
+      "url_or_path": "/home/ali/Documents/university/courses/DGM_25855/study/dgm-theory-guide.pdf",
+      "kind": "course-pdf",
+      "why_useful": "Full local narrative spanning both homeworks.",
+      "quotes_or_outline": "Chapters 02–10 correspond to decks 01–09."
+    },
+    {
+      "title": "Sources index.json",
+      "url_or_path": "/home/ali/Documents/university/courses/DGM_25855/study/slides/sources/index.json",
+      "kind": "article",
+      "why_useful": "Catalog of lectures/papers/books/videos already curated.",
+      "quotes_or_outline": "lectures, papers, books, videos arrays."
+    },
+    {
+      "title": "Tomczak — Deep Generative Modeling (course book)",
+      "url_or_path": "https://github.com/jmtomczak/intro_dgm",
+      "kind": "textbook",
+      "why_useful": "External reading pointer for after HW bridge.",
+      "quotes_or_outline": "Ch.4 flows, Ch.5 latents (not redistributed)."
+    }
+  ],
+  "hard_problems_found": [],
+  "media_found": [],
+  "gaps": [
+    "This module is organizational; hard contest problems belong in topic modules.",
+    "Writer should produce an explicit table: HW2 P1→07-vae, P2→08-hierarchical, P3–P5→09-flows (+02-linear-algebra for Glow)."
+  ]
+}

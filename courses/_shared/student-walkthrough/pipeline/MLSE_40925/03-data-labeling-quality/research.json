@@ -1,0 +1,57 @@
+{
+  "core_idea": "Labeling quality: agreement ≠ truth; guidelines as versioned contracts",
+  "hop1": [
+    "inter-annotator agreement",
+    "gold/honeypot items",
+    "guideline versioning"
+  ],
+  "hop2": [
+    "bias in labels",
+    "active learning skim",
+    "quality tests as CI"
+  ],
+  "sources": [
+    {
+      "title": "Chip Huyen DMLS — human labels / data quality",
+      "url_or_path": "https://www.oreilly.com/library/view/designing-machine-learning/9781098107956/",
+      "kind": "textbook",
+      "why_useful": "Labeling & QA practices.",
+      "quotes_or_outline": ""
+    },
+    {
+      "title": "Google Rules of ML",
+      "url_or_path": "https://developers.google.com/machine-learning/guides/rules-of-ml",
+      "kind": "article",
+      "why_useful": "Measure before model; watch training data.",
+      "quotes_or_outline": ""
+    },
+    {
+      "title": "Sculley — configuration & data issues",
+      "url_or_path": "https://proceedings.neurips.cc/paper_files/paper/2015/file/86df7dcfd896fcaf2674f757a2463eba-Paper.pdf",
+      "kind": "article",
+      "why_useful": "Config/data debt.",
+      "quotes_or_outline": ""
+    },
+    {
+      "title": "CRISP-ML(Q)",
+      "url_or_path": "https://ml-ops.org/content/crisp-ml",
+      "kind": "article",
+      "why_useful": "Quality assurance in process.",
+      "quotes_or_outline": ""
+    },
+    {
+      "title": "MLSE Lecture 2 / interactive sources",
+      "url_or_path": "courses/MLSE_40925/slides/interactive/sources/index.json",
+      "kind": "course-pdf",
+      "why_useful": "Course pointers.",
+      "quotes_or_outline": ""
+    }
+  ],
+  "gaps": [
+    "Agreement-vs-truth numeric toy; sample guideline changelog"
+  ],
+  "module": "03-data-labeling-quality",
+  "course": "MLSE_40925",
+  "hard_problems_found": [],
+  "media_found": []
+}

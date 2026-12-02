@@ -1,0 +1,93 @@
+{
+  "module": "02-linear-algebra",
+  "course": "DGM_25855",
+  "core_idea": "Matrices as linear maps; determinant as volume scale; LU / 1×1 conv parameterization for Glow",
+  "hop1": [
+    "matrix-as-map",
+    "determinant-volume",
+    "triangular-det-product",
+    "LU-factorization",
+    "Jacobian-triangle"
+  ],
+  "hop2": [
+    "basis-and-coordinates",
+    "linear-independence",
+    "orientation-sign-of-det",
+    "change-of-basis"
+  ],
+  "sources": [
+    {
+      "title": "3Blue1Brown — Essence of linear algebra",
+      "url_or_path": "https://www.youtube.com/playlist?list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab",
+      "kind": "video",
+      "why_useful": "Best visual for matrices-as-maps and determinant-as-area.",
+      "quotes_or_outline": "Ch.3 linear transformations; Ch.6 determinant; Ch.5–7 span/basis."
+    },
+    {
+      "title": "3Blue1Brown — The determinant",
+      "url_or_path": "https://www.youtube.com/watch?v=Ip3X9LOh2dk",
+      "kind": "video",
+      "why_useful": "Direct media for the volume-scale story used in change of variables.",
+      "quotes_or_outline": "det = area/volume scaling; negative = orientation flip; det=0 collapses dimension."
+    },
+    {
+      "title": "Course guide — Matrix calculus and Jacobians",
+      "url_or_path": "/home/ali/Documents/university/courses/DGM_25855/study/tex/chapters/03-matrix-calculus-and-jacobians.tex",
+      "kind": "course-pdf",
+      "why_useful": "Local 1-D stretch → D-dimensional Jacobian; HW2 shear example.",
+      "quotes_or_outline": "Change of variables section; worked shear from Homework 2."
+    },
+    {
+      "title": "Kingma & Dhariwal — Glow (local PDF)",
+      "url_or_path": "/home/ali/Documents/university/courses/DGM_25855/study/slides/sources/papers/glow.pdf",
+      "kind": "article",
+      "why_useful": "Introduces invertible 1×1 convolutions via LU parameterization.",
+      "quotes_or_outline": "1×1 conv as channel mixing; LU + permutation for cheap log|det|."
+    },
+    {
+      "title": "Glow arXiv",
+      "url_or_path": "https://arxiv.org/abs/1807.03039",
+      "kind": "article",
+      "why_useful": "Canonical citation for Glow LU idea.",
+      "quotes_or_outline": "NeurIPS 2018 abstract + invertible 1×1 convolutions."
+    },
+    {
+      "title": "StatProofBook — PDF of invertible function of continuous random vector",
+      "url_or_path": "https://statproofbook.github.io/P/pdf-invfct.html",
+      "kind": "proof",
+      "why_useful": "Why |det J| appears when pushing densities through invertible maps.",
+      "quotes_or_outline": "f_Y(y)=f_X(g^{-1}(y)) |J_{g^{-1}}(y)|."
+    },
+    {
+      "title": "Matrix Cookbook",
+      "url_or_path": "https://www.math.uwaterloo.ca/~hwolkowi/matrixcookbook.pdf",
+      "kind": "textbook",
+      "why_useful": "det/trace/log-det identities for later Glow/Gaussian algebra.",
+      "quotes_or_outline": "log det derivatives; product rules."
+    },
+    {
+      "title": "DGM Lecture 5 Flow models",
+      "url_or_path": "/home/ali/Documents/university/courses/DGM_25855/lectures/DGM_Presentation-5_Flow_Models.pdf",
+      "kind": "course-pdf",
+      "why_useful": "Course presentation of Jacobians in flows.",
+      "quotes_or_outline": "Change of variables, RealNVP, MAF; det tractability."
+    }
+  ],
+  "hard_problems_found": [],
+  "media_found": [
+    {
+      "title": "3B1B determinant video",
+      "url_or_path": "https://www.youtube.com/watch?v=Ip3X9LOh2dk",
+      "kind": "video"
+    },
+    {
+      "title": "Essence of linear algebra playlist",
+      "url_or_path": "https://www.youtube.com/playlist?list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab",
+      "kind": "video"
+    }
+  ],
+  "gaps": [
+    "No olympiad/qual problem specifically on LU-for-flows found; leave hard_problems empty.",
+    "Writer should add 2×2 numeric det playground and shear diagram from guide."
+  ]
+}

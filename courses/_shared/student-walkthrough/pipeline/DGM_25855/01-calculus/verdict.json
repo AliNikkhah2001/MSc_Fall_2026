@@ -1,0 +1,111 @@
+{
+  "module": "01-calculus",
+  "course": "DGM_25855",
+  "status": "pass",
+  "agent": "verdict",
+  "audited_at": "2026-12-02",
+  "deck_path": "courses/DGM_25855/study/slides/decks/01-calculus.json",
+  "research_path": "courses/_shared/student-walkthrough/pipeline/DGM_25855/01-calculus/research.json",
+  "notes": "Re-audit after rewrite. Prior hard fails cleared: hop-2 epigraph cluster now taught (def + x² warm-up + Boyd why + graph-vs-epi what-if); LOTUS glossed inline on Jensen slide; autodiff+Jacobian glossed on history slide before later use; ReLU/subgradient and dequantization get one-sentence glosses. 13 slides clear OR length bar (stripped prose ≈2150 < 3500). Quiz=4, SVG+playground, Boyd Ch.3 matches research. Soft flags only (ELBO early course-arc; ReLU/subgradient plain-text foreshadow on limit slide before corner gloss).",
+  "metrics": {
+    "n_slides": 13,
+    "prose_word_count": 2150,
+    "prose_word_count_method": "strip HTML tags, display/inline math, <svg>/<pre>/<code>/<iframe>; count Latin letter tokens ≥2 chars",
+    "writer_words_approx": null,
+    "length_bar": "pass_via_slides_only",
+    "slides_under_120_prose": [
+      {"index": 6, "words": 104, "title": "Hop 1: concavity of log & Jensen", "rich": true},
+      {"index": 8, "words": 56, "title": "Playground: chain rule & Jensen gap", "rich": true},
+      {"index": 12, "words": 86, "title": "Micro-quiz", "rich": true, "quiz_items": 4}
+    ],
+    "hard_fail_short_slides": [],
+    "quiz_items": 4,
+    "has_playground": true,
+    "has_diagram_or_media": true,
+    "diagram_media_detail": [
+      "inline SVG concave-log / chord figure (slide 06)",
+      "pre.playground chain-rule FD + Jensen gap (slide 08)"
+    ],
+    "gif_or_video_embed": false,
+    "gif_or_video_note": "3B1B linked in videos/sources; SVG+playground satisfy §3.7 and/or."
+  },
+  "checklist": {
+    "min_slides_or_words": {
+      "pass": true,
+      "detail": "13 ≥ 12 slides. Prose ≈2150 < 3500 — OK under OR rule."
+    },
+    "per_slide_density": {
+      "pass": true,
+      "detail": "No non-rich slide under 120. Thin hosts: SVG Jensen (06), playground (08), quiz[] (12)."
+    },
+    "two_hop_taught": {
+      "pass": true,
+      "detail": "Research hop-2 all taught as clusters: limit def, partials, expectation warm-up, epigraph intuition. Hop-1 chain rule / gradients / concave-log+Jensen with local why."
+    },
+    "micro_quiz_ge_3": {
+      "pass": true,
+      "detail": "4 items (limit derivative, chain rule log, Jensen direction, ELBO wrong-convexity what-if)."
+    },
+    "orient_warmup_numerical": {
+      "pass": true,
+      "detail": "Orient+glossary; x² at 3; log(x²) chain; two-point Jensen gap; epigraph x² sketch; playground."
+    },
+    "derivation_with_why": {
+      "pass": true,
+      "detail": "Chain rule from difference quotients; Jensen via concave log + LOTUS gloss; italic why throughout."
+    },
+    "history_applications": {
+      "pass": true,
+      "detail": "Newton/Leibniz → autodiff; Jensen 1906 / MacKay / Boyd; ELBO Path A + flows Jacobian bridge."
+    },
+    "code_or_playground": {
+      "pass": true,
+      "detail": "pre.playground finite-difference chain rule + editable Jensen gap."
+    },
+    "diagram_or_media": {
+      "pass": true,
+      "detail": "SVG chord/concavity figure satisfies diagram requirement."
+    },
+    "proof_sourced": {
+      "pass": true,
+      "detail": "Local chain-rule derivation; StatProofBook Jensen + Boyd Ch.3 cited."
+    },
+    "glossary_unexplained_terms": {
+      "pass": true,
+      "detail": "Core prior-fail terms (epigraph, LOTUS, Jacobian, autodiff) glossed on/before load-bearing use. ReLU/subgradient/dequantization/ELBO have first-use or same-module glosses; early plain-text foreshadows are soft only."
+    },
+    "hard_contest_problem": {
+      "pass": true,
+      "detail": "Boyd Ch.3 exercises from research.hard_problems_found — not invented."
+    },
+    "walkthrough_voice": {
+      "pass": true,
+      "detail": "Behind-Master’s study-note tone with orient → warm-up → why → corner."
+    }
+  },
+  "unexplained_terms": [],
+  "soft_flags_non_blocking": [
+    "ELBO Path A appears on orient before the one-line gloss on the Jensen course-arc slide — peer course-arc soft flag.",
+    "ReLU/subgradient named in plain text on the limit what-if before the corner glossary — optional move gloss earlier.",
+    "autodiff appears once in orient prose before the history glossary box.",
+    "No figure.media video embed; 3B1B linked only.",
+    "Prose ≈2.1k still relies on slide-count OR-bar."
+  ],
+  "missing_hops": [],
+  "prior_fail_resolution": [
+    "epigraph-intuition: taught as dedicated hop-2 slide (was name-drop only).",
+    "LOTUS: inline gloss on Jensen slide at first use.",
+    "Jacobian (+ autodiff): glossary on history slide before later Jacobian uses."
+  ],
+  "writer_self_check_delta": [
+    "Writer left status=needs_rewrite; independent re-audit upgrades to pass.",
+    "Writer claimed prior-fail glosses present — confirmed in deck JSON.",
+    "Slide count 13 (was 12); epigraph slide added."
+  ],
+  "actions": [
+    "Optional: move ReLU/subgradient one-liner to the limit what-if (first mention).",
+    "Optional: one-line ELBO gloss on orient.",
+    "Optional: densify prose above slide-OR minimum.",
+    "No rewrite required for deep-teach pass."
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "core_idea": "How to use the MLT Part-1 interactive deck and map to HW1",
+  "hop1": [
+    "walkthrough habit",
+    "module roadmap calculus→…→MoM",
+    "HW1 question→theory map"
+  ],
+  "hop2": [
+    "what concentration inequalities buy you",
+    "why ERM needs uniform convergence"
+  ],
+  "sources": [
+    {
+      "title": "MLT platform README",
+      "url_or_path": "courses/MLT_40718/platform/README.md",
+      "kind": "course-pdf",
+      "why_useful": "Deck purpose and Part-1 scope.",
+      "quotes_or_outline": ""
+    },
+    {
+      "title": "MLT HW1 PDF",
+      "url_or_path": "courses/MLT_40718/Homeworks/HW1/MLT_HW1.pdf",
+      "kind": "course-pdf",
+      "why_useful": "Target homework.",
+      "quotes_or_outline": ""
+    },
+    {
+      "title": "Najafi / course Part-1 lesson (local)",
+      "url_or_path": "courses/MLT_40718/Content/part1-lesson.pdf",
+      "kind": "course-pdf",
+      "why_useful": "Course notes arc.",
+      "quotes_or_outline": ""
+    },
+    {
+      "title": "Deep teaching bar",
+      "url_or_path": "courses/_shared/student-walkthrough/DEEP_TEACHING.md",
+      "kind": "course-pdf",
+      "why_useful": "Density / two-hop expectations.",
+      "quotes_or_outline": ""
+    }
+  ],
+  "gaps": [
+    "Quiz: match HW1 problems to modules"
+  ],
+  "module": "00-welcome",
+  "course": "MLT_40718",
+  "hard_problems_found": [],
+  "media_found": []
+}

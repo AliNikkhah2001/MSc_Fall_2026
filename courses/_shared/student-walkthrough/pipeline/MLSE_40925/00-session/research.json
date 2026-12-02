@@ -1,0 +1,49 @@
+{
+  "core_idea": "How the MLSE interactive session works (walkthrough chrome + study loop)",
+  "hop1": [
+    "slide box roles",
+    "keyboard/chrome",
+    "map of modules 01→06"
+  ],
+  "hop2": [
+    "why systems before models",
+    "how lecture PDFs link to decks"
+  ],
+  "sources": [
+    {
+      "title": "MLSE interactive README",
+      "url_or_path": "courses/MLSE_40925/slides/interactive/README.md",
+      "kind": "course-pdf",
+      "why_useful": "Session logistics.",
+      "quotes_or_outline": ""
+    },
+    {
+      "title": "Interactive sources index",
+      "url_or_path": "courses/MLSE_40925/slides/interactive/sources/index.json",
+      "kind": "course-pdf",
+      "why_useful": "Curated lectures/papers/books.",
+      "quotes_or_outline": ""
+    },
+    {
+      "title": "Deep teaching bar",
+      "url_or_path": "courses/_shared/student-walkthrough/DEEP_TEACHING.md",
+      "kind": "course-pdf",
+      "why_useful": "Density targets.",
+      "quotes_or_outline": ""
+    },
+    {
+      "title": "Official course site",
+      "url_or_path": "https://sut-ce-courses.github.io/mlse/",
+      "kind": "article",
+      "why_useful": "External course hub.",
+      "quotes_or_outline": ""
+    }
+  ],
+  "gaps": [
+    "Short navigation GIF"
+  ],
+  "module": "00-session",
+  "course": "MLSE_40925",
+  "hard_problems_found": [],
+  "media_found": []
+}

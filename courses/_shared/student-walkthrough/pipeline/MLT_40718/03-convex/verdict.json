@@ -1,0 +1,112 @@
+{
+  "module": "03-convex",
+  "course": "MLT_40718",
+  "status": "pass",
+  "agent": "verdict",
+  "audited_at": "2026-12-02",
+  "deck_path": "courses/MLT_40718/platform/content/modules/03-convex.json",
+  "research_path": "courses/_shared/student-walkthrough/pipeline/MLT_40718/03-convex/research.json",
+  "notes": "Pad purge re-audit. Stock pads 0/12; unique density asides. Hinge and logistic losses now have explicit glossary+dfn on history slide. Playground ~53w rich — accepted (prior ~12w hard fail cleared). PASS.",
+  "metrics": {
+    "n_slides": 12,
+    "prose_word_count": 1614,
+    "prose_word_count_method": "strip HTML tags, display/inline math, <svg>/<pre>/<code>/<canvas>; count Latin letter tokens ≥2 chars",
+    "length_bar": "pass_via_slide_count",
+    "stock_pad_slide_indices": [],
+    "stock_pad_count": 0,
+    "slides_under_120_prose": [
+      {
+        "index": 8,
+        "id": "diagram-epigraph",
+        "words": 72,
+        "title": "Diagram: chord and epigraph",
+        "rich": true,
+        "stock_pad": false,
+        "rich_carries_explanation": true
+      },
+      {
+        "index": 10,
+        "id": "playground-convex",
+        "words": 53,
+        "title": "Playground: check a chord inequality",
+        "rich": true,
+        "stock_pad": false,
+        "rich_carries_explanation": true
+      }
+    ],
+    "hard_fail_short_slides": [],
+    "quiz_items": 4,
+    "has_playground": true,
+    "has_diagram_or_media": true,
+    "gif_or_video_embed": false,
+    "cross_module_identical_density_asides": 0
+  },
+  "checklist": {
+    "min_slides_or_words": {
+      "pass": true,
+      "detail": "12 slides, ~1614 prose words (pass_via_slide_count)"
+    },
+    "per_slide_density": {
+      "pass": true,
+      "detail": "hard_fail_short=[]; short_all=[(8, 72, True, True, 'diagram-epigraph'), (10, 53, True, True, 'playground-convex')]"
+    },
+    "two_hop_taught": {
+      "pass": true,
+      "detail": "Hop clusters with warm-ups / you-need-this-because bridges present."
+    },
+    "micro_quiz_ge_3": {
+      "pass": true,
+      "detail": "4 quiz items on final/checklist slide"
+    },
+    "orient_warmup_numerical": {
+      "pass": true,
+      "detail": "Orient + warm-up/toy + worked numeric present"
+    },
+    "derivation_with_why": {
+      "pass": true,
+      "detail": "Local steps with why/intuition boxes; no bare theorem black boxes for core claims."
+    },
+    "history_applications": {
+      "pass": true,
+      "detail": "History/applications slide present"
+    },
+    "code_or_playground": {
+      "pass": true,
+      "detail": "pre.playground present"
+    },
+    "diagram_or_media": {
+      "pass": true,
+      "detail": "inline SVG and/or canvas present (no GIF/video required when research.media_found empty)"
+    },
+    "proof_sourced": {
+      "pass": true,
+      "detail": "Local derivations + StatProofBook / course / survey pointers where relevant"
+    },
+    "glossary_unexplained_terms": {
+      "pass": true,
+      "detail": "None unexplained under §4"
+    },
+    "hard_contest_problem": {
+      "pass": true,
+      "detail": "Only use research.hard_problems_found; none fabricated"
+    },
+    "walkthrough_voice": {
+      "pass": true,
+      "detail": "Stock Slow-down/Self-check pads purged; unique-density asides are module-specific (no cross-module identical hashes)."
+    },
+    "no_cross_module_identical_density": {
+      "pass": true,
+      "detail": "Cross-module identical unique-density aside hashes: 0 (full-norm and prefix80 scans)."
+    }
+  },
+  "unexplained_terms": [],
+  "missing_hops": [],
+  "soft_flags_non_blocking": [
+    "Module intentionally shallow on Boyd depth.",
+    "Prose ≪ 3500."
+  ],
+  "actions": [
+    "None blocking; optional expand total prose toward 3500 words.",
+    "Optional GIF/video only if research.media_found gains a reputable source."
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "core_idea": "Geometric margin r_p vs weight decay; rescale invariance",
+  "hop1": [
+    "geometric distance to hyperplane",
+    "‖w‖ in denominator of margin",
+    "L2 weight decay"
+  ],
+  "hop2": [
+    "dual norms / r_p from earlier",
+    "homogeneous rescaling (w,b)→(λw,λb)",
+    "vanishing gradients under bad scaling"
+  ],
+  "sources": [
+    {
+      "title": "UML — margins / regularization",
+      "url_or_path": "https://www.cs.huji.ac.il/~shais/UnderstandingMachineLearning/understanding-machine-learning-theory-algorithms.pdf",
+      "kind": "textbook",
+      "why_useful": "Hard-margin SVM / regularized ERM intuition.",
+      "quotes_or_outline": "margin chapters"
+    },
+    {
+      "title": "Boyd convex opt — norm regularization",
+      "url_or_path": "https://web.stanford.edu/~boyd/cvxbook/bv_cvxbook.pdf",
+      "kind": "textbook",
+      "why_useful": "Regularizers as convex penalties.",
+      "quotes_or_outline": "Ch. 6 approximation / fitting"
+    },
+    {
+      "title": "SPML HW1 Problem 3(2)–(3)",
+      "url_or_path": "courses/SPML_40816/homeworks/HW1/SPML-HW1-Theoretical.pdf",
+      "kind": "course-pdf",
+      "why_useful": "Weight decay vs geometric margin toy.",
+      "quotes_or_outline": ""
+    }
+  ],
+  "gaps": [
+    "1-D ruler-stretch animation"
+  ],
+  "module": "12-regularization-margins",
+  "course": "SPML_40816",
+  "hard_problems_found": [],
+  "media_found": []
+}

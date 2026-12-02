@@ -1,0 +1,144 @@
+{
+  "module": "09-flows",
+  "course": "DGM_25855",
+  "core_idea": "Normalizing flows via change of variables; affine coupling; flow priors; dequantization; Glow 1×1",
+  "hop1": [
+    "change-of-variables-density",
+    "invertible-map",
+    "affine-coupling",
+    "triangular-Jacobian",
+    "dequantization",
+    "1x1-convolution-LU"
+  ],
+  "hop2": [
+    "determinant-as-volume",
+    "chain-rule-for-compositions",
+    "absolute-continuity",
+    "discrete-vs-continuous-support",
+    "VAE-prior-role"
+  ],
+  "sources": [
+    {
+      "title": "Dinh et al. — Real NVP (local)",
+      "url_or_path": "/home/ali/Documents/university/courses/DGM_25855/study/slides/sources/papers/realnvp.pdf",
+      "kind": "article",
+      "why_useful": "Affine coupling layers with tractable Jacobian.",
+      "quotes_or_outline": "Change of variable formula; coupling; multi-scale architecture."
+    },
+    {
+      "title": "Real NVP arXiv",
+      "url_or_path": "https://arxiv.org/abs/1605.08803",
+      "kind": "article",
+      "why_useful": "External citation + HTML abstract.",
+      "quotes_or_outline": "ICLR 2017."
+    },
+    {
+      "title": "Dinh et al. — NICE (local)",
+      "url_or_path": "/home/ali/Documents/university/courses/DGM_25855/study/slides/sources/papers/nice.pdf",
+      "kind": "article",
+      "why_useful": "Additive coupling precursor; volume-preserving special case.",
+      "quotes_or_outline": "2015; additive coupling."
+    },
+    {
+      "title": "Kingma & Dhariwal — Glow (local)",
+      "url_or_path": "/home/ali/Documents/university/courses/DGM_25855/study/slides/sources/papers/glow.pdf",
+      "kind": "article",
+      "why_useful": "Invertible 1×1 convolutions + ActNorm.",
+      "quotes_or_outline": "NeurIPS 2018; LU parameterization."
+    },
+    {
+      "title": "Ho et al. — Flow++ (local)",
+      "url_or_path": "/home/ali/Documents/university/courses/DGM_25855/study/slides/sources/papers/flowpp.pdf",
+      "kind": "article",
+      "why_useful": "Variational dequantization for discrete data.",
+      "quotes_or_outline": "ICML 2019; arXiv:1902.00275."
+    },
+    {
+      "title": "Papamakarios et al. — MAF (local)",
+      "url_or_path": "/home/ali/Documents/university/courses/DGM_25855/study/slides/sources/papers/maf.pdf",
+      "kind": "article",
+      "why_useful": "Masked autoregressive flows; connects to AR models lecture.",
+      "quotes_or_outline": "NeurIPS 2017."
+    },
+    {
+      "title": "Papamakarios et al. — Normalizing Flows survey (JMLR)",
+      "url_or_path": "https://jmlr.org/papers/volume22/19-1028/19-1028.pdf",
+      "kind": "article",
+      "why_useful": "Unified change-of-variables + design principles.",
+      "quotes_or_outline": "px(x)=pu(T^{-1}(x))|det JT^{-1}|; coupling/autoregressive/residual flows."
+    },
+    {
+      "title": "StatProofBook — PDF under invertible transform",
+      "url_or_path": "https://statproofbook.github.io/P/pdf-invfct.html",
+      "kind": "proof",
+      "why_useful": "Proof of change-of-variables for densities.",
+      "quotes_or_outline": "CDF route → Jacobian determinant."
+    },
+    {
+      "title": "StatProofBook — KL invariance under affine transform",
+      "url_or_path": "https://statproofbook.github.io/P/kl-inv.html",
+      "kind": "proof",
+      "why_useful": "Shows Jacobian cancels in KL — useful when flow-warping both densities.",
+      "quotes_or_outline": "KL[p(x)||q(x)]=KL[p(y)||q(y)] for affine y=mx+n."
+    },
+    {
+      "title": "Stanford CS236 Lecture 7 — Normalizing Flow Models",
+      "url_or_path": "https://deepgenerativemodels.github.io/assets/slides/cs236_lecture7.pdf",
+      "kind": "article",
+      "why_useful": "Teaching slides aligned with course topics.",
+      "quotes_or_outline": "Exact likelihood; composition of flows; triangular Jacobians."
+    },
+    {
+      "title": "CS236 Lecture 8 — Flows continued",
+      "url_or_path": "https://deepgenerativemodels.github.io/assets/slides/cs236_lecture8.pdf",
+      "kind": "article",
+      "why_useful": "Planar flows / design desiderata.",
+      "quotes_or_outline": "Tractable det; triangular structure."
+    },
+    {
+      "title": "DGM Lecture 5 — Flow models",
+      "url_or_path": "/home/ali/Documents/university/courses/DGM_25855/lectures/DGM_Presentation-5_Flow_Models.pdf",
+      "kind": "course-pdf",
+      "why_useful": "Primary course lecture.",
+      "quotes_or_outline": "CoV, RealNVP, MAF."
+    },
+    {
+      "title": "Course guide — Normalizing flows",
+      "url_or_path": "/home/ali/Documents/university/courses/DGM_25855/study/tex/chapters/10-normalizing-flows.tex",
+      "kind": "course-pdf",
+      "why_useful": "Walkthrough: coupling, flow-as-VAE-prior, dequantization, 1×1 conv.",
+      "quotes_or_outline": "Matches deck slide titles closely."
+    },
+    {
+      "title": "3Blue1Brown — Determinant (volume scale)",
+      "url_or_path": "https://www.youtube.com/watch?v=Ip3X9LOh2dk",
+      "kind": "video",
+      "why_useful": "Hop-2 visual for |det J|.",
+      "quotes_or_outline": "Area scaling intuition."
+    },
+    {
+      "title": "Murphy PML2 — Flows chapter",
+      "url_or_path": "https://probml.github.io/pml-book/book2.html",
+      "kind": "textbook",
+      "why_useful": "Course-listed Ch.23 flows HTML.",
+      "quotes_or_outline": "Broader survey-style chapter."
+    }
+  ],
+  "hard_problems_found": [],
+  "media_found": [
+    {
+      "title": "3B1B determinant",
+      "url_or_path": "https://www.youtube.com/watch?v=Ip3X9LOh2dk",
+      "kind": "video"
+    },
+    {
+      "title": "CS236 flow slides",
+      "url_or_path": "https://deepgenerativemodels.github.io/assets/slides/cs236_lecture7.pdf",
+      "kind": "article"
+    }
+  ],
+  "gaps": [
+    "No olympiad/qual problem specifically on RealNVP Jacobians found; leave hard_problems empty (use HW2 as practice, not contest).",
+    "Writer: 1-D stretch numeric example + coupling Jacobian triangle diagram; embed RealNVP fig if license-OK or redraw."
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "module": "09-dual-norms-projection",
+  "course": "SPML_40816",
+  "status": "pass",
+  "agent": "verdict",
+  "audited_at": "2026-12-02",
+  "deck_path": "courses/SPML_40816/teach/content/modules/09-dual-norms-projection.json",
+  "research_path": "courses/_shared/student-walkthrough/pipeline/SPML_40816/09-dual-norms-projection/research.json",
+  "notes": "Independent audit; writer self-pass not trusted. 14 slides clear length OR-bar; stripped prose ≈2623. Zero hard-fail short slides (playground 10 is 84 words + pre.playground). Hop-2 nesting refresher + sign/argmax geometry taught with numerics; Hop-1 Hölder verified on attack geometries (∞↔1, 2↔2, 1↔∞) with matching δ★ — not a bare ‘by Hölder’ for the course cases. Dual-norm identity + box projection derived. 4-item quiz, SVG diagram, playground, Boyd→FGSM history/apps, HW1 P3 practice.",
+  "metrics": {
+    "n_slides": 14,
+    "prose_word_count": 2623,
+    "prose_word_count_method": "strip HTML tags, display/inline math, <svg>/<pre>/<code>/<iframe>; count Latin letter tokens",
+    "writer_words_approx": 2348,
+    "length_bar": "pass_via_slides_only",
+    "slides_under_120_prose": [
+      {"index": 10, "words": 84, "title": "Code playground: dual-norm max + box projection", "rich": true}
+    ],
+    "hard_fail_short_slides": [],
+    "quiz_items": 4,
+    "has_playground": true,
+    "has_diagram_or_media": true,
+    "diagram_media_detail": [
+      "inline SVG dual-norm maximizers (slide 06)",
+      "pre.playground dual-norm max + box projection (slide 10)"
+    ],
+    "gif_or_video_embed": false,
+    "gif_or_video_note": "research.media_found empty; SVG/playground satisfy §3.7."
+  },
+  "checklist": {
+    "min_slides_or_words": {
+      "pass": true,
+      "detail": "14 ≥ 12 slides. Prose ≈2623 < 3500 — OK under OR rule."
+    },
+    "per_slide_density": {
+      "pass": true,
+      "detail": "No non-rich slide under 120 stripped prose words. History slide 08 is thin (≈134) but clears 120."
+    },
+    "two_hop_taught": {
+      "pass": true,
+      "detail": "Hop2: nesting-for-duals (01) and sign / L1-spike / L2-align geometry (02) with warm-ups. Hop1: pairing bounds for course p (03), dual-norm identity + constructions (04), product-box projection (05). Soft-threshold is lighter than the hop title suggests — soft_flag, not a missing hop for the dual-norm claim."
+    },
+    "micro_quiz_ge_3": {
+      "pass": true,
+      "detail": "4 items: numeric ∞-max, why coordinate-wise Π, budget mismatch, dual of ℓ∞."
+    },
+    "orient_warmup_numerical": {
+      "pass": true,
+      "detail": "w=(3,4)/(1,−2,0.5) warm-ups; clamp numeric; playground."
+    },
+    "derivation_with_why": {
+      "pass": true,
+      "detail": "Course geometries proved by coordinate estimates / Cauchy–Schwarz + matching δ★; ε-homogeneity. Explicitly refuses Hölder name-drop without construction."
+    },
+    "history_applications": {
+      "pass": true,
+      "detail": "Boyd dual norms → Goodfellow/Madry signed gradient; HW1 P3; projection as algorithmic twin."
+    },
+    "code_or_playground": {
+      "pass": true,
+      "detail": "pre.playground dual-norm max + box projection."
+    },
+    "diagram_or_media": {
+      "pass": true,
+      "detail": "SVG dual-norm maximizers satisfy diagram requirement."
+    },
+    "proof_sourced": {
+      "pass": true,
+      "detail": "Local attack-geometry proofs; Boyd A.1.6 / EE364A / Vershynin / Oberman–Finlay cited."
+    },
+    "glossary_unexplained_terms": {
+      "pass": true,
+      "detail": "Core dual-norm / conjugate / projection / sign / clamp terms glossed. Young’s inequality is named only as classical further path while course cases are self-contained — soft_flag. QP / Barycenters are peripheral asides."
+    },
+    "hard_contest_problem": {
+      "pass": true,
+      "detail": "N/A — research.hard_problems_found empty."
+    },
+    "walkthrough_voice": {
+      "pass": true,
+      "detail": "Walkthrough structure present; italic why on maximizers and projection separability."
+    }
+  },
+  "unexplained_terms": [],
+  "soft_flags_non_blocking": [
+    "Young’s inequality named on slide 03 as the classical full proof without a local ab≤… derivation — acceptable because ∞/2/1 cases are proved in-module; optional Young warm-up.",
+    "Hop title ‘soft-threshold geometry’ oversells: soft-threshold τ is only sketched on slides 02/09, not a full prox derivation.",
+    "QP solver and ‘Barycenters’ appear once without gloss.",
+    "research.media_found empty — no GIF of maximizers."
+  ],
+  "missing_hops": [],
+  "writer_self_check_delta": [
+    "Writer status=pass confirmed for length/quiz/playground/diagram/core 2-hop.",
+    "Writer words_approx 2348 underestimated; independent ≈2623.",
+    "Soft-threshold hop depth weaker than writer checklist implied — recorded as soft_flag, not fail."
+  ],
+  "actions": [
+    "Optional: rename hop-2 soft-threshold slide or add a 1-D soft-threshold numeric (τ, shrink).",
+    "Optional: one-line Young ab ≤ a²/2 + b²/2 toy if the name stays.",
+    "Optional: gloss QP / drop Barycenters aside.",
+    "No rewrite required for deep-teach pass."
+  ]
+}

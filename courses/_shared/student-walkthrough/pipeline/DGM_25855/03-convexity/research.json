@@ -1,0 +1,94 @@
+{
+  "module": "03-convexity",
+  "course": "DGM_25855",
+  "core_idea": "Convex sets/functions and why training ELBO-style objectives leans on convexity of −log / KL",
+  "hop1": [
+    "convex-set",
+    "convex-function-epigraph",
+    "Jensen",
+    "concave-log",
+    "local-min-is-global-intuition"
+  ],
+  "hop2": [
+    "line-segment",
+    "sublevel-set",
+    "expectation",
+    "first-order-characterization"
+  ],
+  "sources": [
+    {
+      "title": "Boyd & Vandenberghe — Convex Optimization (free PDF)",
+      "url_or_path": "https://web.stanford.edu/~boyd/cvxbook/bv_cvxbook.pdf",
+      "kind": "textbook",
+      "why_useful": "Primary textbook already listed in course sources index.",
+      "quotes_or_outline": "Ch.2 convex sets; Ch.3 convex functions + Jensen; exercises at end of Ch.3."
+    },
+    {
+      "title": "Boyd EE364a — Convex functions slides",
+      "url_or_path": "https://web.stanford.edu/class/ee364a/lectures/functions.pdf",
+      "kind": "article",
+      "why_useful": "Diagram-heavy companion to Ch.3 including Jensen pictures.",
+      "quotes_or_outline": "Chord above graph; epigraph; Jensen for random variables; log-normal example."
+    },
+    {
+      "title": "Boyd Convex Optimization YouTube lectures",
+      "url_or_path": "https://www.youtube.com/playlist?list=PL3940DD9568612174",
+      "kind": "video",
+      "why_useful": "Video lectures matching the book.",
+      "quotes_or_outline": "Early lectures on convex sets/functions."
+    },
+    {
+      "title": "StatProofBook — Jensen’s inequality",
+      "url_or_path": "https://statproofbook.github.io/P/jens-ineq.html",
+      "kind": "proof",
+      "why_useful": "Self-contained proof usable inside teaching slides.",
+      "quotes_or_outline": "From finite convex combination to integral form."
+    },
+    {
+      "title": "MacKay Ch.2 — Gibbs via convexity",
+      "url_or_path": "http://www.inference.org.uk/mackay/itprnn/ps/22.40.pdf",
+      "kind": "textbook",
+      "why_useful": "Shows how convexity of −log yields KL ≥ 0.",
+      "quotes_or_outline": "§2.6 Gibbs’ inequality; Jensen statement (2.48)."
+    },
+    {
+      "title": "Course guide — Jensen section",
+      "url_or_path": "/home/ali/Documents/university/courses/DGM_25855/study/tex/chapters/02-probability.tex",
+      "kind": "course-pdf",
+      "why_useful": "Course-local narrative tying convexity to ELBO gap.",
+      "quotes_or_outline": "Why a gap appears; building ELBO from Jensen."
+    },
+    {
+      "title": "CS229 Convex Optimization Overview (Kolter)",
+      "url_or_path": "https://web.stanford.edu/class/cs224n/readings/cs229-cvxopt.pdf",
+      "kind": "article",
+      "why_useful": "Short notes with Jensen in expectation form.",
+      "quotes_or_outline": "§3.3 Jensen’s inequality f(E[x]) ≤ E[f(x)]."
+    }
+  ],
+  "hard_problems_found": [
+    {
+      "title": "Boyd & Vandenberghe — Convex Optimization Ch.3 Exercises",
+      "url_or_path": "https://web.stanford.edu/~boyd/cvxbook/",
+      "kind": "exam",
+      "why_useful": "Published textbook exercises (real); additional exercises PDF on Boyd site.",
+      "problem_sketch": "Verify convexity of standard examples; operations preserving convexity; Jensen applications."
+    }
+  ],
+  "media_found": [
+    {
+      "title": "Boyd lecture playlist",
+      "url_or_path": "https://www.youtube.com/playlist?list=PL3940DD9568612174",
+      "kind": "video"
+    },
+    {
+      "title": "EE364a functions slides (Jensen figures)",
+      "url_or_path": "https://web.stanford.edu/class/ee364a/lectures/functions.pdf",
+      "kind": "article"
+    }
+  ],
+  "gaps": [
+    "Clarify nonconvex neural training vs convexity of KL(q||p) in q for fixed p — writer should address this what-if.",
+    "Need SVG chord-vs-curve warm-up figure."
+  ]
+}

@@ -1,0 +1,198 @@
+[
+  {
+    "file": "/home/ali/Documents/university/courses/MLSE_40925/slides/interactive/decks/00-session.json",
+    "id": "00-session",
+    "n_slides": 14,
+    "words": 1812,
+    "short_slide_indices": [
+      7,
+      11,
+      13
+    ],
+    "has_quiz": true,
+    "has_playground": true,
+    "has_media": false,
+    "len_ok": true,
+    "deep_heuristic_pass": false
+  },
+  {
+    "file": "/home/ali/Documents/university/courses/MLSE_40925/slides/interactive/decks/01a-why-systems.json",
+    "id": "01a-why-systems",
+    "n_slides": 14,
+    "words": 2406,
+    "short_slide_indices": [
+      13
+    ],
+    "has_quiz": true,
+    "has_playground": true,
+    "has_media": false,
+    "len_ok": true,
+    "deep_heuristic_pass": false
+  },
+  {
+    "file": "/home/ali/Documents/university/courses/MLSE_40925/slides/interactive/decks/01b-systems-design.json",
+    "id": "01b-systems-design",
+    "n_slides": 14,
+    "words": 2480,
+    "short_slide_indices": [
+      8,
+      13
+    ],
+    "has_quiz": true,
+    "has_playground": true,
+    "has_media": false,
+    "len_ok": true,
+    "deep_heuristic_pass": false
+  },
+  {
+    "file": "/home/ali/Documents/university/courses/MLSE_40925/slides/interactive/decks/01c-genai-scale-cost.json",
+    "id": "01c-genai-scale-cost",
+    "n_slides": 14,
+    "words": 1386,
+    "short_slide_indices": [
+      2,
+      4,
+      6,
+      9,
+      13
+    ],
+    "has_quiz": true,
+    "has_playground": true,
+    "has_media": false,
+    "len_ok": true,
+    "deep_heuristic_pass": false
+  },
+  {
+    "file": "/home/ali/Documents/university/courses/MLSE_40925/slides/interactive/decks/01d-research-vs-production.json",
+    "id": "01d-research-vs-production",
+    "n_slides": 14,
+    "words": 2039,
+    "short_slide_indices": [
+      4,
+      9,
+      13
+    ],
+    "has_quiz": true,
+    "has_playground": true,
+    "has_media": false,
+    "len_ok": true,
+    "deep_heuristic_pass": false
+  },
+  {
+    "file": "/home/ali/Documents/university/courses/MLSE_40925/slides/interactive/decks/01e-code-data-efficiency.json",
+    "id": "01e-code-data-efficiency",
+    "n_slides": 14,
+    "words": 2023,
+    "short_slide_indices": [
+      4,
+      9,
+      13
+    ],
+    "has_quiz": true,
+    "has_playground": true,
+    "has_media": false,
+    "len_ok": true,
+    "deep_heuristic_pass": false
+  },
+  {
+    "file": "/home/ali/Documents/university/courses/MLSE_40925/slides/interactive/decks/02a-iterative-lifecycle.json",
+    "id": "02a-iterative-lifecycle",
+    "n_slides": 13,
+    "words": 2038,
+    "short_slide_indices": [
+      12
+    ],
+    "has_quiz": true,
+    "has_playground": true,
+    "has_media": false,
+    "len_ok": true,
+    "deep_heuristic_pass": false
+  },
+  {
+    "file": "/home/ali/Documents/university/courses/MLSE_40925/slides/interactive/decks/02b-data-centric.json",
+    "id": "02b-data-centric",
+    "n_slides": 13,
+    "words": 1907,
+    "short_slide_indices": [
+      12
+    ],
+    "has_quiz": true,
+    "has_playground": true,
+    "has_media": false,
+    "len_ok": true,
+    "deep_heuristic_pass": false
+  },
+  {
+    "file": "/home/ali/Documents/university/courses/MLSE_40925/slides/interactive/decks/02c-mlops.json",
+    "id": "02c-mlops",
+    "n_slides": 13,
+    "words": 1818,
+    "short_slide_indices": [
+      12
+    ],
+    "has_quiz": true,
+    "has_playground": true,
+    "has_media": false,
+    "len_ok": true,
+    "deep_heuristic_pass": false
+  },
+  {
+    "file": "/home/ali/Documents/university/courses/MLSE_40925/slides/interactive/decks/03-data-labeling-quality.json",
+    "id": "03-data-labeling-quality",
+    "n_slides": 13,
+    "words": 1828,
+    "short_slide_indices": [
+      12
+    ],
+    "has_quiz": true,
+    "has_playground": true,
+    "has_media": false,
+    "len_ok": true,
+    "deep_heuristic_pass": false
+  },
+  {
+    "file": "/home/ali/Documents/university/courses/MLSE_40925/slides/interactive/decks/04-train-eval-monitor.json",
+    "id": "04-train-eval-monitor",
+    "n_slides": 13,
+    "words": 1826,
+    "short_slide_indices": [
+      12
+    ],
+    "has_quiz": true,
+    "has_playground": true,
+    "has_media": false,
+    "len_ok": true,
+    "deep_heuristic_pass": false
+  },
+  {
+    "file": "/home/ali/Documents/university/courses/MLSE_40925/slides/interactive/decks/05-deploy-serve-feedback.json",
+    "id": "05-deploy-serve-feedback",
+    "n_slides": 13,
+    "words": 1831,
+    "short_slide_indices": [
+      12
+    ],
+    "has_quiz": true,
+    "has_playground": true,
+    "has_media": false,
+    "len_ok": true,
+    "deep_heuristic_pass": false
+  },
+  {
+    "file": "/home/ali/Documents/university/courses/MLSE_40925/slides/interactive/decks/06-practice-further.json",
+    "id": "06-practice-further",
+    "n_slides": 15,
+    "words": 2116,
+    "short_slide_indices": [
+      5,
+      10,
+      12,
+      14
+    ],
+    "has_quiz": true,
+    "has_playground": true,
+    "has_media": false,
+    "len_ok": true,
+    "deep_heuristic_pass": false
+  }
+]

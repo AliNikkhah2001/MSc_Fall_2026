@@ -1,0 +1,61 @@
+{
+  "module": "14-fgsm",
+  "course": "SPML_40816",
+  "core_idea": "Fast Gradient Sign Method (FGSM)",
+  "hop1": [
+    "gradient of loss w.r.t. input",
+    "L∞ ball / sign of a vector",
+    "first-order (linear) Taylor approximation of loss",
+    "untargeted vs targeted attacks"
+  ],
+  "hop2": [
+    "partial derivatives / chain rule through a network",
+    "vector norms ‖·‖∞ and dual ‖·‖1",
+    "argmax of linear function over a box",
+    "projection onto [−ε,ε]^d"
+  ],
+  "sources": [
+    {
+      "title": "Goodfellow et al. 2015 — Explaining and Harnessing Adversarial Examples",
+      "url_or_path": "https://arxiv.org/html/1412.6572v2",
+      "kind": "article",
+      "why_useful": "Primary FGSM derivation from linear explanation; history of the idea.",
+      "quotes_or_outline": "η = ε sign(∇x J); linear models accumulate ε m n activation"
+    },
+    {
+      "title": "Madry lab Lecture 11 — Adversarial Examples",
+      "url_or_path": "https://people.csail.mit.edu/madry/6.883-Spring18/files/lecture_11.pdf",
+      "kind": "course-pdf",
+      "why_useful": "FGSM as one-step inner max; contrast with PGD; honest limitations.",
+      "quotes_or_outline": "δ = ε sign(∇X loss); PGD = iterated + project"
+    },
+    {
+      "title": "Oberman & Finlay — Lipschitz / FGSM as signed gradient",
+      "url_or_path": "https://cfinlay.github.io/files/publications/Lipschitz.pdf",
+      "kind": "article",
+      "why_useful": "Connects FGSM to dual of L∞ (L1 of gradient).",
+      "quotes_or_outline": "max 〈∇ℓ, d〉 s.t. ‖d‖∞≤1 ⇒ d=sign(∇ℓ), value ‖∇ℓ‖1"
+    },
+    {
+      "title": "SPML Lec3 (local)",
+      "url_or_path": "courses/SPML_40816/slides/Lec3.pdf",
+      "kind": "course-pdf",
+      "why_useful": "Course presentation of FGSM.",
+      "quotes_or_outline": "Course pages ≈14–29"
+    },
+    {
+      "title": "SPML HW1 P01 notebook",
+      "url_or_path": "courses/SPML_40816/hw1/practicals/P01_FGSM_CW.ipynb",
+      "kind": "code",
+      "why_useful": "Implementation + evaluation practice.",
+      "quotes_or_outline": "targeted/untargeted"
+    }
+  ],
+  "hard_problems_found": [],
+  "media_found": [],
+  "gaps": [
+    "Find a short demo GIF/video of FGSM perturbation if reputable",
+    "Numeric 2-D linear classifier example with exact ε sign step",
+    "Playground: compute sign(grad) step on a toy logistic loss"
+  ]
+}

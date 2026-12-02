@@ -1,0 +1,122 @@
+{
+  "module": "05-hessian-taylor",
+  "course": "SPML_40816",
+  "status": "pass",
+  "agent": "verdict",
+  "audited_at": "2026-12-02",
+  "deck_path": "courses/SPML_40816/teach/content/modules/05-hessian-taylor.json",
+  "research_path": "courses/_shared/student-walkthrough/pipeline/SPML_40816/05-hessian-taylor/research.json",
+  "notes": "Re-audit after Micro-quiz host rewrite. 15 slides clear length OR-bar; stripped prose ≈2103. Cross-module identical asides: 0 (no shared pads returned; quiz openings share a short stem also present on already-passed modules, but full aside bodies are topic-specific). Micro-quiz host #13 now 241 stripped prose words (writer claimed ~268–304; independent Latin-token count used) with 4 quiz items — quiz JSON alone not treated as rich. Zero hard-fail short slides. Prior sole fail (thin quiz host) cleared.",
+  "metrics": {
+    "n_slides": 15,
+    "prose_word_count": 2103,
+    "prose_word_count_method": "strip HTML tags, display/inline math, <svg>/<pre>/<code>/<iframe>; count Latin letter tokens",
+    "writer_quiz_host_claim": "~268–304 prose words",
+    "independent_quiz_host_words": 241,
+    "length_bar": "pass_via_slides_only",
+    "slides_under_120_prose": [
+      {
+        "index": 8,
+        "words": 76,
+        "title": "Diagram: linear tangent vs curved bowl",
+        "rich": true
+      },
+      {
+        "index": 11,
+        "words": 42,
+        "title": "Code playground: 1-D Taylor error vs δ",
+        "rich": true
+      }
+    ],
+    "hard_fail_short_slides": [],
+    "quiz_host": {
+      "index": 13,
+      "words": 241,
+      "title": "Micro-quiz",
+      "rich": false,
+      "quiz_items": 4
+    },
+    "quiz_items": 4,
+    "has_playground": true,
+    "has_diagram_or_media": true,
+    "diagram_media_detail": [
+      "SVG tangent vs bowl (slide 08)",
+      "pre.playground 1-D Taylor error (slide 11)"
+    ],
+    "cross_module_identical_asides": 0,
+    "cross_module_identical_asides_note": "Exact aside/box prose hash across all 17 SPML modules: 0 shared template pads. Parallel quiz 'Check yourself…' stems are short and already used on passed modules; full asides differ."
+  },
+  "checklist": {
+    "min_slides_or_words": {
+      "pass": true,
+      "detail": "15 ≥ 12 slides. Prose ≈2103 < 3500 — OK under OR rule."
+    },
+    "per_slide_density": {
+      "pass": true,
+      "detail": "No non-rich slide under 120 stripped prose words."
+    },
+    "two_hop_taught": {
+      "pass": true,
+      "detail": "Hop-2 quadratic forms / remainder; Hop-1 gradient+Hessian defs; Taylor with L∞ embedding."
+    },
+    "micro_quiz_ge_3": {
+      "pass": true,
+      "detail": "4 items on slide 13; host prose 241w (≥120)."
+    },
+    "orient_warmup_numerical": {
+      "pass": true,
+      "detail": "Orient + numeric warm-ups present."
+    },
+    "derivation_with_why": {
+      "pass": true,
+      "detail": "Local Taylor + curvature remainder with why."
+    },
+    "history_applications": {
+      "pass": true,
+      "detail": "History/applications present with course bridge."
+    },
+    "code_or_playground": {
+      "pass": true,
+      "detail": "pre.playground present."
+    },
+    "diagram_or_media": {
+      "pass": true,
+      "detail": "SVG tangent vs bowl (slide 08); pre.playground 1-D Taylor error (slide 11)"
+    },
+    "proof_sourced": {
+      "pass": true,
+      "detail": "Local derivations + research/course citations on key slides."
+    },
+    "glossary_unexplained_terms": {
+      "pass": true,
+      "detail": "Hessian/Taylor/remainder glossed."
+    },
+    "no_cross_module_identical_asides": {
+      "pass": true,
+      "detail": "0 identical aside/box blocks shared with other SPML modules; shared pads not returned."
+    },
+    "hard_contest_problem": {
+      "pass": true,
+      "detail": "N/A — research.hard_problems_found empty; not invented."
+    },
+    "walkthrough_voice": {
+      "pass": true,
+      "detail": "Topic-specific; quiz host expanded with Taylor/L∞ anchors."
+    }
+  },
+  "unexplained_terms": [],
+  "soft_flags_non_blocking": [
+    "Rich playground/diagram/plots slides may be prose-thin; allowed under rich-media exception.",
+    "Writer quiz-host word claims (~268–304) slightly above independent Latin-token counts (237–286); still clear of 120.",
+    "Quiz hosts share a short 'Check yourself / Warm-up before you click / What breaks if… / Quiz mindset' skeleton also present on passed modules; bodies are module-specific — not counted as identical pads."
+  ],
+  "missing_hops": [],
+  "writer_self_check_delta": [
+    "Prior sole hard fail was thin Micro-quiz host; quiz hosts now 237–286w independent.",
+    "Identical expander pads: still 0.",
+    "Independent hard_fail_short_slides=[]."
+  ],
+  "actions": [
+    "None required for density; keep quiz hosts topic-specific and avoid shared expander pads."
+  ]
+}

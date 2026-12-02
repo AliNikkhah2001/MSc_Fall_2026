@@ -1,0 +1,57 @@
+{
+  "core_idea": "Code↔data coupling; why Git diffs aren’t enough; poisoning; quantization",
+  "hop1": [
+    "data dependencies harder than code deps",
+    "feature/code co-evolution",
+    "quantization for efficiency"
+  ],
+  "hop2": [
+    "training–serving skew",
+    "schema/versioning",
+    "poisoning as integrity threat"
+  ],
+  "sources": [
+    {
+      "title": "Sculley et al. — data dependencies cost more",
+      "url_or_path": "https://proceedings.neurips.cc/paper_files/paper/2015/file/86df7dcfd896fcaf2674f757a2463eba-Paper.pdf",
+      "kind": "article",
+      "why_useful": "Unstable data deps; entanglement.",
+      "quotes_or_outline": "§3 Data Dependencies"
+    },
+    {
+      "title": "Dettmers LLM.int8()",
+      "url_or_path": "https://arxiv.org/abs/2208.07339",
+      "kind": "article",
+      "why_useful": "Quantization without “magic”.",
+      "quotes_or_outline": ""
+    },
+    {
+      "title": "Google production ML monitoring (skew)",
+      "url_or_path": "https://developers.google.com/machine-learning/crash-course/production-ml-systems/monitoring",
+      "kind": "article",
+      "why_useful": "Training–serving skew types.",
+      "quotes_or_outline": "feature engineering mismatch"
+    },
+    {
+      "title": "MLSE Lecture 1",
+      "url_or_path": "courses/MLSE_40925/slides/01-Introduction.pdf",
+      "kind": "course-pdf",
+      "why_useful": "Coupling & quantization lecture bits.",
+      "quotes_or_outline": ""
+    },
+    {
+      "title": "Chip Huyen DMLS",
+      "url_or_path": "https://www.oreilly.com/library/view/designing-machine-learning/9781098107956/",
+      "kind": "textbook",
+      "why_useful": "Data ↔ code lifecycle.",
+      "quotes_or_outline": ""
+    }
+  ],
+  "gaps": [
+    "Poisoning threat model one-pager; int8 numeric toy"
+  ],
+  "module": "01e-code-data-efficiency",
+  "course": "MLSE_40925",
+  "hard_problems_found": [],
+  "media_found": []
+}

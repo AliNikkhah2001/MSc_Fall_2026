@@ -1,0 +1,50 @@
+{
+  "core_idea": "Iterative ML life cycle; CRISP-DM → CRISP-ML(Q)",
+  "hop1": [
+    "iterative train→evaluate→deploy loop",
+    "quality gates",
+    "CRISP-ML(Q) phases"
+  ],
+  "hop2": [
+    "why “train again” is the process",
+    "stakeholder requirements",
+    "risk/quality documentation"
+  ],
+  "sources": [
+    {
+      "title": "CRISP-ML(Q) overview",
+      "url_or_path": "https://ml-ops.org/content/crisp-ml",
+      "kind": "article",
+      "why_useful": "Quality-aware ML process model.",
+      "quotes_or_outline": ""
+    },
+    {
+      "title": "MLSE Lecture 2 PDF",
+      "url_or_path": "courses/MLSE_40925/slides/02_ML_System_Development_Life_Cycle.pdf",
+      "kind": "course-pdf",
+      "why_useful": "Course life-cycle lecture.",
+      "quotes_or_outline": "iterative process"
+    },
+    {
+      "title": "Google MLOps CD/CT pipelines",
+      "url_or_path": "https://cloud.google.com/architecture/mlops-continuous-delivery-and-automation-pipelines-in-machine-learning",
+      "kind": "article",
+      "why_useful": "CI/CD/CT automation levels.",
+      "quotes_or_outline": "continuous training"
+    },
+    {
+      "title": "Chip Huyen DMLS",
+      "url_or_path": "https://www.oreilly.com/library/view/designing-machine-learning/9781098107956/",
+      "kind": "textbook",
+      "why_useful": "Lifecycle chapters.",
+      "quotes_or_outline": ""
+    }
+  ],
+  "gaps": [
+    "Ad-click story swimlane diagram"
+  ],
+  "module": "02a-iterative-lifecycle",
+  "course": "MLSE_40925",
+  "hard_problems_found": [],
+  "media_found": []
+}

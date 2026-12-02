@@ -1,0 +1,101 @@
+{
+  "module": "00-how-to-use",
+  "course": "SPML_40816",
+  "status": "pass",
+  "agent": "verdict",
+  "audited_at": "2026-12-02",
+  "deck_path": "courses/SPML_40816/teach/content/modules/00-how-to-use.json",
+  "research_path": "courses/_shared/student-walkthrough/pipeline/SPML_40816/00-how-to-use/research.json",
+  "notes": "Independent verdict after template-pad cleanup. 14 slides clear length OR-bar. Stripped prose \u22482711 (<3500). Zero hard-fail short slides. Cross-module identical aside scan: 0. Quiz=4, playground+diagram present. Two-hop clusters taught; glossary present. Writer self-pass/needs_rewrite not trusted.",
+  "metrics": {
+    "n_slides": 14,
+    "prose_word_count": 2711,
+    "prose_word_count_method": "strip HTML tags, display/inline math, <svg>/<pre>/<code>/<iframe>; count Latin letter tokens",
+    "writer_words_approx_stale": "writer verdict metrics pre-cleanup were inflated by shared expander pads; independent recount after cleanup used here",
+    "length_bar": "pass_via_slides_only",
+    "slides_under_120_prose": [],
+    "hard_fail_short_slides": [],
+    "quiz_items": 4,
+    "has_playground": true,
+    "has_diagram_or_media": true,
+    "diagram_media_detail": [
+      "SVG flowchart study loop (slide 08)",
+      "pre.playground TOC checklist (slide 10)"
+    ],
+    "cross_module_identical_asides": 0,
+    "cross_module_identical_asides_note": "Exact aside/box prose + 20-gram scan across audited SPML modules: 0 shared template pads remaining after cleanup."
+  },
+  "checklist": {
+    "min_slides_or_words": {
+      "pass": true,
+      "detail": "14 \u2265 12 slides. Prose \u22482711 < 3500 \u2014 OK under OR rule."
+    },
+    "per_slide_density": {
+      "pass": true,
+      "detail": "No non-rich slide under 120 stripped prose words."
+    },
+    "two_hop_taught": {
+      "pass": true,
+      "detail": "Hop-2 toys-before-symbols / HW1 landmark shapes / KaTeX+TOC chrome taught as full clusters; Hop-1 walkthrough sequence, box vocabulary, HW1 linking \u2014 not name-drops."
+    },
+    "micro_quiz_ge_3": {
+      "pass": true,
+      "detail": "4 items on slide 12 (\u2265120 prose)."
+    },
+    "orient_warmup_numerical": {
+      "pass": true,
+      "detail": "Orient+glossary; toy-before-symbol warm-ups; TOC playground."
+    },
+    "derivation_with_why": {
+      "pass": true,
+      "detail": "Meta protocol derived with why boxes; no bare theorem cites."
+    },
+    "history_applications": {
+      "pass": true,
+      "detail": "History of interactive walkthroughs for SPML + course path applications."
+    },
+    "code_or_playground": {
+      "pass": true,
+      "detail": "pre.playground TOC checklist script."
+    },
+    "diagram_or_media": {
+      "pass": true,
+      "detail": "SVG flowchart study loop (slide 08); pre.playground TOC checklist (slide 10)"
+    },
+    "proof_sourced": {
+      "pass": true,
+      "detail": "N/A meta module; course/HW1 sources cited on key slides."
+    },
+    "glossary_unexplained_terms": {
+      "pass": true,
+      "detail": "Box vocabulary + glossary slide; terms defined in-place (interactive module, walkthrough, hop, box types)."
+    },
+    "no_cross_module_identical_asides": {
+      "pass": true,
+      "detail": "0 identical aside/box blocks shared with other audited modules."
+    },
+    "hard_contest_problem": {
+      "pass": true,
+      "detail": "N/A \u2014 research.hard_problems_found empty; not invented."
+    },
+    "walkthrough_voice": {
+      "pass": true,
+      "detail": "Behind-Master\u2019s study-note tone throughout."
+    }
+  },
+  "unexplained_terms": [],
+  "soft_flags_non_blocking": [
+    "Few <dfn> tags (definitions use box.def / strong); acceptable given glossary boxes.",
+    "No figure.media video embed; diagram+playground satisfy \u00a73.7."
+  ],
+  "missing_hops": [],
+  "writer_self_check_delta": [
+    "Prior writer verdict claimed much higher word counts from expander pads; independent post-cleanup count used.",
+    "Shared expander template residue not found.",
+    "Status upgraded to pass on independent audit."
+  ],
+  "actions": [
+    "Optional: add <dfn> on first use of hop-1/hop-2.",
+    "No rewrite required for deep-teach pass."
+  ]
+}

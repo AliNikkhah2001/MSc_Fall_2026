@@ -1,0 +1,122 @@
+{
+  "module": "06-practice-further",
+  "course": "MLSE_40925",
+  "status": "pass",
+  "agent": "verdict",
+  "audited_at": "2026-12-02",
+  "audit_pass": "re-audit-after-density-fix",
+  "deck_path": "courses/MLSE_40925/slides/interactive/decks/06-practice-further.json",
+  "research_path": "courses/_shared/student-walkthrough/pipeline/MLSE_40925/06-practice-further/research.json",
+  "notes": "Strict re-audit after density rewrite vs DEEP_TEACHING.md §2–§4 + walkthrough_voice. Prior HARD fail: Corner [12] ≈96 prose non-rich (false densRich from the word “playgrounds” — no <pre class=\"playground\"> on that slide). Now: Corner [12] ≈188 prose, still non-rich under strict markers, ≥120. No other non-rich <120 slides. Length OK via 15≥12; quiz=4; playground+SVG; shell wired; BANK/cross-identical asides=0; SRE/MLOps Glossary <dfn> on hop-2 canon [3]; no fabricated contests. Soft only: roadmap name-drops of SRE/MLOps/sketch before defs. Status: pass.",
+  "metrics": {
+    "n_slides": 15,
+    "prose_word_count": 2323,
+    "prose_word_count_method": "strip HTML tags + display math \\[ \\] \\( \\) + $$ + svg/pre; count Latin letter tokens ≥2 chars (do NOT strip bare $ — dollar amounts)",
+    "length_bar": "pass_via_slide_count",
+    "slides_under_120_prose_non_rich": [],
+    "thin_rich_or_hop_slides": [
+      {"index": 11, "title": "Playground — timed block scorer", "prose_excl_svg_pre": 45, "rich": "PG"},
+      {"index": 14, "title": "Micro-quiz — practice hygiene & synthesis", "prose_excl_svg_pre": 9, "rich": "Q"}
+    ],
+    "hop_slide_prose": [
+      {"index": 2, "title": "Hop 2 — Lectures 1–2 as the spine", "prose": 180, "prose_excl_svg_pre": 180},
+      {"index": 3, "title": "Hop 2 — primary docs canon (SRE, MLOps, Huyen, Sculley)", "prose": 188, "prose_excl_svg_pre": 188},
+      {"index": 5, "title": "Hop 1 — recap map before questions", "prose": 189, "prose_excl_svg_pre": 178},
+      {"index": 6, "title": "Hop 1 — exam-style synthesis (what “good” looks like)", "prose": 175, "prose_excl_svg_pre": 175}
+    ],
+    "prior_fail_slide_now": {
+      "index": 12,
+      "title": "Corner / timed practice pitfalls",
+      "prose": 188,
+      "strict_rich": false,
+      "density_py_false_rich": "word playgrounds without pre.playground"
+    },
+    "density_bank_aside_count": 0,
+    "cross_module_identical_aside_bodies": 0,
+    "legacy_bank_marker_hits": 0,
+    "quiz_items": 4,
+    "has_playground": true,
+    "has_diagram_or_media": true,
+    "diagram_media_detail": [
+      "recap hubs SVG (figure.media)",
+      "pre.playground (timed block scorer)"
+    ],
+    "gif_or_video_embed": false,
+    "playground_shell_wired": true,
+    "playground_host_prose_excl_pre": 45,
+    "quiz_host_prose": 9
+  },
+  "checklist": {
+    "min_slides_or_words": {
+      "pass": true,
+      "detail": "15 slides (≥12). Independent prose words ≈2323 excl. svg/pre; OR word bar not required."
+    },
+    "per_slide_density": {
+      "pass": true,
+      "detail": "No hard-fail non-rich <120 slides. Prior Corner [12] now ≈188w. Under-120 hosts are playground [11] / quiz [14] (strictly rich)."
+    },
+    "two_hop_taught": {
+      "pass": true,
+      "detail": "Hop2 [2],[3] and Hop1 [5],[6] all dense (≥175 excl. SVG/pre); recap map not SVG-thin."
+    },
+    "micro_quiz_ge_3": {
+      "pass": true,
+      "detail": "4 quiz items with choices/answer/why."
+    },
+    "orient_warmup_numerical": {
+      "pass": true,
+      "detail": "Orient + how-to-practice warm-up + timed scorer playground."
+    },
+    "derivation_with_why": {
+      "pass": true,
+      "detail": "Practice hygiene / synthesis rubric with intuition boxes; Corner [12] explains why each pitfall breaks exam transfer."
+    },
+    "history_applications": {
+      "pass": true,
+      "detail": "Practice-culture history + exam-set applications; no fake olympiad problems."
+    },
+    "code_or_playground": {
+      "pass": true,
+      "detail": "pre.playground timed block scorer; shell wired."
+    },
+    "diagram_or_media": {
+      "pass": true,
+      "detail": "Recap-hubs SVG; no GIF/video (allowed)."
+    },
+    "proof_sourced": {
+      "pass": true,
+      "detail": "N/A; canon docs cited (SRE/MLOps/Huyen/Sculley)."
+    },
+    "glossary_unexplained_terms": {
+      "pass": true,
+      "detail": "SRE/MLOps have Glossary <dfn> on hop-2 canon [3]. Soft only: roadmap/history name-drops on [0]–[2] precede those defs (01a-class soft flag)."
+    },
+    "hard_contest_problem": {
+      "pass": true,
+      "detail": "N/A — research.hard_problems_found empty; exam sets are course-style scaffolds, not fabricated contests."
+    },
+    "walkthrough_voice": {
+      "pass": true,
+      "detail": "PASS: 0 cross-module identical aside bodies; no BANK padding."
+    },
+    "playground_shell_wired": {
+      "pass": true,
+      "detail": "CONFIRMED WIRED."
+    }
+  },
+  "unexplained_terms": [],
+  "soft_flags_non_blocking": [
+    "MLOps/SRE/sketch appear as roadmap/canon labels on [0]–[2] before Glossary defs — optional earlier one-liners.",
+    "Playground host ~45w / quiz host ~9w — optional thicken.",
+    "Words ≈2323 <3500; length OK via slide count.",
+    "No GIF/video — allowed.",
+    "No slide titled Applications — exam sets + further reading carry that ingredient."
+  ],
+  "missing_hops": [],
+  "writer_claim_delta": [
+    "Prior verdict needs_rewrite solely on Corner [12]≈96 non-rich.",
+    "Independent check: Corner [12]=188 prose, strict_rich=false, short_non_rich=[]; identical_cross_asides=0; BANK=0.",
+    "Verdict status=pass (overturns prior needs_rewrite)."
+  ],
+  "actions": []
+}

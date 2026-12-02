@@ -1,0 +1,63 @@
+{
+  "core_idea": "Gradients as best linear maps; chain rule / backprop to the input for attacks",
+  "hop1": [
+    "partial derivatives / ∇f",
+    "directional derivative 〈∇f, v〉",
+    "chain rule through composition"
+  ],
+  "hop2": [
+    "1-D slope warm-up",
+    "Jacobian of linear layer",
+    "ascent vs descent directions"
+  ],
+  "sources": [
+    {
+      "title": "3Blue1Brown — Gradient descent",
+      "url_or_path": "https://www.youtube.com/watch?v=IHZwWFHWa-w",
+      "kind": "video",
+      "why_useful": "Visual ∇ as steepest ascent; negate for descent.",
+      "quotes_or_outline": "cost landscape"
+    },
+    {
+      "title": "3Blue1Brown — Backpropagation",
+      "url_or_path": "https://www.3blue1brown.com/lessons/backpropagation/",
+      "kind": "article",
+      "why_useful": "Intuition for chain rule through layers — same idea for ∇_x loss.",
+      "quotes_or_outline": "∂C/∂w via chain"
+    },
+    {
+      "title": "Matrix Cookbook (local)",
+      "url_or_path": "courses/SPML_40816/teach/resources/books/matrix-cookbook.pdf",
+      "kind": "textbook",
+      "why_useful": "Gradient identities used in HW.",
+      "quotes_or_outline": ""
+    },
+    {
+      "title": "Goodfellow et al. 2015 FGSM paper",
+      "url_or_path": "https://arxiv.org/abs/1412.6572",
+      "kind": "article",
+      "why_useful": "Why ∇_x J matters for adversarial examples.",
+      "quotes_or_outline": "linear explanation"
+    },
+    {
+      "title": "SPML Lec3",
+      "url_or_path": "courses/SPML_40816/slides/Lec3.pdf",
+      "kind": "course-pdf",
+      "why_useful": "Course attack methods needing input gradients.",
+      "quotes_or_outline": "FGSM / PGD"
+    }
+  ],
+  "media_found": [
+    {
+      "title": "3B1B gradient descent",
+      "url": "https://www.youtube.com/embed/IHZwWFHWa-w",
+      "kind": "youtube-embed"
+    }
+  ],
+  "gaps": [
+    "Toy logistic ∇_x numeric example; playground"
+  ],
+  "module": "04-gradients-chain-rule",
+  "course": "SPML_40816",
+  "hard_problems_found": []
+}

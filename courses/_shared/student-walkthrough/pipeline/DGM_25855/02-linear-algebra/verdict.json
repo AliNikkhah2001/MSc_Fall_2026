@@ -1,0 +1,106 @@
+{
+  "module": "02-linear-algebra",
+  "course": "DGM_25855",
+  "status": "pass",
+  "agent": "verdict",
+  "audited_at": "2026-12-02",
+  "deck_path": "courses/DGM_25855/study/slides/decks/02-linear-algebra.json",
+  "research_path": "courses/_shared/student-walkthrough/pipeline/DGM_25855/02-linear-algebra/research.json",
+  "notes": "Re-audit after rewrite. Prior hard fail cleared: hop-2 change-of-basis is a full taught cluster (glossary, numeric 2-D P=diag(2,0.5) + shear, |det P| volume, explicit Jacobian-as-local-P; ‘any LA text’ deferral removed). Singular, RealNVP, Jacobian, Glow glossed on/before load-bearing use. 12 slides clear OR length bar (stripped prose ≈1850). Quiz=4, SVG+playground, research.hard_problems_found=[] so HW2-style only (correct). Soft flags only.",
+  "metrics": {
+    "n_slides": 12,
+    "prose_word_count": 1850,
+    "prose_word_count_method": "strip HTML tags, display/inline math, <svg>/<pre>/<code>/<iframe>; count Latin letter tokens ≥2 chars",
+    "writer_words_approx": null,
+    "length_bar": "pass_via_slides_only",
+    "slides_under_120_prose": [
+      {"index": 5, "words": 78, "title": "Hop 1: determinant as volume scale", "rich": true},
+      {"index": 8, "words": 47, "title": "Playground: 2×2 det & LU log-det", "rich": true},
+      {"index": 11, "words": 88, "title": "Micro-quiz", "rich": true, "quiz_items": 4}
+    ],
+    "hard_fail_short_slides": [],
+    "quiz_items": 4,
+    "has_playground": true,
+    "has_diagram_or_media": true,
+    "diagram_media_detail": [
+      "inline SVG parallelogram / |det| area (slide 05)",
+      "pre.playground 2×2 det vs LU log-det (slide 08)"
+    ],
+    "gif_or_video_embed": false,
+    "gif_or_video_note": "3B1B determinant linked in videos/sources; SVG+playground satisfy §3.7."
+  },
+  "checklist": {
+    "min_slides_or_words": {
+      "pass": true,
+      "detail": "12 ≥ 12 slides. Prose ≈1850 < 3500 — OK under OR rule."
+    },
+    "per_slide_density": {
+      "pass": true,
+      "detail": "No non-rich slide under 120. Thin hosts: SVG det (05), playground (08), quiz (11). CoB hop-2 now well above 120 (≈237)."
+    },
+    "two_hop_taught": {
+      "pass": true,
+      "detail": "Basis/independence, orientation, and change-of-basis all taught with numeric warm-ups — no off-module deferral as primary teaching. Hop-1 maps/det/LU/Jacobian triangle intact."
+    },
+    "micro_quiz_ge_3": {
+      "pass": true,
+      "detail": "4 items (diag det geometry, triangular log|det|, Glow LU why, det=0 break)."
+    },
+    "orient_warmup_numerical": {
+      "pass": true,
+      "detail": "diag stretch / shear / CoB P examples; reflection det −1; playground."
+    },
+    "derivation_with_why": {
+      "pass": true,
+      "detail": "Triangular det product with why; LU → sum log|U_ii|; shear Jacobian worked; CoB ↔ local Jacobian bridge."
+    },
+    "history_applications": {
+      "pass": true,
+      "detail": "Volumes → Glow 1×1 conv LU; Lecture 5 / HW2 Jacobian arc."
+    },
+    "code_or_playground": {
+      "pass": true,
+      "detail": "pre.playground 2×2 det vs LU diagonal product / singularity try."
+    },
+    "diagram_or_media": {
+      "pass": true,
+      "detail": "SVG parallelogram area figure."
+    },
+    "proof_sourced": {
+      "pass": true,
+      "detail": "Local triangular/LU reasoning; StatProofBook invertible PDF + Glow + Matrix Cookbook cited."
+    },
+    "glossary_unexplained_terms": {
+      "pass": true,
+      "detail": "Jacobian/Glow in orient glossary; singular on CoB what-if; RealNVP one-liner on Jacobian-triangle slide. Core hop terms glossed."
+    },
+    "hard_contest_problem": {
+      "pass": true,
+      "detail": "N/A — research.hard_problems_found empty; HW2-style sample only; not invented."
+    },
+    "walkthrough_voice": {
+      "pass": true,
+      "detail": "Study-note tone with orient → warm-up → why → corner throughout."
+    }
+  },
+  "unexplained_terms": [],
+  "soft_flags_non_blocking": [
+    "Orient think box mentions |det J| a few sentences before the same-slide Jacobian glossary — acceptable same-slide define pattern.",
+    "No figure.media video embed; 3B1B linked only.",
+    "Prose ≈1.9k relies on slide-count OR-bar."
+  ],
+  "missing_hops": [],
+  "prior_fail_resolution": [
+    "change-of-basis: expanded to numeric taught cluster; external deferral removed as primary teaching."
+  ],
+  "writer_self_check_delta": [
+    "Writer left status=needs_rewrite; independent re-audit upgrades to pass.",
+    "Writer CoB/RealNVP/singular/Jacobian/Glow claims confirmed.",
+    "CoB slide prose now ≈237 (was fragile ~124)."
+  ],
+  "actions": [
+    "Optional: densify det SVG host prose above 120 for margin.",
+    "Optional: figure.media embed for 3B1B determinant clip if platform supports.",
+    "No rewrite required for deep-teach pass."
+  ]
+}
