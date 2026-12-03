@@ -1,0 +1,38 @@
+% Student-style walkthrough homework Q&A preamble
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,amssymb,mathtools,bm}
+\usepackage{microtype,booktabs,enumitem,xcolor,hyperref,graphicx}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,calc}
+\usepackage[most]{tcolorbox}
+\hypersetup{colorlinks=true,linkcolor=blue!45!black,urlcolor=blue!55!black}
+\setlist[enumerate]{leftmargin=1.6em,itemsep=0.45em,topsep=0.35em}
+\setlist[itemize]{leftmargin=1.4em,itemsep=0.3em}
+
+\definecolor{qamber}{RGB}{160,105,20}
+\definecolor{solink}{RGB}{35,35,40}
+\definecolor{exblue}{RGB}{30,75,120}
+\definecolor{corner}{RGB}{110,45,45}
+\definecolor{intuit}{RGB}{70,70,90}
+
+\newtcolorbox{hwqbox}[1][]{%
+  breakable,enhanced,colback=qamber!7,colframe=qamber!75!black,
+  fonttitle=\bfseries,title={Question},#1}
+\newtcolorbox{hwsolbox}[1][]{%
+  breakable,enhanced,colback=black!2,colframe=black!55,
+  fonttitle=\bfseries,title={Solution (walkthrough)},#1}
+\newtcolorbox{exbox}[1][]{%
+  breakable,enhanced,colback=exblue!6,colframe=exblue!70!black,
+  fonttitle=\bfseries\itshape,title={Warm-up / simple case},#1}
+\newtcolorbox{cornerbox}[1][]{%
+  breakable,enhanced,colback=corner!5,colframe=corner!70!black,
+  fonttitle=\bfseries\itshape,title={Corner case / sanity check},#1}
+\newtcolorbox{thinkbox}[1][]{%
+  breakable,enhanced,colback=intuit!5,colframe=intuit!55,
+  fonttitle=\itshape,title={What is this asking?},#1}
+
+\newcommand{\why}[1]{\par\noindent\textit{\textcolor{intuit}{#1}}\par}
+\newcommand{\stephead}[1]{\par\medskip\noindent\textbf{#1.}\enspace}
+\newcommand{\finalans}[1]{\par\medskip\noindent\textbf{Putting it together:}\enspace #1\par}

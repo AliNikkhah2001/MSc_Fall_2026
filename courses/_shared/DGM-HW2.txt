@@ -1,0 +1,319 @@
+In the Name of God
+Deep Generative Models (25732-1)
+Homework 2
+Fall 2026
+Department of Electrical Engineering
+Sharif University of Technology
+Instructor: Dr. Sajjad Amini
+Deadline: Wednesday, Aban 27th, 23:59
+Problem 1 . Conditional Variational Autoencoders
+Consider a Conditional Variational Autoencoder (CVAE) with an observed variable x, a conditioning
+variable u, and a latent variable z. For example, u may represent a digit label and x a corresponding
+handwritten digit image.
+The model is deﬁned as
+pθ(x, z | u) = pθ(x | z, u)pθ(z | u)
+Our goal is to learn the conditional distribution of observations given u by maximizing log pθ(x | u).
+However, the exact posterior pθ(z | x, u) is generally intractable.
+We therefore use a variational
+distribution qϕ(z | x, u) to approximate it.
+1.1. Deriving the Conditional ELBO
+Using Jensen’s inequality, prove that :
+log pθ(x | u) ≥Eqϕ(z|x,u)
+"
+log pθ(x, z | u)
+qϕ(z | x, u)
+#
+|
+{z
+}
+L(θ,ϕ;x,u)
+.
+Now give a second, independent proof of the same lower bound.
+Starting from the deﬁnition of KL divergence between qϕ(z | x, u) and pθ(z | x, u), prove that:
+log pθ(x | u) = L(θ, ϕ; x, u) + KL(qϕ(z | x, u) ∥pθ(z | x, u)) ,
+where
+L(θ, ϕ; x, u) = Eqϕ(z|x,u)
+"
+log pθ(x, z | u)
+qϕ(z | x, u)
+#
+.
+Then, show that
+L(θ, ϕ; x, u) ≤log pθ(x | u),
+and prove that equality holds if and only if qϕ(z | x, u) = pθ(z | x, u) almost everywhere.
+1
+
+1.2 . Decomposing the ELBO
+Prove that the ELBO can be decomposed as :
+L(θ, ϕ; x, u) = Eqϕ(z|x,u) [log pθ(x | z, u)]
+|
+{z
+}
+Reconstruction
+−KL(qϕ(z | x, u) ∥pθ(z | u))
+|
+{z
+}
+Regularization
+.
+Brieﬂy explain the role of each term.
+Suppose the variational posterior matches the conditional prior:
+qϕ(z | x, u) = pθ(z | u)
+Prove that the regularization term vanishes, while the ELBO gap becomes
+log pθ(x | u) −L = log Epθ(z|u)[pθ(x | z, u)]
+−Epθ(z|u)[log pθ(x | z, u)].
+Show that this gap is strictly positive whenever pθ(x | z, u) is not constant with respect to z.
+Now suppose the decoder ignores the latent variable, so that
+pθ(x | z, u) = pθ(x | u).
+Prove that
+pθ(z | x, u) = pθ(z | u).
+Show that if the variational posterior also matches the conditional prior, both the regularization term
+and the ELBO gap vanish. Explain how this corresponds to posterior collapse.
+1.3 . Closed-Form KL Divergence
+Assume that the approximate posterior and conditional prior are Gaussian distributions with diagonal
+covariance matrices:
+qϕ(z | x, u) = N(µq, diag(σ2
+q)),
+pθ(z | u) = N(µp, diag(σ2
+p)),
+where z ∈Rd.
+Derive a closed-form expression for KL(qϕ(z | x, u) ∥pθ(z | u)) for the general diagonal Gaussian prior
+and for the standard Gaussian prior pθ(z | u) = N(0, I).
+1.4 . Reparameterization Trick
+While the KL term in 1.3 admits a closed-form expression, the reconstruction term generally does
+not. Construct a Monte Carlo estimator of the reconstruction gradient with respect to ϕ using the
+reparameterization trick. Give the deterministic transformation of ϵ ∼N(0, I), justify that it produces
+the desired Gaussian distribution, and state the noise based reconstruction objective and its chain rule
+gradient.
+2
+
+Problem 2 . Hierarchical VAEs
+In a standard VAE, a single latent variable is used to model the observed data. Hierarchical VAEs
+extend this framework by introducing multiple dependent latent variables.
+Consider a two-layer hierarchical VAE with latent variables z1 and z2. We assume that x is condi-
+tionally independent of z2 given z1, i.e., x ⊥⊥z2 | z1.
+The model is deﬁned as
+pθ(x, z1, z2) = pθ(z2)pθ(z1 | z2)pθ(x | z1).
+To approximate the intractable posterior, we use the variational distribution
+qϕ(z1, z2 | x) = qϕ(z2 | x)qϕ(z1 | z2, x).
+2.1 . Hierarchical ELBO
+Starting from the KL divergence between the approximate posterior and the true posterior, prove that
+log pθ(x) = LH(x) + KL(qϕ(z1, z2 | x) ∥pθ(z1, z2 | x)) ,
+Derive the hierarchical ELBO
+LH(x) = Eqϕ(z1,z2|x)
+"
+log pθ(x, z1, z2)
+qϕ(z1, z2 | x)
+#
+in the following decomposed form:
+LH(x) = Eqϕ(z1,z2|x)[log pθ(x | z1)]
+−KL(qϕ(z2 | x) ∥pθ(z2))
+−Eqϕ(z2|x) [KL(qϕ(z1 | z2, x) ∥pθ(z1 | z2))]
+Express log pθ(x) −LH(x) as the KL divergence between the approximate and true posteriors, and
+brieﬂy explain why the ﬁnal KL term is averaged qϕ(z2 | x).
+2.2 . Marginal Priors
+Prove that the hierarchical ELBO satisﬁes
+LH(x) = LM(x) −Eqϕ(z1|x) [KL(qϕ(z2 | z1, x) ∥pθ(z2 | z1))] ,
+where
+LM(x) = Eqϕ(z1|x)[log pθ(x | z1)] −KL(qϕ(z1 | x) ∥pθ(z1)) .
+Prove that
+LH(x) ≤LM(x).
+Determine the necessary and suﬃcient condition for equality. For a ﬁxed marginal variational distribu-
+tion qϕ(z1 | x), characterize the conditional distribution q(z2 | z1, x) that maximizes the hierarchical
+ELBO.
+The marginal prior pθ(z1) may be intractable to evaluate explicitly. For an arbitrary auxiliary distri-
+bution r(z2 | z1), prove that
+log pθ(z1) = Er(z2|z1)[log pθ(z1 | z2)]
+−KL(r(z2 | z1) ∥pθ(z2))
++ KL(r(z2 | z1) ∥pθ(z2 | z1)) .
+3
+
+Hence, prove the variational representation
+log pθ(z1) = sup
+r
+n
+Er(z2|z1)[log pθ(z1 | z2)]
+−KL(r(z2 | z1) ∥pθ(z2))
+o
+.
+Determine when the supremum is attained.
+Problem 3 . Flow-Based Priors in VAEs
+Consider a VAE with a prior deﬁned by an invertible ﬂow:
+u ∼p0(u) = N(u; 0, Id),
+z = fψ(u),
+x ∼pθ(x | z).
+Assume that fψ and its inverse are continuously diﬀerentiable with nonsingular Jacobians. Let pψ(z)
+be the induced prior and qϕ(z | x) the variational posterior. Assume all expressions below are ﬁnite.
+3.1 . Flow Prior and ELBO
+Using change of variables, derive the ELBO for the ﬂow based prior and show that
+Lθ,ψ(x) = Eqϕ(z|x)[log pθ(x | z)] −KL(qϕ(z | x) ∥pψ(z)) ,
+where
+KL(qϕ(z | x) ∥pψ(z)) = Eqϕ(z|x)
+h
+log qϕ(z | x) −log p0(f−1
+ψ (z))
++ log
+det Jfψ(f−1
+ψ (z))
+
+i
+.
+3.2 . Equivalent Models
+Deﬁne a model with the standard Gaussian prior p0(u) and decoder
+epθ,ψ(x | u) = pθ(x | fψ(u)).
+Prove that
+pθ,ψ(x) =
+Z
+pθ(x | fψ(u))p0(u) du.
+For z ∼qϕ(z | x), deﬁne u = f−1
+ψ (z). Derive its density
+rϕ,ψ(u | x) = qϕ(fψ(u) | x)| det Jfψ(u)|.
+Then prove that
+KL(qϕ(z | x) ∥pψ(z)) = KL(rϕ,ψ(u | x) ∥p0(u)) .
+Hence, show that the ELBOs of the two representations are equal when their variational distributions
+are related by this transformation.
+Now suppose the variational family is restricted to diagonal Gaussian distributions in each represen-
+tation. Consider
+f(u1, u2) = (u1, u2 + u2
+1),
+q(z | x) = N(z; 0, I2).
+Find the induced density r(u | x) and prove that it is not a diagonal Gaussian. Use this example
+to explain why the equivalence of ELBO optimization can break down under this restriction, even
+though the two generative models are theoretically equivalent.
+4
+
+Problem 4 . Normalizing Flows
+Normalizing ﬂows model continuous probability densities using invertible transformations. However,
+many datasets, such as digital images, consist of discrete observations.
+In this problem, we investigate how normalizing ﬂows can be used to model discrete data through
+dequantization, following the ideas of Flow++.
+4.1 . Aﬃne Coupling Layers
+Let h = (hA, hB) ∈RD be partitioned into two vectors of dimensions dA and dB, with dA + dB = D.
+Consider the aﬃne coupling transformation fθ : RD →RD, deﬁned by
+yA = hA,
+yB = hB ⊙exp(sθ(hA)) + tθ(hA),
+where sθ, tθ : RdA →RdB are diﬀerentiable functions, and ⊙denotes elementwise multiplication.
+Let p0 be a base probability density on RD, let h ∼p0 and y = fθ(h), and denote the density of y by
+pθ. Prove that fθ is invertible and that
+log pθ(y) = log p0(f−1
+θ (y)) −
+dB
+X
+j=1
+sθ,j(yA)
+Give the inverse. Explain why the determinant remains tractable even when sθ and tθ are neural
+networks.
+4.2 . From Continuous Densities to Discrete Probabilities
+A normalizing ﬂow deﬁnes a continuous density pθ(y) on RD. However, an image consists of integer-
+valued pixel intensities.
+For simplicity, let x ∈ZD denote a discrete observation. Deﬁne its corresponding quantization bin as
+Bx = x + [0, 1)D
+The bins {Bx : x ∈ZD} form a partition of RD up to their boundaries.
+Let y be distributed according to pθ(y), and deﬁne the quantization operation x = ⌊y⌋, applied
+elementwise. Prove that the probability mass assigned to x is
+Pθ(x) =
+Z
+[0,1)D pθ(x + u) du.
+Prove that Pθ deﬁnes a valid probability mass function on ZD, i.e.,
+Pθ(x) ≥0,
+X
+x∈ZD
+Pθ(x) = 1.
+Explain the distinction between the density pθ(x) and the probability mass Pθ(x).
+4.3 . Variational Dequantization
+Computing the discrete likelihood Pθ(x) requires integrating the continuous density over the entire
+quantization bin, which is generally intractable for a neural normalizing ﬂow.
+To construct a tractable lower bound, introduce a dequantization distribution qϕ(u | x), supported
+on [0, 1)D. Assume that qϕ is strictly positive almost everywhere in this bin and that all relevant
+expectations are ﬁnite. Using importance sampling and Jensen’s inequality, prove that
+log Pθ(x) ≥Eqϕ(u|x)
+"
+log pθ(x + u)
+qϕ(u | x)
+#
+.
+5
+
+Denote the right-hand side by LDQ(θ, ϕ; x)
+Let the diﬀerential entropy of the dequantization distribution be deﬁned as
+H(qϕ(· | x)) = −Eqϕ(u|x)[log qϕ(u | x)]
+Prove that the dequantization objective can be written as
+LDQ(θ, ϕ; x) = Eqϕ(u|x)[log pθ(x + u)]
++ H(qϕ(· | x)).
+Identify the roles of the likelihood and entropy terms.
+4.4 . Uniform Dequantization
+We now investigate how the choice of qϕ(u | x) aﬀects the tightness of the bound.
+Deﬁne the normalized density
+rθ(u | x) = pθ(x + u)
+Pθ(x)
+,
+u ∈[0, 1)D,
+assuming Pθ(x) > 0.
+Starting from the deﬁnition of KL divergence, prove the exact identity
+log Pθ(x) −LDQ(θ, ϕ; x) = KL(qϕ(u | x) ∥rθ(u | x))
+Hence, determine the distribution qϕ for which the dequantization bound is tight.
+Consider the uniform dequantization distribution
+qU(u | x) =
+(
+1,
+u ∈[0, 1)D,
+0,
+otherwise.
+Show that the variational objective reduces to
+LU(θ; x) =
+Z
+[0,1)D log pθ(x + u) du
+Prove that this bound is tight if and only if pθ(x + u) is constant almost everywhere within the
+quantization bin.
+Instead of ﬁxing qϕ to be uniform, suppose it is parameterized by a conditional normalizing ﬂow:
+ϵ ∼p0(ϵ),
+u = gϕ(ϵ; x),
+where, for each ﬁxed x, gϕ is a diﬀerentiable bijection from RD to (0, 1)D, with a diﬀerentiable inverse
+and nonzero Jacobian determinant.
+Show that the dequantization objective becomes
+LDQ(θ, ϕ; x) = Eϵ∼p0
+h
+log pθ(x + gϕ(ϵ; x))
++ log
+det Jgϕ(ϵ; x)
+
+−log p0(ϵ)
+i
+Explain why a learned ﬂow-based dequantization distribution can yield a tighter bound than uniform
+dequantization.
+6
+
+Problem 5 . Invertible 1 × 1 Convolutions in Glow
+In Glow, invertible 1 × 1 convolutions replace ﬁxed channel permutations with learnable linear trans-
+formations. This allows information to be mixed across channels while preserving invertibility and a
+tractable Jacobian determinant.
+Let X ∈RC×H×W be an input tensor with C channels and spatial dimensions H × W. Consider the
+transformation
+Y:,i,j = W X:,i,j,
+W ∈RC×C,
+where the same matrix W is applied independently at every spatial location (i, j).
+5.1 . Invertibility and Jacobian Determinant
+(a) Prove that the transformation is invertible if and only if det(W )̸ = 0, and show that its inverse
+is given by
+X:,i,j = W −1Y:,i,j.
+(b) Derive the Jacobian matrix J of the complete transformation and prove that
+log | det J| = HW log | det W |
+5.2 . LU Parameterization
+To make the computation of the log-determinant more eﬃcient, Glow parameterizes the weight matrix
+as
+W = P L (U + diag(s)) ,
+where P is a ﬁxed permutation matrix, L is lower triangular with ones on its diagonal, U is strictly
+upper triangular, and s ∈RC has nonzero entries.
+Using the properties of determinants and triangular matrices, prove that
+log | det W | =
+C
+X
+i=1
+log |si|
+Hence, show that
+log | det J| = HW
+C
+X
+i=1
+log |si|
+7

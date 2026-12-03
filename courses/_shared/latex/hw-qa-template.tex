@@ -1,0 +1,67 @@
+% Shared Q/A homework template for AI MSc courses.
+% Usage: a course file should begin with
+%   \documentclass[11pt,a4paper]{article}
+%   \input{../../../_shared/latex/hw-qa-template}
+%   \hwmeta{Course}{Homework N}{Term}
+%   \begin{document}
+%   \maketitle
+%   ...
+% Adjust the relative path to this file from the course .tex location.
+%
+% Provides: geometry, amsmath/amssymb/amsthm, hyperref, enumitem,
+%           environments question/solution/partq, macros \R,\E,\Prb,\norm,\lip.
+
+\usepackage[margin=2.2cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{booktabs}
+\usepackage{microtype}
+\usepackage{xcolor}
+
+\definecolor{qink}{HTML}{1E2F3A}
+\definecolor{aink}{HTML}{1F4336}
+\definecolor{mute}{HTML}{5A564C}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.55em}
+
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\E}{\mathbb{E}}
+\newcommand{\Prb}{\mathbb{P}}
+\newcommand{\norm}[1]{\lVert #1\rVert}
+\newcommand{\lip}{L}
+\newcommand{\Ind}{\mathbf{1}}
+\newcommand{\eps}{\varepsilon}
+
+\newtheorem*{claim}{Claim}
+
+% \hwmeta{Course code / name}{Homework title}{Term}
+\newcommand{\hwmeta}[3]{%
+  \title{#2\\[0.35em]\large #1}%
+  \author{Theory Q/A (distilled from course solutions)}%
+  \date{#3}%
+}
+
+\newenvironment{question}{%
+  \par\medskip
+  \noindent\textcolor{qink}{\textbf{Question.}}\quad
+}{\par\medskip}
+
+\newenvironment{solution}{%
+  \par\noindent\textcolor{aink}{\textbf{Solution.}}\quad
+}{\par\medskip}
+
+\newcounter{hwpart}
+\newenvironment{partq}[1][]{%
+  \refstepcounter{hwpart}%
+  \par\smallskip\noindent\textbf{(#1)}\quad
+}{\par}
+
+\newcommand{\finalans}[1]{%
+  \par\noindent\textit{Answer:} #1\par
+}
+
+\newcommand{\auditnote}[1]{%
+  \par\noindent\textcolor{mute}{\footnotesize\textit{Audit note:} #1}\par
+}

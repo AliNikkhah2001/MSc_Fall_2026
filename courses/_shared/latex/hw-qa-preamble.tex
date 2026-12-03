@@ -1,0 +1,16 @@
+% Shared homework Q&A preamble (input from course-specific masters)
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{booktabs,tabularx,enumitem,xcolor,hyperref,graphicx}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,fit,calc,shapes.geometric}
+\usepackage[most]{tcolorbox}
+\tcbuselibrary{breakable,skins}
+\hypersetup{colorlinks=true,linkcolor=blue!50!black,urlcolor=blue!60!black}
+\definecolor{qamber}{RGB}{180,120,20}
+\definecolor{solplum}{RGB}{90,40,90}
+\definecolor{critteal}{RGB}{20,110,110}
+\newtcolorbox{hwqbox}[1][]{colback=qamber!6,colframe=qamber!70!black,fonttitle=\bfseries,title={Question},breakable,#1}
+\newtcolorbox{hwsolbox}[1][]{colback=solplum!5,colframe=solplum!70!black,fonttitle=\bfseries,title={Solution},breakable,#1}
+\newtcolorbox{critbox}[1][]{colback=critteal!6,colframe=critteal!70!black,fonttitle=\bfseries,title={Critique / sanity check},breakable,#1}
+\newcommand{\why}[2]{\textcolor{qamber!80!black}{\footnotesize\textit{why: #2}}}

@@ -1,0 +1,212 @@
+Security and Privacy in Machine
+Learning
+Fall 2026
+Prepared by Ramtin Moslemi, Reza Ghorbani
+Department of
+Computer Engineering
+Homework 1
+Due 6 Azar
+Submission Guidelines
+• This homework is due on 6 Azar (27 November).
+• You have 11 late days to use across all homework assignments. You can use at
+most 3 on any one homework.
+• Write your solutions by hand. Show how you got your answers and state any
+assumptions you made.
+• Upload your solutions to the Homework 1 section of the course on Quera.
+• You can use AI to brainstorm ideas, debug code, or clarify concepts.
+Problem 1. Lipschitz Constants and Weight Initialization
+(25 points)
+Let W ∈Rm×n and consider the linear map
+fW : Rn →Rm,
+fW (x) = Wx,
+with the Euclidean norm on both spaces. Write the rows of W as w⊤
+1 , . . . , w⊤
+m, with wi ∈Rn,
+and its columns as c1, . . . , cn ∈Rm. The Lipschitz constant of fW is
+L(W) = sup
+x̸=y
+∥Wx −Wy∥2
+∥x −y∥2
+.
+1. Prove that L(W) = ∥W∥2 = σmax(W), the largest singular value of W.
+2. Suppose W = σQ, where Q is square and orthogonal and σ > 0. Show that L(W) = σ.
+In particular, orthogonal initialization gives L(W) = 1. More generally, show that
+L(W) = σ whenever W ⊤W = σ2In.
+3. Prove the bounds
+max
+1≤j≤n ∥cj∥2 ≤∥W∥2 ≤∥W∥F .
+Use ∥W∥2 = ∥W ⊤∥2 to show that max1≤i≤m ∥wi∥2 ≤∥W∥2. Deduce the chain
+max
+i,j |Wij| ≤max
+{︃
+max
+i
+∥wi∥2, max
+j
+∥cj∥2
+}︃
+≤∥W∥2
+≤∥W∥F ≤√mn max
+i,j |Wij|.
+4. Now suppose the entries of W are independent and identically distributed as N(0, σ2).
+Using part (c), show that with probability at least 1 −δ,
+∥W∥2 ≤σ√mn (1 + ϵ),
+ϵ ≍
+√︄
+log(1/δ)
+mn
+.
+1
+
+Also show that, up to a constant factor,
+max
+j
+∥cj∥2 ≳σ
+(︁√m +
+√︁
+log n
+)︁
+with probability 1 −δ for δ that is not too small. Conclude that when m ≍n, the simple
+bounds leave a multiplicative gap of order √n. Explain why this matters for weight
+initialization.
+Problem 2. High-Dimensional Geometry
+(20 points)
+For x ∈Rd and 1 ≤p < ∞, recall that
+∥x∥p =
+(︄d
+∑︂
+i=1
+|xi|p
+)︄1/p
+,
+∥x∥∞= max
+1≤i≤d |xi|.
+For 1 ≤p ≤∞, define the unit ball
+Bd
+p = {x ∈Rd : ∥x∥p ≤1}.
+1. Show that the unit balls grow as p increases. In other words, prove that Bd
+p ⊆Bd
+q
+whenever p < q.
+2. Find the sharp lower and upper bounds on ∥x∥2 under each of the constraints ∥x∥1 = 1
+and ∥x∥∞= 1. What do the vectors attaining the minimum and maximum look like in
+each case? Explain what kinds of weight vectors each norm tends to favor when used as
+a regularizer.
+Hint. Find the points on the boundaries of Bd
+1 and Bd
+∞that are closest to and farthest
+from the origin.
+3. Show that most of the volume of the Euclidean unit ball Bd
+2 is concentrated in a shell of
+thickness 1/d just inside its boundary.
+4. Suppose we want an outer shell of thickness ϵ inside Bd
+2 to contain 99% of its volume.
+How large must ϵ be?
+5. Suppose x is sampled uniformly from Bd
+2. For any measurable subset A ⊆Bd
+2,
+Pr(x ∈A) = Vol(A ∩Bd
+2)
+Vol(Bd
+2)
+.
+Show that
+E
+[︁∥x∥2
+]︁=
+d
+d + 1.
+Problem 3. Adversarial Attacks and Robustness of Linear Models
+(20 points)
+Consider a linear classifier with score s(z) = w⊤z + b, where w̸ = 0. It predicts a label from
+the sign of s(z). For an input x ∈Rd with label y ∈{−1, +1}, assume the signed margin is
+m = y(w⊤x + b) > 0. The logistic loss is
+L(z, y) = log
+(︂
+1 + exp[−y(w⊤z + b)]
+)︂
+.
+2
+
+The sole constraint on the perturbation is ∥δ∥p ≤ϵ. There are no additional constraints on
+the input domain.
+1. Exact attack and distance to the decision boundary. For p ∈{2, ∞}, find the
+exact value of
+max
+∥δ∥p≤ϵ L(x + δ, y)
+and an optimal perturbation.
+Express the result using the dual norm ∥w∥q, with
+(p, q) ∈{(2, 2), (∞, 1)}.
+Show that FGSM exactly maximizes the loss under the L∞constraint. Then calculate
+the distance rp from x to the decision boundary. Determine whether the predicted label
+can change when ϵ < rp, ϵ = rp, and ϵ > rp.
+2. Does a small gradient imply robustness? Rescale the parameters to (cw, cb) for
+c > 0, and call the resulting loss Lc. Show that the model’s predictions and the distance
+to the decision boundary stay the same, while the input gradient norm ∥∇xLc(x, y)∥2
+tends to zero both as c →0+ and as c →∞. What limitation does this reveal about
+using gradient magnitude as a measure of robustness?
+3. Effect of weight regularization. Consider two one-dimensional training examples
+(x1, y1) = (1, 1) and (x2, y2) = (−1, −1), with b = 0. The average training loss with L2
+regularization is
+Fλ(w) = log(1 + e−w) + λw2,
+λ > 0.
+Prove that the minimizer wλ is unique and positive and decreases as λ increases. Does
+this reduction in the weight increase the examples’ distance to the decision boundary?
+Interpret the result in terms of model robustness.
+Problem 4. Theoretical Analysis of FGSM and PGD Attacks
+(20 points)
+Let x ∈[0, 1]d be the original input with true label y, and assume the model classifies it
+correctly. Let L(z) = ℓ(fθ(z), y) be the loss for an untargeted attack. The parameters θ are
+fixed, and the feasible set is C = B∞(x, ϵ) ∩[0, 1]d, where B∞(x, ϵ) is the L∞ball centered at
+x with radius ϵ > 0. Let ΠC denote Euclidean projection onto this set. Use the convention
+sign(0) = 0.
+1. Linear approximation error. Suppose B∞(x, ϵ) ⊆[0, 1]d, that L is twice continuously
+differentiable in a neighborhood of this ball, and that its Hessian satisfies ∥∇2L(z)∥2→2 ≤
+M throughout the ball for some M > 0.
+Define g = ∇L(x)̸ = 0 and let δF = ϵ sign(g) be the fast gradient sign method (FGSM)
+perturbation. If δ∗maximizes the original loss subject to ∥δ∥∞≤ϵ, prove that
+L(x + δF ) −L(x) ≥ϵ∥g∥1 −M
+2 dϵ2,
+0 ≤L(x + δ∗) −L(x + δF ) ≤Mdϵ2.
+Derive a sufficient condition for FGSM to strictly increase the loss and determine whether
+that condition is also necessary.
+3
+
+2. Counterexample to guaranteed attack improvement. The projected gradient
+descent (PGD) attack uses the update
+x(k+1) = ΠC
+[︂
+x(k) + α sign(∇L(x(k)))
+]︂
+.
+For the scalar objective L(z) = 1 + 10z −8z2 on [0, 1], take x(0) = x = 1/2 and
+α = ϵ = 1/2.
+Compute the first three iterates and the loss at each iterate. Find the true maximum
+of L. Use your results to determine whether FGSM necessarily increases the loss and
+whether running PGD for more steps necessarily gives a better final iterate. Explain the
+role of the step size and the concavity of the objective.
+3. Selecting an output and interpreting attack failure. Define the rule that returns
+the best iterate seen so far. Prove that the reported loss is nondecreasing as the same
+trajectory continues and earlier iterates remain eligible. Using part (b), explain why
+this property does not guarantee reaching the global maximum. Does failing to find an
+adversarial example prove that the model is robust throughout C? Explain your answer.
+Problem 5. Second-Order Optimization
+(15 points)
+Near a point x0, a function f can be approximated by its second-order Taylor expansion
+f(x) ≈f(x0) + (x −x0)⊤∇f(x0) + 1
+2(x −x0)⊤H(x −x0),
+where ∇f(x0) is the gradient at x0 and H = ∇2f(x0) is the Hessian at x0, with entries
+Hij = ∂2f(x)
+∂xi ∂xj⃓⃓⃓⃓⃓x=x0
+.
+1. Let g = ∇f(x0) and consider a gradient descent step x = x0 −ϵg with learning rate ϵ.
+Use the Taylor expansion above to approximate f(x0 −ϵg), keeping terms through the
+quadratic term.
+2. If g⊤Hg is negative or zero, how does increasing or decreasing ϵ affect the approximate
+value of f(x)? Why is this method of choosing a learning rate unsuitable in those cases?
+3. If g⊤Hg is positive, find the optimal learning rate ϵ⋆for the approximation by differenti-
+ating it with respect to ϵ and setting the derivative to zero.
+4. Using your expression for ϵ⋆, explain when the optimal learning rate is largest and when
+it is smallest.
+Hint. Express Hg using the eigenvectors of H and their corresponding eigenvalues.
+4
