@@ -1,0 +1,197 @@
+[
+  {
+    "course": "SPML P01",
+    "path": "courses/SPML_40816/hw1/practicals/model.pth",
+    "bytes": 44760199
+  },
+  {
+    "course": "SPML P01",
+    "path": "courses/SPML_40816/hw1/practicals/train_accuracies.npy",
+    "bytes": 208
+  },
+  {
+    "course": "SPML P01",
+    "path": "courses/SPML_40816/hw1/practicals/cw_full10k_results/summary.json",
+    "bytes": 728
+  },
+  {
+    "course": "DGM VAE",
+    "path": "courses/DGM_25855/hw2/simulation/vae_homework_2026_fashion/bce_kl.png",
+    "bytes": 89888
+  },
+  {
+    "course": "DGM VAE",
+    "path": "courses/DGM_25855/hw2/simulation/vae_homework_2026_fashion/fashion_vae_checkpoint.pt",
+    "bytes": 20738237
+  },
+  {
+    "course": "DGM VAE",
+    "path": "courses/DGM_25855/hw2/simulation/vae_homework_2026_fashion/generation_progress.gif",
+    "bytes": 259702
+  },
+  {
+    "course": "DGM VAE",
+    "path": "courses/DGM_25855/hw2/simulation/vae_homework_2026_fashion/generation_progress.png",
+    "bytes": 177161
+  },
+  {
+    "course": "DGM VAE",
+    "path": "courses/DGM_25855/hw2/simulation/vae_homework_2026_fashion/interpolation_7_to_3.png",
+    "bytes": 35358
+  },
+  {
+    "course": "DGM VAE",
+    "path": "courses/DGM_25855/hw2/simulation/vae_homework_2026_fashion/interpolation_8_to_4.png",
+    "bytes": 39832
+  },
+  {
+    "course": "DGM VAE",
+    "path": "courses/DGM_25855/hw2/simulation/vae_homework_2026_fashion/interpolation_9_to_1.png",
+    "bytes": 38931
+  },
+  {
+    "course": "DGM VAE",
+    "path": "courses/DGM_25855/hw2/simulation/vae_homework_2026_fashion/prior_samples.png",
+    "bytes": 97561
+  },
+  {
+    "course": "DGM VAE",
+    "path": "courses/DGM_25855/hw2/simulation/vae_homework_2026_fashion/test_reconstructions.png",
+    "bytes": 46924
+  },
+  {
+    "course": "DGM VAE",
+    "path": "courses/DGM_25855/hw2/simulation/vae_homework_2026_fashion/train_preview.png",
+    "bytes": 50233
+  },
+  {
+    "course": "DGM VAE",
+    "path": "courses/DGM_25855/hw2/simulation/vae_homework_2026_prior/eight_modes_data.png",
+    "bytes": 55825
+  },
+  {
+    "course": "DGM VAE",
+    "path": "courses/DGM_25855/hw2/simulation/vae_homework_2026_prior/prior_distribution_comparison.png",
+    "bytes": 248505
+  },
+  {
+    "course": "DGM VAE",
+    "path": "courses/DGM_25855/hw2/simulation/vae_homework_2026_prior/toy_vae_mixture.pt",
+    "bytes": 85086
+  },
+  {
+    "course": "DGM VAE",
+    "path": "courses/DGM_25855/hw2/simulation/vae_homework_2026_prior/toy_vae_normal.pt",
+    "bytes": 84741
+  },
+  {
+    "course": "DGM VAE",
+    "path": "courses/DGM_25855/hw2/simulation/vae_homework_2026_restoration/checkpoints/clean_beta025.pt",
+    "bytes": 3908871
+  },
+  {
+    "course": "DGM VAE",
+    "path": "courses/DGM_25855/hw2/simulation/vae_homework_2026_restoration/checkpoints/denoising_beta025.pt",
+    "bytes": 3909151
+  },
+  {
+    "course": "DGM VAE",
+    "path": "courses/DGM_25855/hw2/simulation/vae_homework_2026_restoration/clean_test_reconstructions.png",
+    "bytes": 50649
+  },
+  {
+    "course": "DGM VAE",
+    "path": "courses/DGM_25855/hw2/simulation/vae_homework_2026_restoration/missing_pixel_mse.png",
+    "bytes": 122878
+  },
+  {
+    "course": "DGM VAE",
+    "path": "courses/DGM_25855/hw2/simulation/vae_homework_2026_restoration/restoration_dropout.png",
+    "bytes": 69607
+  },
+  {
+    "course": "DGM VAE",
+    "path": "courses/DGM_25855/hw2/simulation/vae_homework_2026_restoration/restoration_square.png",
+    "bytes": 64023
+  },
+  {
+    "course": "DGM Flow",
+    "path": "courses/DGM_25855/hw2/simulation/dgm_flow_assignment/checkpoints/stl10_conditional_flow_latest.pt",
+    "bytes": 35311147
+  },
+  {
+    "course": "DGM Flow",
+    "path": "courses/DGM_25855/hw2/simulation/dgm_flow_assignment/figures/part1_brick_results.png",
+    "bytes": 102958
+  },
+  {
+    "course": "DGM Flow",
+    "path": "courses/DGM_25855/hw2/simulation/dgm_flow_assignment/figures/part1_hazelnut_examples.png",
+    "bytes": 944514
+  },
+  {
+    "course": "DGM Flow",
+    "path": "courses/DGM_25855/hw2/simulation/dgm_flow_assignment/figures/part1_healthy_preview.png",
+    "bytes": 50101
+  },
+  {
+    "course": "DGM Flow",
+    "path": "courses/DGM_25855/hw2/simulation/dgm_flow_assignment/figures/part1_tile_examples.png",
+    "bytes": 2533651
+  },
+  {
+    "course": "DGM Flow",
+    "path": "courses/DGM_25855/hw2/simulation/dgm_flow_assignment/figures/part1_training_curve.png",
+    "bytes": 44276
+  },
+  {
+    "course": "DGM Flow",
+    "path": "courses/DGM_25855/hw2/simulation/dgm_flow_assignment/figures/part3_colorization_samples.png",
+    "bytes": 1200403
+  },
+  {
+    "course": "DGM Flow",
+    "path": "courses/DGM_25855/hw2/simulation/dgm_flow_assignment/figures/part3_nll_curve.png",
+    "bytes": 78033
+  },
+  {
+    "course": "DGM Flow",
+    "path": "courses/DGM_25855/hw2/simulation/dgm_flow_assignment/figures/part3_stl_preview.png",
+    "bytes": 282169
+  },
+  {
+    "course": "DGM Flow",
+    "path": "courses/DGM_25855/hw2/simulation/dgm_flow_assignment/figures/part3_temperature_comparison.png",
+    "bytes": 710947
+  },
+  {
+    "course": "DGM Flow",
+    "path": "courses/DGM_25855/hw2/simulation/dgm_flow_assignment/figures/part4_controlled_transfer.png",
+    "bytes": 1048410
+  },
+  {
+    "course": "DGM Flow",
+    "path": "courses/DGM_25855/hw2/simulation/dgm_flow_assignment/figures/part4_cross_palette_transfer.png",
+    "bytes": 1365707
+  },
+  {
+    "course": "DGM Flow",
+    "path": "courses/DGM_25855/hw2/simulation/dgm_flow_assignment/mvtec_hazelnut_display_selection.csv",
+    "bytes": 248
+  },
+  {
+    "course": "DGM Flow",
+    "path": "courses/DGM_25855/hw2/simulation/dgm_flow_assignment/mvtec_results.csv",
+    "bytes": 395
+  },
+  {
+    "course": "DGM Flow",
+    "path": "courses/DGM_25855/hw2/simulation/dgm_flow_assignment/mvtec_tile_display_selection.csv",
+    "bytes": 345
+  },
+  {
+    "course": "DGM Flow",
+    "path": "courses/DGM_25855/hw2/simulation/dgm_flow_assignment/part3_diagnostics.json",
+    "bytes": 259
+  }
+]
