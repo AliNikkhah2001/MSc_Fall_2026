@@ -124,6 +124,8 @@ must also satisfy
 ## Related files
 
 - Detailed spec + templates: `courses/_shared/student-walkthrough/README.md`
+- Theory solutions playbook (detailed + handwriting): `courses/_shared/student-walkthrough/THEORY_SOLUTIONS_GUIDE.md`
+- Cursor skill: `.cursor/skills/student-theory-solutions/SKILL.md` (also installed under `~/.cursor/skills/`)
 - Deep teaching bar: `courses/_shared/student-walkthrough/DEEP_TEACHING.md`
 - Pipeline: `courses/_shared/student-walkthrough/pipeline/README.md`
 - Style examples: `courses/_shared/student-walkthrough/STYLE_EXAMPLES.md`
