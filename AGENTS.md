@@ -121,11 +121,22 @@ must also satisfy
   proofs from real online resources; hard contest problems **only if found**
 - Pipeline: research → writer → verdict (`pipeline/<course>/<module>/verdict.json` must be `pass`)
 
+## Simulation / practical notebooks
+
+Practical homework must follow
+[`courses/_shared/student-simulation/README.md`](courses/_shared/student-simulation/README.md)
+and the Cursor skill `.cursor/skills/student-simulation-notebooks/SKILL.md`
+(also under `~/.cursor/skills/`): plan + time estimate, acceptance-gate table
+(`GATES.md`), zero TODO stubs, artifacts on disk, `results.html` synced to
+notebook claims, cold re-exec / checkpoint reload before calling it done.
+
 ## Related files
 
 - Detailed spec + templates: `courses/_shared/student-walkthrough/README.md`
 - Theory solutions playbook (detailed + handwriting): `courses/_shared/student-walkthrough/THEORY_SOLUTIONS_GUIDE.md`
 - Cursor skill: `.cursor/skills/student-theory-solutions/SKILL.md` (also installed under `~/.cursor/skills/`)
+- Simulation playbook: `courses/_shared/student-simulation/README.md`
+- Simulation skill: `.cursor/skills/student-simulation-notebooks/SKILL.md` (also under `~/.cursor/skills/`)
 - Deep teaching bar: `courses/_shared/student-walkthrough/DEEP_TEACHING.md`
 - Pipeline: `courses/_shared/student-walkthrough/pipeline/README.md`
 - Style examples: `courses/_shared/student-walkthrough/STYLE_EXAMPLES.md`
