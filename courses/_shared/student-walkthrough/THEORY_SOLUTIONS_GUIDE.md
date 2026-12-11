@@ -128,6 +128,7 @@ Same rule applies in the handwriting sheet (see below).
 
 - Full correct answer content (every identity, bound, number, decision the grader expects)
 - Short reasons when invoking a named inequality or lemma
+- **Every step of the argument, with a one-clause reason for each non-obvious step** (why it cancels, why the inequality direction holds, why independence applies); every proof the answer depends on. Minimal means no prose padding, not missing steps
 - Clear final box
 
 ### Drop (study-only)
@@ -135,7 +136,7 @@ Same rule applies in the handwriting sheet (see below).
 - Long “what is being asked” essays
 - Notation / watch / in-words / visual boxes
 - Warm-up toy examples (unless the toy case *is* the graded answer)
-- Italic why-asides that do not change the writeable math
+- Intuition-only italic asides (a one-clause *reason* for a step is NOT an aside — keep it)
 - Corner commentary that is not required for the answer
 
 ### Condensation rules
