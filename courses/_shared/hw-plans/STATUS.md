@@ -1,5 +1,5 @@
-# Homework master status — 2026-12-11 16:19:49
-**OVERALL 91% green (317/350 rows)**
+# Homework master status — 2026-12-11 17:09:40
+**OVERALL 92% green (321/350 rows)**
 
 Deliverables: ✅ written today & valid · 🛠 notebook still stubbed/unexecuted · 🕓 exists but untouched today · ⬜ missing
 
@@ -12,10 +12,10 @@ Legend: 🟩 pass/ticked · 🟨 fix/weak/needs-rerun · 🟥 wrong/blocked/miss
 - **TA audit** `SPML_40816/hw2/theory/TA_AUDIT_2026-12-11.md`
 
 ## SPML HW2 — P01 DD_ZOO (CIFAR, Kaggle GPU)
-- rows: 🟩 2  🟨 0  🟥 0  ⬜ 30  (of 32) — **6% green**
-- deliverables written today: 2/4 — 🛠 executed notebook, ⬜ metrics json, ✅ results.html, ✅ ARTIFACTS.md
+- rows: 🟩 6  🟨 0  🟥 4  ⬜ 22  (of 32) — **19% green**
+- deliverables written today: 3/4 — 🛠 executed notebook, ✅ metrics json, ✅ results.html, ✅ ARTIFACTS.md
 - **Gates** `SPML_40816/hw2/practicals/P01_GATES.md`
-- **TA audit**: _not created yet_ (`SPML_40816/hw2/practicals/P01_TA_AUDIT_2026-12-11.md`)
+- **TA audit** `SPML_40816/hw2/practicals/P01_TA_AUDIT_2026-12-11.md`
 
 ## SPML HW2 — P02 GZOO (Cora)
 - rows: 🟩 50  🟨 0  🟥 0  ⬜ 0  (of 50) — **100% green**
@@ -62,12 +62,12 @@ Legend: 🟩 pass/ticked · 🟨 fix/weak/needs-rerun · 🟥 wrong/blocked/miss
 - **TA audit** `MLSE_40925/homeworks/HW1/simulation/TA_AUDIT_2026-12-11.md`
 
 ## Kaggle kernels (alinikkhah2001)
-- `spml-hw2-p01-dd-zoo`: **RUNNING**
+- `spml-hw2-p01-dd-zoo`: **ERROR**
 - `spml-hw2-p02-gzoo`: **COMPLETE**
 - `spml-hw2-p03-blackbox`: **COMPLETE**
 - `dgm-hw3-chw3`: **COMPLETE**
 
 ## Remaining BLOCKED
-- **SPML HW2 P01** — Kaggle `RUNNING`; watcher `/tmp/kaggle_monitor.py` COMPLETE→auto-pull → `SPML_40816/hw2/practicals/_kaggle_pull_p01/`. After COMPLETE: sync notebook/metrics → fill written answers from stdout → `P01_TA_AUDIT_2026-12-11.md`. **No invented numbers.** Goal cannot complete until P01 done + TA’d.
+- **SPML HW2 P01** — Kaggle `ERROR`; partial metrics synced from ERROR run (GDrive quota on RobustBench). **TA: BLOCKED** (`P01_TA_AUDIT_2026-12-11.md`). Needs re-run with cached RB weights + ARD + written answers. **No invented numbers.**
 - **MLSE HW1 sim P3.2 PREDICTIONS** — BLOCKED (documented; needs-user): real-data forecast miss 0/3 in_interval (`p1_metrics.json`); numbers not faked.
 - **MLSE HW1 sim P6.2 stress** — BLOCKED (documented; needs-user): EFFECT_STRESS +0.111 [+0.077,+0.145] outside pre-run band; disclosed miss.

@@ -285,7 +285,7 @@ def build(use_kaggle):
         htm.insert(0, "<div class='kg'><b>Kaggle:</b> " + " · ".join(f"{html.escape(k)}: <b>{html.escape(v)}</b>" for k, v in ks.items()) + "</div>")
     # Durable Remaining BLOCKED (master-goal blockers)
     blocked = [
-        f"- **SPML HW2 P01** — Kaggle `{p01}`; watcher `/tmp/kaggle_monitor.py` COMPLETE→auto-pull → `SPML_40816/hw2/practicals/_kaggle_pull_p01/`. After COMPLETE: sync notebook/metrics → fill written answers from stdout → `P01_TA_AUDIT_2026-12-11.md`. **No invented numbers.** Goal cannot complete until P01 done + TA’d.",
+        f"- **SPML HW2 P01** — Kaggle `{p01}`; partial metrics synced from ERROR run (GDrive quota on RobustBench). **TA: BLOCKED** (`P01_TA_AUDIT_2026-12-11.md`). Needs re-run with cached RB weights + ARD + written answers. **No invented numbers.**",
         "- **MLSE HW1 sim P3.2 PREDICTIONS** — BLOCKED (documented; needs-user): real-data forecast miss 0/3 in_interval (`p1_metrics.json`); numbers not faked.",
         "- **MLSE HW1 sim P6.2 stress** — BLOCKED (documented; needs-user): EFFECT_STRESS +0.111 [+0.077,+0.145] outside pre-run band; disclosed miss.",
     ]
