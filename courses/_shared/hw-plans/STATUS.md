@@ -1,5 +1,5 @@
-# Homework master status — 2026-12-11 16:09:21
-**OVERALL 90% green (313/347 rows)**
+# Homework master status — 2026-12-11 16:17:34
+**OVERALL 91% green (317/350 rows)**
 
 Deliverables: ✅ written today & valid · 🛠 notebook still stubbed/unexecuted · 🕓 exists but untouched today · ⬜ missing
 
@@ -56,7 +56,7 @@ Legend: 🟩 pass/ticked · 🟨 fix/weak/needs-rerun · 🟥 wrong/blocked/miss
 - **TA audit** `MLSE_40925/homeworks/HW1/theory/TA_AUDIT_2026-12-11.md`
 
 ## MLSE HW1 — simulation (P1_AL, P2_CL, P3_PU)
-- rows: 🟩 58  🟨 3  🟥 1  ⬜ 0  (of 62) — **94% green**
+- rows: 🟩 62  🟨 3  🟥 0  ⬜ 0  (of 65) — **95% green**
 - deliverables written today: 4/4 — ✅ P1_AL.ipynb, ✅ P2_CL.ipynb, ✅ P3_PU.ipynb, ✅ results.html
 - **Gates** `MLSE_40925/homeworks/HW1/simulation/GATES.md`
 - **TA audit** `MLSE_40925/homeworks/HW1/simulation/TA_AUDIT_2026-12-11.md`
