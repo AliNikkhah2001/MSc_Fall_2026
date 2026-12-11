@@ -1,4 +1,4 @@
-# Homework master status — 2026-12-11 16:17:34
+# Homework master status — 2026-12-11 16:19:49
 **OVERALL 91% green (317/350 rows)**
 
 Deliverables: ✅ written today & valid · 🛠 notebook still stubbed/unexecuted · 🕓 exists but untouched today · ⬜ missing
@@ -56,7 +56,18 @@ Legend: 🟩 pass/ticked · 🟨 fix/weak/needs-rerun · 🟥 wrong/blocked/miss
 - **TA audit** `MLSE_40925/homeworks/HW1/theory/TA_AUDIT_2026-12-11.md`
 
 ## MLSE HW1 — simulation (P1_AL, P2_CL, P3_PU)
-- rows: 🟩 62  🟨 3  🟥 0  ⬜ 0  (of 65) — **95% green**
+- rows: 🟩 62  🟨 0  🟥 3  ⬜ 0  (of 65) — **95% green**
 - deliverables written today: 4/4 — ✅ P1_AL.ipynb, ✅ P2_CL.ipynb, ✅ P3_PU.ipynb, ✅ results.html
 - **Gates** `MLSE_40925/homeworks/HW1/simulation/GATES.md`
 - **TA audit** `MLSE_40925/homeworks/HW1/simulation/TA_AUDIT_2026-12-11.md`
+
+## Kaggle kernels (alinikkhah2001)
+- `spml-hw2-p01-dd-zoo`: **RUNNING**
+- `spml-hw2-p02-gzoo`: **COMPLETE**
+- `spml-hw2-p03-blackbox`: **COMPLETE**
+- `dgm-hw3-chw3`: **COMPLETE**
+
+## Remaining BLOCKED
+- **SPML HW2 P01** — Kaggle `RUNNING`; watcher `/tmp/kaggle_monitor.py` COMPLETE→auto-pull → `SPML_40816/hw2/practicals/_kaggle_pull_p01/`. After COMPLETE: sync notebook/metrics → fill written answers from stdout → `P01_TA_AUDIT_2026-12-11.md`. **No invented numbers.** Goal cannot complete until P01 done + TA’d.
+- **MLSE HW1 sim P3.2 PREDICTIONS** — BLOCKED (documented; needs-user): real-data forecast miss 0/3 in_interval (`p1_metrics.json`); numbers not faked.
+- **MLSE HW1 sim P6.2 stress** — BLOCKED (documented; needs-user): EFFECT_STRESS +0.111 [+0.077,+0.145] outside pre-run band; disclosed miss.

@@ -121,12 +121,17 @@ def classify(cell):
     t = cell.strip()
     if not t or t in {"—", "-"}:
         return "na"
-    if RED.search(t) and not GREEN.search(t):
+    # "WRONG → CORRECT" / "WEAK → PASS": only the after-state counts.
+    if "→" in t:
+        return classify(t.split("→")[-1].strip())
+    # Explicit PASS/CORRECT/☑ wins over incidental prose ("σ blocked 1/3", "partial-info").
+    if re.search(r"(☑|✅|\bPASS\b|\bCORRECT\b|\bDONE\b)", t, re.I):
+        return "green"
+    # Whole-cell / leading verdict only — avoid "blocked 1" in defence evidence.
+    if re.match(r"^(✗|❌)?\s*(WRONG|BLOCKED|MISSING|FAIL)\b", t, re.I) or t in {"✗", "❌"}:
         return "red"
-    if AMBER.search(t) and not GREEN.search(t):
+    if re.match(r"^(FIX|WEAK|PARTIAL)\b", t, re.I) or re.search(r"\bneeds[- ]rerun\b", t, re.I):
         return "amber"
-    if "→" in t and GREEN.search(t.split("→")[-1]):
-        return "green"          # "WRONG → CORRECT" style: take the after-state
     if GREEN.search(t) and not RED.search(t):
         return "green"
     if OPEN.search(t):
@@ -158,7 +163,8 @@ def parse_tables(text):
 def row_state(hdr, cells):
     """Worst-of / best-of over gate-ish columns -> green | amber | red | open | na."""
     gate_cols = [k for k, h in enumerate(hdr) if re.search(
-        r"correct|complete|optimal|natural|handwrite|metrics|repro|verdict|corr|comp|nat|hw|sync|after|status|done", h, re.I)]
+        r"correct|complete|optimal|natural|handwrite|metrics|repro|verdict|corr|comp|nat|hw|sync|after|status|done", h, re.I)
+        or h.strip().lower() in {"c", "co", "o", "n", "h", "r", "s"}]
     states = [classify(cells[k]) for k in gate_cols if k < len(cells)]
     states = [s for s in states if s not in ("na", "text")]
     if not states:
@@ -273,9 +279,19 @@ def build(use_kaggle):
                    f"(🟩{counts['green']} 🟨{counts['amber']} 🟥{counts['red']} ⬜{counts['open']}) "
                    f"· files {n_have}/{len(have)}</summary>{bar}<div class='chips'>{dl}</div>{''.join(sec_html)}</details>")
     ks = kaggle_status() if use_kaggle else {}
+    p01 = ks.get("spml-hw2-p01-dd-zoo", "unknown")
     if ks:
         md += ["## Kaggle kernels (alinikkhah2001)"] + [f"- `{k}`: **{v}**" for k, v in ks.items()] + [""]
         htm.insert(0, "<div class='kg'><b>Kaggle:</b> " + " · ".join(f"{html.escape(k)}: <b>{html.escape(v)}</b>" for k, v in ks.items()) + "</div>")
+    # Durable Remaining BLOCKED (master-goal blockers)
+    blocked = [
+        f"- **SPML HW2 P01** — Kaggle `{p01}`; watcher `/tmp/kaggle_monitor.py` COMPLETE→auto-pull → `SPML_40816/hw2/practicals/_kaggle_pull_p01/`. After COMPLETE: sync notebook/metrics → fill written answers from stdout → `P01_TA_AUDIT_2026-12-11.md`. **No invented numbers.** Goal cannot complete until P01 done + TA’d.",
+        "- **MLSE HW1 sim P3.2 PREDICTIONS** — BLOCKED (documented; needs-user): real-data forecast miss 0/3 in_interval (`p1_metrics.json`); numbers not faked.",
+        "- **MLSE HW1 sim P6.2 stress** — BLOCKED (documented; needs-user): EFFECT_STRESS +0.111 [+0.077,+0.145] outside pre-run band; disclosed miss.",
+    ]
+    md += ["## Remaining BLOCKED", *blocked, ""]
+    htm.append("<details open><summary><b>Remaining BLOCKED</b></summary><ul>" +
+               "".join(f"<li>{html.escape(b[2:])}</li>" for b in blocked) + "</ul></details>")
     overall_known = sum(s[2] for s in summary)
     overall_green = sum(s[1]["green"] for s in summary)
     head = f"OVERALL {100*overall_green/overall_known if overall_known else 0:.0f}% green ({overall_green}/{overall_known} rows)"
