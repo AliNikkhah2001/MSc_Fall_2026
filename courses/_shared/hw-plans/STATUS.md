@@ -1,4 +1,4 @@
-# Homework master status — 2026-12-11 17:09:40
+# Homework master status — 2026-12-11 17:39:39
 **OVERALL 92% green (321/350 rows)**
 
 Deliverables: ✅ written today & valid · 🛠 notebook still stubbed/unexecuted · 🕓 exists but untouched today · ⬜ missing
@@ -61,13 +61,7 @@ Legend: 🟩 pass/ticked · 🟨 fix/weak/needs-rerun · 🟥 wrong/blocked/miss
 - **Gates** `MLSE_40925/homeworks/HW1/simulation/GATES.md`
 - **TA audit** `MLSE_40925/homeworks/HW1/simulation/TA_AUDIT_2026-12-11.md`
 
-## Kaggle kernels (alinikkhah2001)
-- `spml-hw2-p01-dd-zoo`: **ERROR**
-- `spml-hw2-p02-gzoo`: **COMPLETE**
-- `spml-hw2-p03-blackbox`: **COMPLETE**
-- `dgm-hw3-chw3`: **COMPLETE**
-
 ## Remaining BLOCKED
-- **SPML HW2 P01** — Kaggle `ERROR`; partial metrics synced from ERROR run (GDrive quota on RobustBench). **TA: BLOCKED** (`P01_TA_AUDIT_2026-12-11.md`). Needs re-run with cached RB weights + ARD + written answers. **No invented numbers.**
+- **SPML HW2 P01** — Kaggle `unknown`; partial metrics synced from ERROR run (GDrive quota on RobustBench). **TA: BLOCKED** (`P01_TA_AUDIT_2026-12-11.md`). Needs re-run with cached RB weights + ARD + written answers. **No invented numbers.**
 - **MLSE HW1 sim P3.2 PREDICTIONS** — BLOCKED (documented; needs-user): real-data forecast miss 0/3 in_interval (`p1_metrics.json`); numbers not faked.
 - **MLSE HW1 sim P6.2 stress** — BLOCKED (documented; needs-user): EFFECT_STRESS +0.111 [+0.077,+0.145] outside pre-run band; disclosed miss.
