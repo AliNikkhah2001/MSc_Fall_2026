@@ -11,6 +11,16 @@ description: >-
 
 # Student theory solutions (detailed + handwriting)
 
+
+## Student identity (canonical)
+
+- **Name:** Ali Nikkhah
+- **Student ID:** 405207341
+- **GitHub / Kaggle:** alinikkhah2001
+
+Use these values in every notebook `STUDENT_NAME` / `STUDENT_ID` cell, DGM header, results.html, and submission metadata. Do not invent placeholder IDs.
+
+
 ## When this skill applies
 
 - New theory homework released for MLT, DGM, SPML, or MLSE

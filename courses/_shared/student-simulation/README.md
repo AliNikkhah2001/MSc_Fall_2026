@@ -1,5 +1,15 @@
 # Student simulation notebooks — planning, gates, reproducibility
 
+
+## Student identity (canonical)
+
+- **Name:** Ali Nikkhah
+- **Student ID:** 405207341
+- **GitHub / Kaggle:** alinikkhah2001
+
+Use these values in every notebook `STUDENT_NAME` / `STUDENT_ID` cell, DGM header, results.html, and submission metadata. Do not invent placeholder IDs.
+
+
 Playbook for **practical / simulation** homework across MLT, DGM, SPML, MLSE.
 Companion to theory walkthroughs (`student-walkthrough/`) and the Cursor skill
 `student-simulation-notebooks`.

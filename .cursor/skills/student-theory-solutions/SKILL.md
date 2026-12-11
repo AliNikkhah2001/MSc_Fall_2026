@@ -9,6 +9,14 @@ description: >-
   that are easy to understand and easy to copy onto paper.
 ---
 
+## Student identity (canonical)
+
+- **Name:** Ali Nikkhah
+- **Student ID:** 405207341
+- **GitHub / Kaggle:** alinikkhah2001
+
+Use these values in every notebook `STUDENT_NAME` / `STUDENT_ID` cell, DGM header, results.html, and submission metadata. Do not invent placeholder IDs.
+
 # Student theory solutions (detailed + handwriting)
 
 ## When this skill applies

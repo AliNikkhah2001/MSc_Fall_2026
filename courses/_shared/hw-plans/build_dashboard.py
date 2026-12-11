@@ -285,9 +285,9 @@ def build(use_kaggle):
         htm.insert(0, "<div class='kg'><b>Kaggle:</b> " + " · ".join(f"{html.escape(k)}: <b>{html.escape(v)}</b>" for k, v in ks.items()) + "</div>")
     # Durable Remaining BLOCKED (master-goal blockers)
     blocked = [
-        f"- **SPML HW2 P01** — Kaggle `{p01}`; partial metrics synced from ERROR run (GDrive quota on RobustBench). **TA: BLOCKED** (`P01_TA_AUDIT_2026-12-11.md`). Needs re-run with cached RB weights + ARD + written answers. **No invented numbers.**",
+        f"- **SPML HW2 P01 packaging** — Kaggle `{p01}` (v2 COMPLETE @ 2026-12-11T21:03:31); executed nb + metrics/figures/written answers synced. **TA: BLOCKED (needs-user)** (`P01_TA_AUDIT_2026-12-11.md`) — five v2 `.pt` files missing locally (download truncated; host API still HTTP 403 / Authentication required on 2026-12-12). Former v1 ResNet weights quarantined under `artifacts/checkpoints/v1_quarantine/` (not presented as v2).",
         "- **MLSE HW1 sim P3.2 PREDICTIONS** — BLOCKED (documented; needs-user): real-data forecast miss 0/3 in_interval (`p1_metrics.json`); numbers not faked.",
-        "- **MLSE HW1 sim P6.2 stress** — BLOCKED (documented; needs-user): EFFECT_STRESS +0.111 [+0.077,+0.145] outside pre-run band; disclosed miss.",
+        "- **MLSE HW1 sim P6.2 / TA P1 6.1 stress** — BLOCKED (documented; needs-user): EFFECT_STRESS +0.111 [+0.077,+0.145] outside pre-run band; disclosed miss (GATES P6.2 + TA audit P1 6.1).",
     ]
     md += ["## Remaining BLOCKED", *blocked, ""]
     htm.append("<details open><summary><b>Remaining BLOCKED</b></summary><ul>" +

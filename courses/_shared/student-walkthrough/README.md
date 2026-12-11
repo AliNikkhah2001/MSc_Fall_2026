@@ -1,5 +1,15 @@
 # Student walkthrough format
 
+
+## Student identity (canonical)
+
+- **Name:** Ali Nikkhah
+- **Student ID:** 405207341
+- **GitHub / Kaggle:** alinikkhah2001
+
+Use these values in every notebook `STUDENT_NAME` / `STUDENT_ID` cell, DGM header, results.html, and submission metadata. Do not invent placeholder IDs.
+
+
 Canonical writing and packaging standard for **homework theory solutions** and
 **interactive teaching slides** across DGM, SPML, MLT, and MLSE.
 

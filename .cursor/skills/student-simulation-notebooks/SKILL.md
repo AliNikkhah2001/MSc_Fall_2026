@@ -8,6 +8,14 @@ description: >-
   when packaging results.html / ARTIFACTS.md for a coding assignment.
 ---
 
+## Student identity (canonical)
+
+- **Name:** Ali Nikkhah
+- **Student ID:** 405207341
+- **GitHub / Kaggle:** alinikkhah2001
+
+Use these values in every notebook `STUDENT_NAME` / `STUDENT_ID` cell, DGM header, results.html, and submission metadata. Do not invent placeholder IDs.
+
 # Student simulation notebooks
 
 ## When this skill applies

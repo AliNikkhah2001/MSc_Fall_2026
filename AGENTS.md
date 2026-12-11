@@ -1,5 +1,15 @@
 # AGENTS — AI MSc / MSc Fall courses
 
+
+## Student identity (canonical)
+
+- **Name:** Ali Nikkhah
+- **Student ID:** 405207341
+- **GitHub / Kaggle:** alinikkhah2001
+
+Use these values in every notebook `STUDENT_NAME` / `STUDENT_ID` cell, DGM header, results.html, and submission metadata. Do not invent placeholder IDs.
+
+
 This repository holds Fall course sites (DGM, SPML, MLT, MLSE) under `courses/`.
 **All theory homework answers and interactive teaching decks must follow the
 Student Walkthrough format** described here and in
