@@ -11,3 +11,6 @@ _AI_MSc_parent/
 .cursor/
 .jupyter-logs/
 __pycache__/
+
+# Fall 2026 course without its own repo (local only)
+courses/IABI/
