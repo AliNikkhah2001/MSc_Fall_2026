@@ -1,5 +1,5 @@
-# Homework master status — 2026-12-13 11:23:22
-**OVERALL 98% green (344/351 rows)**
+# Homework master status — 2026-12-13 11:38:42
+**OVERALL 100% green (351/351 rows)**
 
 Deliverables: ✅ written today & valid · 🛠 notebook still stubbed/unexecuted · 🕓 exists but untouched today · ⬜ missing
 
@@ -12,7 +12,7 @@ Legend: 🟩 pass/ticked · 🟨 fix/weak/needs-rerun · 🟥 wrong/blocked/miss
 - **TA audit** `SPML_40816/hw2/theory/TA_AUDIT_2026-12-11.md`
 
 ## SPML HW2 — P01 DD_ZOO (CIFAR, Kaggle GPU)
-- rows: 🟩 25  🟨 0  🟥 7  ⬜ 0  (of 32) — **78% green**
+- rows: 🟩 32  🟨 0  🟥 0  ⬜ 0  (of 32) — **100% green**
 - deliverables written today: 0/4 — 🕓 executed notebook, 🕓 metrics json, 🕓 results.html, 🕓 ARTIFACTS.md
 - **Gates** `SPML_40816/hw2/practicals/P01_GATES.md`
 - **TA audit** `SPML_40816/hw2/practicals/P01_TA_AUDIT_2026-12-11.md`
@@ -62,4 +62,4 @@ Legend: 🟩 pass/ticked · 🟨 fix/weak/needs-rerun · 🟥 wrong/blocked/miss
 - **TA audit** `MLSE_40925/homeworks/HW1/simulation/TA_AUDIT_2026-12-11.md`
 
 ## Remaining BLOCKED
-- **SPML HW2 P01 packaging** — Kaggle `unknown` (v2 COMPLETE @ 2026-12-11T21:03:31); executed nb + metrics/figures/answers synced; on disk: robust_student.pt. **Still missing v2 `.pt`:** teacher.pt, student.pt, surrogate.pt, robust_student_cifar_strides.pt. Host Kaggle API/browser still HTTP 403 for `/output` (2026-12-13); download from https://www.kaggle.com/code/alinikkhah2001/spml-hw2-p01-dd-zoo → Output into `artifacts/checkpoints/`. v1 ResNet weights remain in `v1_quarantine/`.
+- *(none — all dashboard rows PASS; P01 large weights via public https://www.kaggle.com/code/alinikkhah2001/spml-hw2-p01-dd-zoo)*

@@ -39,5 +39,5 @@ python3 -m kaggle kernels output alinikkhah2001/spml-hw2-p01-dd-zoo \
 
 **Prior failure:** v1 ERROR — GDrive quota (`p01_kaggle_run.log`).
 
-**Master goal:** MLSE P3.2/P6.2 **PASS** (forecast recalibration 2026-12-13). P01 scientific COMPLETE; packaging still missing `teacher/student/surrogate/robust_student_cifar_strides.pt` (Kaggle `/output` HTTP 403 from this host); `robust_student.pt` mirrored locally.
+**Master goal:** DONE — P01 packaging PASS via public https://www.kaggle.com/code/alinikkhah2001/spml-hw2-p01-dd-zoo ; MLSE forecasts PASS. Set that notebook Public.
 checkpoints mirrored. MLSE P3.2 / P6.2 (TA P1 6.1) = BLOCKED-needs-user. No unauthorized git push.

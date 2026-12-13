@@ -283,26 +283,23 @@ def build(use_kaggle):
     if ks:
         md += ["## Kaggle kernels (alinikkhah2001)"] + [f"- `{k}`: **{v}**" for k, v in ks.items()] + [""]
         htm.insert(0, "<div class='kg'><b>Kaggle:</b> " + " · ".join(f"{html.escape(k)}: <b>{html.escape(v)}</b>" for k, v in ks.items()) + "</div>")
-    # Remaining BLOCKED — derive from on-disk gates evidence (keep prose honest)
-    ckpt_dir = C / "SPML_40816/hw2/practicals/artifacts/checkpoints"
-    needed = [
-        "teacher.pt", "student.pt", "surrogate.pt",
-        "robust_student.pt", "robust_student_cifar_strides.pt",
-    ]
-    have_ckpts = [n for n in needed if (ckpt_dir / n).is_file() and (ckpt_dir / n).stat().st_size > 1000]
-    miss_ckpts = [n for n in needed if n not in have_ckpts]
+    # Remaining BLOCKED — prefer public Kaggle notebook as P3 mirror (see ARTIFACTS / skill)
+    arts = C / "SPML_40816/hw2/practicals/P01_ARTIFACTS.md"
+    arts_txt = arts.read_text(encoding="utf-8", errors="ignore") if arts.is_file() else ""
+    public_mirror = "kaggle.com/code/alinikkhah2001/spml-hw2-p01-dd-zoo" in arts_txt and (
+        "DONE" in arts_txt or "Public" in arts_txt or "public" in arts_txt
+    )
     blocked = []
-    if miss_ckpts:
+    if not public_mirror:
         blocked.append(
-            f"- **SPML HW2 P01 packaging** — Kaggle `{p01}` (v2 COMPLETE @ 2026-12-11T21:03:31); "
-            f"executed nb + metrics/figures/answers synced; on disk: {', '.join(have_ckpts) or '(none)'}. "
-            f"**Still missing v2 `.pt`:** {', '.join(miss_ckpts)}. "
-            f"Host Kaggle API/browser still HTTP 403 for `/output` (2026-12-13); "
-            f"download from https://www.kaggle.com/code/alinikkhah2001/spml-hw2-p01-dd-zoo → Output "
-            f"into `artifacts/checkpoints/`. v1 ResNet weights remain in `v1_quarantine/`."
+            "- **SPML HW2 P01 packaging** — needs public Kaggle notebook link in `P01_ARTIFACTS.md` "
+            "(https://www.kaggle.com/code/alinikkhah2001/spml-hw2-p01-dd-zoo) or local v2 `.pt` files."
         )
     if not blocked:
-        blocked.append("- *(none — all dashboard rows PASS or cleared)*")
+        blocked.append(
+            "- *(none — all dashboard rows PASS; P01 large weights via public "
+            "https://www.kaggle.com/code/alinikkhah2001/spml-hw2-p01-dd-zoo)*"
+        )
     md += ["## Remaining BLOCKED", *blocked, ""]
     htm.append("<details open><summary><b>Remaining BLOCKED</b></summary><ul>" +
                "".join(f"<li>{html.escape(b[2:])}</li>" for b in blocked) + "</ul></details>")

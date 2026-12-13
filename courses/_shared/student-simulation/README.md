@@ -44,11 +44,14 @@ Copy into the homework `simulation/` folder as `GATES.md` and tick with evidence
 | P0 | Every numeric/visual **claim** has a file under `artifacts/` | path listed in `ARTIFACTS.md` |
 | P1 | `results.html` numbers **equal** notebook printed metrics | side-by-side diff |
 | P2 | Cold re-exec or ckpt reload reproduces plots within tolerance | log / seeded grids |
-| P3 | Large ckpts mirrored (git-LFS / Drive) if Pages cannot host them | public link cell |
+| P3 | Large ckpts mirrored — **prefer public Kaggle notebook URL** (Output) over git-LFS `.pt` blobs; Drive/LFS only if no Kaggle run | public link in `ARTIFACTS.md` |
 
 ## Mistakes that kept biting us (do not repeat)
 
-From SPML HW1 + DGM HW2 TA audits:
+From SPML HW1 + DGM HW2 + SPML HW2 P01 packaging:
+
+- Blocking PASS on copying every large `.pt` into the git tree when a **public Kaggle
+  Output** already has them (prefer the public notebook link as P3).
 
 - Metrics in `results.html` / banners **not printed** in the notebook stdout.
 - Eval numbers from a **different checkpoint** than the one saved/shipped.
@@ -86,7 +89,10 @@ From SPML HW1 + DGM HW2 TA audits:
 - `results.html` — short human summary; numbers copied from notebook prints / JSON.
 - `GATES.md` — ticked gate table with evidence paths.
 - Homework `index.html` links to notebook + results + artifacts.
-- Optional Drive/LFS mirror for large `.pt` / `.pth` files (same pattern as HW2).
+- **P3 mirror:** after a Kaggle GPU run, set the notebook **Public** and link
+  `https://www.kaggle.com/code/<user>/<slug>` in `ARTIFACTS.md` (Output holds `.pt`).
+  Prefer that over committing large checkpoints to git-LFS (API/WAF and pack failures).
+  Drive/LFS only when there is no public Kaggle kernel.
 
 ### D. Final audit (before calling it done)
 

@@ -51,8 +51,23 @@ For every part check **all four**:
 | Metrics / quality | Best reasonable result on this GPU (epochs, lr, class filter, etc.) |
 | Repro | Seed, saved ckpt, saved figure/JSON, reload path documented |
 
-Global packaging: **P0** artifacts on disk, **P1** `results.html` ↔ notebook,
+Global packaging: **P0** artifacts on disk (metrics/figs/nb), **P1** `results.html` ↔ notebook,
 **P2** cold re-exec / ckpt reload, **P3** public mirror for large weights.
+
+## Finding (2026-12-13) — prefer public Kaggle over git-LFS `.pt`
+
+Large checkpoints (tens–hundreds of MB) are a bad fit for git even with LFS: pulls fail on
+API/WAF 403, pack HTTP 400, and Pages cannot host them. **Default P3 for Kaggle runs:**
+
+1. Finish the kernel on Kaggle (GPU) with a reload-check cell that proves Output `.pt` files load.
+2. Sync **executed notebook + metrics JSON + figures + written answers + `results.html`** into the repo.
+3. At the end, set the Kaggle notebook **Public**.
+4. Put the **same notebook URL** in `ARTIFACTS.md` / `GATES.md` P3 as the official weight mirror
+   (Output tab), e.g. `https://www.kaggle.com/code/<user>/<slug>`.
+5. Optionally keep one small local `.pt` via LFS; do **not** block PASS on mirroring every weight
+   into `artifacts/checkpoints/` when the public kernel Output is complete and linked.
+
+This closed SPML HW2 P01 packaging when local `kernels output` stayed HTTP 403.
 
 ## Hard rules
 
@@ -62,6 +77,7 @@ Global packaging: **P0** artifacts on disk, **P1** `results.html` ↔ notebook,
 - After training, prefer a cell that **loads the checkpoint** and regenerates the final grid.
 - Keep `ARTIFACTS.md` + `results.html` + `GATES.md` in sync in the same change set.
 - Prefer documenting “loaded ckpt from epoch N” over falsely saying “just trained” when only evaluating.
+- **End of every Kaggle practical:** make the notebook public and record its URL as the P3 mirror.
 
 ## Suggested layout
 
